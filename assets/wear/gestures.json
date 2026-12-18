@@ -1,0 +1,485 @@
+{
+ "note": "动作面板（v4.4）：Tripo Studio 的 97 个预设动作全部在这里，按分类排，每页 12 个。改名字、换分类、调顺序都只改这个文件。clip 是 data/avatar/clips_tripo.json 里的动作名（游戏里的片段名是 t_ 加它）。「常用」一页是从后面几类里挑出来的。",
+ "per_page": 12,
+ "key": "G",
+ "cats": [
+  {
+   "name": "常用",
+   "icon": "⭐",
+   "items": [
+    {
+     "clip": "greet_01",
+     "name": "打招呼"
+    },
+    {
+     "clip": "wave_goodbye_01",
+     "name": "挥手再见"
+    },
+    {
+     "clip": "clap",
+     "name": "拍手"
+    },
+    {
+     "clip": "cheer",
+     "name": "欢呼"
+    },
+    {
+     "clip": "heart_pose",
+     "name": "比心"
+    },
+    {
+     "clip": "hug",
+     "name": "拥抱"
+    },
+    {
+     "clip": "agree",
+     "name": "点头"
+    },
+    {
+     "clip": "bow",
+     "name": "鞠躬"
+    },
+    {
+     "clip": "laugh_01",
+     "name": "大笑"
+    },
+    {
+     "clip": "dance_01",
+     "name": "跳舞 1"
+    },
+    {
+     "clip": "sing_01",
+     "name": "唱歌 1"
+    },
+    {
+     "clip": "sit",
+     "name": "坐下"
+    }
+   ]
+  },
+  {
+   "name": "打招呼",
+   "icon": "👋",
+   "items": [
+    {
+     "clip": "greet_01",
+     "name": "打招呼 1"
+    },
+    {
+     "clip": "greet_02",
+     "name": "打招呼 2"
+    },
+    {
+     "clip": "greet_03",
+     "name": "打招呼 3"
+    },
+    {
+     "clip": "greet_04",
+     "name": "打招呼 4"
+    },
+    {
+     "clip": "wave_goodbye_01",
+     "name": "挥手再见 1"
+    },
+    {
+     "clip": "wave_goodbye_02",
+     "name": "挥手再见 2"
+    },
+    {
+     "clip": "bow",
+     "name": "鞠躬"
+    },
+    {
+     "clip": "agree",
+     "name": "点头"
+    },
+    {
+     "clip": "hug",
+     "name": "拥抱"
+    },
+    {
+     "clip": "heart_pose",
+     "name": "比心"
+    },
+    {
+     "clip": "clap",
+     "name": "拍手"
+    },
+    {
+     "clip": "cheer",
+     "name": "欢呼"
+    }
+   ]
+  },
+  {
+   "name": "唱跳",
+   "icon": "🎵",
+   "items": [
+    {
+     "clip": "dance_01",
+     "name": "跳舞 1"
+    },
+    {
+     "clip": "dance_02",
+     "name": "跳舞 2"
+    },
+    {
+     "clip": "dance_03",
+     "name": "跳舞 3"
+    },
+    {
+     "clip": "dance_04",
+     "name": "跳舞 4"
+    },
+    {
+     "clip": "dance_05",
+     "name": "跳舞 5"
+    },
+    {
+     "clip": "dance_06",
+     "name": "跳舞 6"
+    },
+    {
+     "clip": "sing_01",
+     "name": "唱歌 1"
+    },
+    {
+     "clip": "sing_02",
+     "name": "唱歌 2"
+    },
+    {
+     "clip": "sing_03",
+     "name": "唱歌 3"
+    },
+    {
+     "clip": "sing_04",
+     "name": "唱歌 4"
+    },
+    {
+     "clip": "swagger",
+     "name": "摇摆走"
+    },
+    {
+     "clip": "flip",
+     "name": "后空翻"
+    }
+   ]
+  },
+  {
+   "name": "日常",
+   "icon": "☕",
+   "items": [
+    {
+     "clip": "idle",
+     "name": "站着"
+    },
+    {
+     "clip": "standing_relax",
+     "name": "放松站"
+    },
+    {
+     "clip": "wait",
+     "name": "等人"
+    },
+    {
+     "clip": "look_around",
+     "name": "四处看"
+    },
+    {
+     "clip": "fold_arms",
+     "name": "抱臂"
+    },
+    {
+     "clip": "scratch",
+     "name": "挠头"
+    },
+    {
+     "clip": "sit",
+     "name": "坐下"
+    },
+    {
+     "clip": "make_a_call_01",
+     "name": "打电话 1"
+    },
+    {
+     "clip": "make_a_call_02",
+     "name": "打电话 2"
+    },
+    {
+     "clip": "play_mobile_game",
+     "name": "玩手机"
+    },
+    {
+     "clip": "play_video_game",
+     "name": "打游戏"
+    },
+    {
+     "clip": "laugh_01",
+     "name": "大笑 1"
+    },
+    {
+     "clip": "laugh_02",
+     "name": "大笑 2"
+    },
+    {
+     "clip": "warm_up",
+     "name": "热身"
+    },
+    {
+     "clip": "turn",
+     "name": "转身"
+    },
+    {
+     "clip": "walk",
+     "name": "走"
+    },
+    {
+     "clip": "run",
+     "name": "跑"
+    },
+    {
+     "clip": "jump",
+     "name": "跳"
+    },
+    {
+     "clip": "jump_down",
+     "name": "跳下"
+    },
+    {
+     "clip": "run_upstairs",
+     "name": "上楼梯"
+    },
+    {
+     "clip": "climb",
+     "name": "攀爬"
+    },
+    {
+     "clip": "lift_heavy",
+     "name": "搬重物"
+    },
+    {
+     "clip": "dig",
+     "name": "挖"
+    },
+    {
+     "clip": "shovel",
+     "name": "铲"
+    }
+   ]
+  },
+  {
+   "name": "运动",
+   "icon": "⚽",
+   "items": [
+    {
+     "clip": "basketball_shot",
+     "name": "投篮"
+    },
+    {
+     "clip": "dribble",
+     "name": "运球"
+    },
+    {
+     "clip": "crossover_dribble",
+     "name": "胯下运球"
+    },
+    {
+     "clip": "football_pass",
+     "name": "传球"
+    },
+    {
+     "clip": "football_catch",
+     "name": "接球"
+    },
+    {
+     "clip": "football_save",
+     "name": "扑救"
+    },
+    {
+     "clip": "volleyball",
+     "name": "排球"
+    },
+    {
+     "clip": "pitch_baseball",
+     "name": "投棒球"
+    },
+    {
+     "clip": "jump_rope_01",
+     "name": "跳绳 1"
+    },
+    {
+     "clip": "jump_rope_02",
+     "name": "跳绳 2"
+    },
+    {
+     "clip": "press-up",
+     "name": "俯卧撑"
+    },
+    {
+     "clip": "swim",
+     "name": "游泳"
+    },
+    {
+     "clip": "dive",
+     "name": "跳水"
+    },
+    {
+     "clip": "surf",
+     "name": "冲浪"
+    }
+   ]
+  },
+  {
+   "name": "情绪",
+   "icon": "💧",
+   "items": [
+    {
+     "clip": "cry",
+     "name": "哭"
+    },
+    {
+     "clip": "sob",
+     "name": "抽泣"
+    },
+    {
+     "clip": "depressed",
+     "name": "沮丧"
+    },
+    {
+     "clip": "frustrated_01",
+     "name": "挫败 1"
+    },
+    {
+     "clip": "frustrated_02",
+     "name": "挫败 2"
+    },
+    {
+     "clip": "complain_01",
+     "name": "抱怨 1"
+    },
+    {
+     "clip": "complain_02",
+     "name": "抱怨 2"
+    },
+    {
+     "clip": "angry_01",
+     "name": "生气 1"
+    },
+    {
+     "clip": "angry_02",
+     "name": "生气 2"
+    },
+    {
+     "clip": "angry_03",
+     "name": "生气 3"
+    },
+    {
+     "clip": "afraid",
+     "name": "害怕"
+    },
+    {
+     "clip": "frightened",
+     "name": "受惊"
+    },
+    {
+     "clip": "scared_01",
+     "name": "吓一跳 1"
+    },
+    {
+     "clip": "scared_02",
+     "name": "吓一跳 2"
+    },
+    {
+     "clip": "freaky",
+     "name": "抓狂"
+    },
+    {
+     "clip": "flee_01",
+     "name": "逃跑 1"
+    },
+    {
+     "clip": "flee_02",
+     "name": "逃跑 2"
+    },
+    {
+     "clip": "defeat_02",
+     "name": "认输 1"
+    },
+    {
+     "clip": "defeat_03",
+     "name": "认输 2"
+    },
+    {
+     "clip": "fall",
+     "name": "摔倒"
+    }
+   ]
+  },
+  {
+   "name": "招式",
+   "icon": "⚔",
+   "items": [
+    {
+     "clip": "box_01",
+     "name": "拳击 1"
+    },
+    {
+     "clip": "box_02",
+     "name": "拳击 2"
+    },
+    {
+     "clip": "box_03",
+     "name": "拳击 3"
+    },
+    {
+     "clip": "front_kick_01",
+     "name": "前踢 1"
+    },
+    {
+     "clip": "front_kick_02",
+     "name": "前踢 2"
+    },
+    {
+     "clip": "slash",
+     "name": "挥砍"
+    },
+    {
+     "clip": "chop",
+     "name": "劈"
+    },
+    {
+     "clip": "cast_a_spell",
+     "name": "施法"
+    },
+    {
+     "clip": "shoot",
+     "name": "射击"
+    },
+    {
+     "clip": "fire",
+     "name": "开火"
+    },
+    {
+     "clip": "hit_to_body_01",
+     "name": "被击中 1"
+    },
+    {
+     "clip": "hit_to_body_02",
+     "name": "被击中 2"
+    },
+    {
+     "clip": "hit_to_head",
+     "name": "被击中头"
+    },
+    {
+     "clip": "hit_to_side",
+     "name": "被击中侧面"
+    },
+    {
+     "clip": "hit_to_stomach",
+     "name": "被击中肚子"
+    }
+   ]
+  }
+ ]
+}

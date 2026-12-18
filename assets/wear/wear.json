@@ -1,0 +1,2612 @@
+{
+ "note": "人物系统（P1）的服装数据：每件衣服的槽位、文件、盖住的身体分区、3 个换色区的默认色和可选色、冲突规则。现在全是「占位」；美术的交付单填进来就行。",
+ "slots": [
+  {
+   "id": "hat",
+   "name": "头饰"
+  },
+  {
+   "id": "glasses",
+   "name": "眼镜"
+  },
+  {
+   "id": "top_in",
+   "name": "上衣（内）"
+  },
+  {
+   "id": "top_out",
+   "name": "上衣（外）"
+  },
+  {
+   "id": "bottom",
+   "name": "下装"
+  },
+  {
+   "id": "shoes",
+   "name": "鞋"
+  },
+  {
+   "id": "acc",
+   "name": "配饰 1"
+  },
+  {
+   "id": "acc2",
+   "name": "配饰 2"
+  },
+  {
+   "id": "back",
+   "name": "背"
+  }
+ ],
+ "required": [
+  "top_in",
+  "bottom",
+  "shoes"
+ ],
+ "items": [
+  {
+   "id": "top_in_teeblue",
+   "slot": "top_in",
+   "name": "浅蓝 T 恤",
+   "file": "res://assets/avatar/modular/av_top_in_teeblue",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f"
+   ],
+   "fit_note": "只有女生身体能穿：男生肩宽，袖子套不住手臂",
+   "v5_main": "#84A5C7",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v3",
+     "name": "焦糖",
+     "color": "#B06B36"
+    },
+    {
+     "id": "v4",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    },
+    {
+     "id": "v5",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    }
+   ]
+  },
+  {
+   "id": "bottom_widecream",
+   "slot": "bottom",
+   "name": "米白阔腿裤",
+   "file": "res://assets/avatar/modular/av_bottom_widecream",
+   "covers": [
+    "hips",
+    "thigh_L",
+    "thigh_R",
+    "shin_L",
+    "shin_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#E2D6C0",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v3",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v4",
+     "name": "焦糖",
+     "color": "#B06B36"
+    },
+    {
+     "id": "v5",
+     "name": "珊瑚橘",
+     "color": "#F08A5D"
+    }
+   ]
+  },
+  {
+   "id": "bottom_widetartan",
+   "slot": "bottom",
+   "name": "格纹阔腿裤",
+   "file": "res://assets/avatar/modular/av_bottom_widetartan",
+   "covers": [
+    "hips",
+    "thigh_L",
+    "thigh_R",
+    "shin_L",
+    "shin_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "v5 印花（程序画在原有模型上）"
+  },
+  {
+   "id": "shoes_canvasmint",
+   "slot": "shoes",
+   "name": "薄荷帆布鞋",
+   "file": "res://assets/avatar/modular/av_shoes_canvasmint",
+   "covers": [
+    "foot_L",
+    "foot_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#64997D",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v3",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v4",
+     "name": "焦糖",
+     "color": "#B06B36"
+    },
+    {
+     "id": "v5",
+     "name": "珊瑚橘",
+     "color": "#F08A5D"
+    }
+   ]
+  },
+  {
+   "id": "acc_backpackmint",
+   "slot": "acc",
+   "name": "薄荷双肩包",
+   "file": "res://assets/avatar/modular/av_acc_backpackmint",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "tags": [
+    "backpack"
+   ],
+   "v5_main": "#63A083",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v3",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v4",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v5",
+     "name": "珊瑚橘",
+     "color": "#F08A5D"
+    }
+   ]
+  },
+  {
+   "id": "top_in_hoodieblack",
+   "slot": "top_in",
+   "name": "黑色卫衣",
+   "file": "res://assets/avatar/modular/av_top_in_hoodieblack",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower",
+    "upperarm_L",
+    "upperarm_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "covers_more": {
+    "m": [
+     "forearm_L",
+     "forearm_R"
+    ]
+   },
+   "v5_main": "#1E1A18",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    }
+   ]
+  },
+  {
+   "id": "top_in_hoodieheart",
+   "slot": "top_in",
+   "name": "奶白爱心卫衣",
+   "file": "res://assets/avatar/modular/av_top_in_hoodieheart",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower",
+    "upperarm_L",
+    "upperarm_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "covers_more": {
+    "m": [
+     "forearm_L",
+     "forearm_R"
+    ]
+   },
+   "v5": true,
+   "src": "v5 印花（程序画在原有模型上）",
+   "v5_main": "#EFE8DC",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "樱花粉",
+     "color": "#F3B6C8"
+    },
+    {
+     "id": "v2",
+     "name": "雾蓝",
+     "color": "#97B3D6"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "燕麦",
+     "color": "#D9C7A6"
+    }
+   ]
+  },
+  {
+   "id": "bottom_jeansroll",
+   "slot": "bottom",
+   "name": "卷边牛仔裤",
+   "file": "res://assets/avatar/modular/av_bottom_jeansroll",
+   "covers": [
+    "hips",
+    "thigh_L",
+    "thigh_R",
+    "shin_L",
+    "shin_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "arm_out": {
+    "f": 0.26
+   },
+   "v5_main": "#778EAF",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v3",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v4",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    },
+    {
+     "id": "v5",
+     "name": "焦糖",
+     "color": "#B06B36"
+    }
+   ]
+  },
+  {
+   "id": "shoes_canvasgreen",
+   "slot": "shoes",
+   "name": "绿色帆布鞋",
+   "file": "res://assets/avatar/modular/av_shoes_canvasgreen",
+   "covers": [
+    "foot_L",
+    "foot_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#99BA52",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v3",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v4",
+     "name": "焦糖",
+     "color": "#B06B36"
+    },
+    {
+     "id": "v5",
+     "name": "珊瑚橘",
+     "color": "#F08A5D"
+    }
+   ]
+  },
+  {
+   "id": "acc_headphonewhite",
+   "slot": "acc",
+   "name": "白色耳机",
+   "file": "res://assets/avatar/modular/av_acc_headphonewhite",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#EAE7E3",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v3",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v4",
+     "name": "焦糖",
+     "color": "#B06B36"
+    },
+    {
+     "id": "v5",
+     "name": "珊瑚橘",
+     "color": "#F08A5D"
+    }
+   ]
+  },
+  {
+   "id": "top_in_apronstripe",
+   "slot": "top_in",
+   "name": "条纹围裙配白衬衫",
+   "file": "res://assets/avatar/modular/av_top_in_apronstripe",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower",
+    "upperarm_L",
+    "upperarm_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "arm_out": {
+    "f": 0.09
+   },
+   "v5_main": "#E5D6C9",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v3",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v4",
+     "name": "焦糖",
+     "color": "#B06B36"
+    },
+    {
+     "id": "v5",
+     "name": "珊瑚橘",
+     "color": "#F08A5D"
+    }
+   ]
+  },
+  {
+   "id": "bottom_pantsnavy",
+   "slot": "bottom",
+   "name": "深蓝长裤",
+   "file": "res://assets/avatar/modular/av_bottom_pantsnavy",
+   "covers": [
+    "hips",
+    "thigh_L",
+    "thigh_R",
+    "shin_L",
+    "shin_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#172434",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    }
+   ]
+  },
+  {
+   "id": "shoes_leatherbrown",
+   "slot": "shoes",
+   "name": "棕色皮鞋",
+   "file": "res://assets/avatar/modular/av_shoes_leatherbrown",
+   "covers": [
+    "foot_L",
+    "foot_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#4F2B14",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    }
+   ]
+  },
+  {
+   "id": "top_in_teeyellow",
+   "slot": "top_in",
+   "name": "黄色 T 恤",
+   "file": "res://assets/avatar/modular/av_top_in_teeyellow",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#DFB23B",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v2",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v3",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v4",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v5",
+     "name": "雾蓝",
+     "color": "#97B3D6"
+    }
+   ]
+  },
+  {
+   "id": "top_in_teestar",
+   "slot": "top_in",
+   "name": "星星印花 T 恤",
+   "file": "res://assets/avatar/modular/av_top_in_teestar",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "v5 印花（程序画在原有模型上）",
+   "v5_main": "#F3EFE6",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "雾蓝",
+     "color": "#97B3D6"
+    },
+    {
+     "id": "v2",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v3",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v4",
+     "name": "樱花粉",
+     "color": "#F3B6C8"
+    }
+   ]
+  },
+  {
+   "id": "top_in_teevinyl",
+   "slot": "top_in",
+   "name": "黑胶唱片 T 恤",
+   "file": "res://assets/avatar/modular/av_top_in_teevinyl",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "v5 印花（程序画在原有模型上）",
+   "v5_main": "#B9A6E3",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "柠檬黄",
+     "color": "#F2D45C"
+    },
+    {
+     "id": "v3",
+     "name": "天蓝",
+     "color": "#8FC3EA"
+    },
+    {
+     "id": "v4",
+     "name": "樱桃红",
+     "color": "#C33241"
+    }
+   ]
+  },
+  {
+   "id": "top_in_teetext",
+   "slot": "top_in",
+   "name": "字母 T 恤",
+   "file": "res://assets/avatar/modular/av_top_in_teetext",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "v5 印花（程序画在原有模型上）",
+   "v5_main": "#26262C",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "藏青",
+     "color": "#1F2A4D"
+    },
+    {
+     "id": "v2",
+     "name": "墨绿",
+     "color": "#23463A"
+    },
+    {
+     "id": "v3",
+     "name": "酒红",
+     "color": "#6E2433"
+    },
+    {
+     "id": "v4",
+     "name": "雾灰",
+     "color": "#8E8F96"
+    }
+   ]
+  },
+  {
+   "id": "top_in_teestripe",
+   "slot": "top_in",
+   "name": "海魂条纹 T 恤",
+   "file": "res://assets/avatar/modular/av_top_in_teestripe",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "v5 印花（程序画在原有模型上）"
+  },
+  {
+   "id": "top_in_teedots",
+   "slot": "top_in",
+   "name": "波点 T 恤",
+   "file": "res://assets/avatar/modular/av_top_in_teedots",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "v5 印花（程序画在原有模型上）",
+   "v5_main": "#F4F1EA",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "樱花粉",
+     "color": "#F3B6C8"
+    },
+    {
+     "id": "v2",
+     "name": "柠檬黄",
+     "color": "#F2D45C"
+    },
+    {
+     "id": "v3",
+     "name": "雾蓝",
+     "color": "#97B3D6"
+    }
+   ]
+  },
+  {
+   "id": "bottom_shortsgrey",
+   "slot": "bottom",
+   "name": "灰色短裤",
+   "file": "res://assets/avatar/modular/av_bottom_shortsgrey",
+   "covers": [
+    "hips",
+    "thigh_L",
+    "thigh_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "arm_out": {
+    "f": 0.26
+   },
+   "needs": {
+    "slot": "shoes",
+    "id": "shoes_skatered",
+    "else": "bottom_jeansroll",
+    "why": "短裤只到大腿，要配带护膝长袜的滑板鞋，不然膝盖那一截是空的"
+   },
+   "v5_main": "#696466",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    }
+   ]
+  },
+  {
+   "id": "shoes_skatered",
+   "slot": "shoes",
+   "name": "红色板鞋配护膝",
+   "file": "res://assets/avatar/modular/av_shoes_skatered",
+   "covers": [
+    "foot_L",
+    "foot_R",
+    "shin_L",
+    "shin_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "low_file": "res://assets/avatar/modular/av_shoes_skatered_low",
+   "v5_main": "#9A2128",
+   "v5_tol": 2.0,
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    }
+   ]
+  },
+  {
+   "id": "hat_beaniepurple",
+   "slot": "hat",
+   "name": "紫色毛线帽",
+   "file": "res://assets/avatar/modular/av_hat_beaniepurple",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#B26DE0",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    },
+    {
+     "id": "v3",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v4",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v5",
+     "name": "焦糖",
+     "color": "#B06B36"
+    }
+   ]
+  },
+  {
+   "id": "top_in_teeheart",
+   "slot": "top_in",
+   "name": "爱心白 T",
+   "file": "res://assets/avatar/modular/av_top_in_teeheart",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f"
+   ],
+   "fit_note": "只有女生身体能穿：男生肩宽，袖子套不住手臂",
+   "v5_main": "#EDDFD6",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v3",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v4",
+     "name": "焦糖",
+     "color": "#B06B36"
+    },
+    {
+     "id": "v5",
+     "name": "珊瑚橘",
+     "color": "#F08A5D"
+    }
+   ]
+  },
+  {
+   "id": "bottom_cargoblack",
+   "slot": "bottom",
+   "name": "黑色工装裤",
+   "file": "res://assets/avatar/modular/av_bottom_cargoblack",
+   "covers": [
+    "hips",
+    "thigh_L",
+    "thigh_R",
+    "shin_L",
+    "shin_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#2C2524",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    }
+   ]
+  },
+  {
+   "id": "shoes_sneakerpink",
+   "slot": "shoes",
+   "name": "粉白运动鞋",
+   "file": "res://assets/avatar/modular/av_shoes_sneakerpink",
+   "covers": [
+    "foot_L",
+    "foot_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5_main": "#3A2C2B",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    }
+   ]
+  },
+  {
+   "id": "hat_caporange",
+   "slot": "hat",
+   "name": "橙色棒球帽",
+   "file": "res://assets/avatar/modular/av_hat_caporange",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "m",
+    "f"
+   ],
+   "v5_main": "#D7611D",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "藏青",
+     "color": "#263252"
+    }
+   ]
+  },
+  {
+   "id": "top_in_varsity",
+   "slot": "top_in",
+   "name": "藏蓝棒球夹克",
+   "file": "res://assets/avatar/modular/av_top_in_varsity",
+   "covers": [
+    "chest",
+    "belly",
+    "back_upper",
+    "back_lower",
+    "upperarm_L",
+    "upperarm_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "m",
+    "f"
+   ],
+   "covers_more": {
+    "m": [
+     "forearm_L",
+     "forearm_R"
+    ]
+   },
+   "v5_main": "#222B4A",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "薰衣草",
+     "color": "#B6A2DE"
+    },
+    {
+     "id": "v5",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    }
+   ]
+  },
+  {
+   "id": "bottom_cargogrey",
+   "slot": "bottom",
+   "name": "灰色工装裤",
+   "file": "res://assets/avatar/modular/av_bottom_cargogrey",
+   "covers": [
+    "hips",
+    "thigh_L",
+    "thigh_R",
+    "shin_L",
+    "shin_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "m",
+    "f"
+   ],
+   "arm_out": {
+    "f": 0.26
+   },
+   "v5_main": "#767374",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "奶白",
+     "color": "#F1ECE2"
+    },
+    {
+     "id": "v2",
+     "name": "雾粉",
+     "color": "#F0B3C4"
+    },
+    {
+     "id": "v3",
+     "name": "薄荷",
+     "color": "#8FD8C2"
+    },
+    {
+     "id": "v4",
+     "name": "芥末黄",
+     "color": "#D8B23E"
+    },
+    {
+     "id": "v5",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    }
+   ]
+  },
+  {
+   "id": "shoes_sneakerwhite",
+   "slot": "shoes",
+   "name": "白色运动鞋",
+   "file": "res://assets/avatar/modular/av_shoes_sneakerwhite",
+   "covers": [
+    "foot_L",
+    "foot_R"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "m",
+    "f"
+   ],
+   "v5_main": "#DFDDDE",
+   "v5_variants": [
+    {
+     "id": "v1",
+     "name": "炭黑",
+     "color": "#2B2B30"
+    },
+    {
+     "id": "v2",
+     "name": "克莱因蓝",
+     "color": "#2A45C2"
+    },
+    {
+     "id": "v3",
+     "name": "樱桃红",
+     "color": "#C33241"
+    },
+    {
+     "id": "v4",
+     "name": "焦糖",
+     "color": "#B06B36"
+    },
+    {
+     "id": "v5",
+     "name": "珊瑚橘",
+     "color": "#F08A5D"
+    }
+   ]
+  },
+  {
+   "id": "glasses_round",
+   "slot": "glasses",
+   "name": "圆框眼镜",
+   "file": "res://assets/avatar/modular/av_glasses_round",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  },
+  {
+   "id": "glasses_square",
+   "slot": "glasses",
+   "name": "黑框眼镜",
+   "file": "res://assets/avatar/modular/av_glasses_square",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  },
+  {
+   "id": "glasses_heart",
+   "slot": "glasses",
+   "name": "爱心墨镜",
+   "file": "res://assets/avatar/modular/av_glasses_heart",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  },
+  {
+   "id": "glasses_star",
+   "slot": "glasses",
+   "name": "星星派对眼镜",
+   "file": "res://assets/avatar/modular/av_glasses_star",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  },
+  {
+   "id": "acc2_catband",
+   "slot": "acc2",
+   "name": "猫耳发箍",
+   "file": "res://assets/avatar/modular/av_acc2_catband",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  },
+  {
+   "id": "acc2_bow",
+   "slot": "acc2",
+   "name": "蝴蝶结",
+   "file": "res://assets/avatar/modular/av_acc2_bow",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  },
+  {
+   "id": "acc2_starclip",
+   "slot": "acc2",
+   "name": "星星发夹",
+   "file": "res://assets/avatar/modular/av_acc2_starclip",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  },
+  {
+   "id": "hat_beret",
+   "slot": "hat",
+   "name": "贝雷帽",
+   "file": "res://assets/avatar/modular/av_hat_beret",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  },
+  {
+   "id": "hat_bucket",
+   "slot": "hat",
+   "name": "渔夫帽",
+   "file": "res://assets/avatar/modular/av_hat_bucket",
+   "covers": [],
+   "colors": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "zones": [
+    "（不换色）",
+    "（不换色）",
+    "（不换色）"
+   ],
+   "palette": [
+    [
+     "#FFFFFF",
+     "#FFFFFF",
+     "#FFFFFF"
+    ]
+   ],
+   "generated": true,
+   "no_recolor": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "v5": true,
+   "src": "程序建模（v5 新配饰）"
+  }
+ ],
+ "props": [
+  {
+   "id": "lantern",
+   "name": "灯笼",
+   "file": "res://assets/avatar/placeholder/av_prop_lantern",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#FFD98A",
+    "#6B5440",
+    "#C9A45C"
+   ],
+   "emit": 0.35,
+   "placeholder": true
+  },
+  {
+   "id": "mic",
+   "name": "麦克风",
+   "file": "res://assets/avatar/placeholder/av_prop_mic",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#2A2730",
+    "#C8CCD4",
+    "#FF7BA9"
+   ],
+   "emit": 0.0,
+   "placeholder": true
+  },
+  {
+   "id": "t_microphone",
+   "name": "麦克风（正式）",
+   "glb": "res://assets/avatar/props/prop_microphone_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.28,
+   "off": [
+    -0.0505,
+    -0.0457,
+    -0.0167
+   ],
+   "colors": [
+    "#C8CCD4",
+    "#C8CCD4",
+    "#C8CCD4"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.2349,
+    -0.4684,
+    0.8517,
+    0.7084,
+    0.6825,
+    0.1799,
+    -0.6655,
+    0.5611,
+    0.4922
+   ]
+  },
+  {
+   "id": "t_lightstick",
+   "name": "应援棒",
+   "glb": "res://assets/avatar/props/prop_lightstick_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.3,
+   "off": [
+    -0.0363,
+    -0.0398,
+    -0.0053
+   ],
+   "colors": [
+    "#FF7BA9",
+    "#FF7BA9",
+    "#FF7BA9"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.2615,
+    -0.4423,
+    0.8579,
+    0.6944,
+    0.7035,
+    0.151,
+    -0.6703,
+    0.5563,
+    0.4911
+   ]
+  },
+  {
+   "id": "t_lantern",
+   "name": "灯笼（正式）",
+   "glb": "res://assets/avatar/props/prop_lantern_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.3,
+   "off": [
+    -0.2958,
+    -0.0373,
+    0.0378
+   ],
+   "colors": [
+    "#FFD98A",
+    "#FFD98A",
+    "#FFD98A"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.1633,
+    -0.534,
+    0.8296,
+    0.9819,
+    0.1693,
+    -0.0843,
+    -0.0955,
+    0.8284,
+    0.552
+   ]
+  },
+  {
+   "id": "t_camera",
+   "name": "相机",
+   "glb": "res://assets/avatar/props/prop_camera_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.17,
+   "off": [
+    -0.0735,
+    0.0662,
+    0.0329
+   ],
+   "colors": [
+    "#3A3A44",
+    "#3A3A44",
+    "#3A3A44"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.1633,
+    -0.534,
+    0.8296,
+    0.9819,
+    0.1693,
+    -0.0843,
+    -0.0955,
+    0.8284,
+    0.552
+   ]
+  },
+  {
+   "id": "t_umbrella",
+   "name": "雨伞",
+   "glb": "res://assets/avatar/props/prop_umbrella_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.95,
+   "off": [
+    -0.0432,
+    -0.02,
+    0.0449
+   ],
+   "colors": [
+    "#FF5DA2",
+    "#FF5DA2",
+    "#FF5DA2"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.5176,
+    -0.3333,
+    0.7881,
+    0.7761,
+    0.5706,
+    -0.2684,
+    -0.3602,
+    0.7506,
+    0.554
+   ]
+  },
+  {
+   "id": "t_basketball",
+   "name": "篮球",
+   "glb": "res://assets/avatar/props/prop_basketball_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.24,
+   "off": [
+    -0.1595,
+    0.0794,
+    -0.038
+   ],
+   "colors": [
+    "#E8792E",
+    "#E8792E",
+    "#E8792E"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.1633,
+    -0.534,
+    0.8296,
+    0.9819,
+    0.1693,
+    -0.0843,
+    -0.0955,
+    0.8284,
+    0.552
+   ]
+  },
+  {
+   "id": "t_skateboard",
+   "name": "滑板",
+   "glb": "res://assets/avatar/props/prop_skateboard_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.7,
+   "off": [
+    0.1046,
+    -0.004,
+    0.0241
+   ],
+   "colors": [
+    "#6AC6C0",
+    "#6AC6C0",
+    "#6AC6C0"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.0955,
+    -0.8284,
+    -0.552,
+    -0.1633,
+    0.534,
+    -0.8296,
+    0.9819,
+    0.1693,
+    -0.0843
+   ]
+  },
+  {
+   "id": "t_fishing_rod",
+   "name": "鱼竿",
+   "glb": "res://assets/avatar/props/prop_fishing_rod_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.95,
+   "off": [
+    -0.0649,
+    -0.0334,
+    0.0075
+   ],
+   "colors": [
+    "#8A6A4A",
+    "#8A6A4A",
+    "#8A6A4A"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.2135,
+    -0.4553,
+    0.8644,
+    0.494,
+    0.8136,
+    0.3065,
+    -0.8428,
+    0.3616,
+    0.3986
+   ]
+  },
+  {
+   "id": "t_sabre",
+   "name": "光剑",
+   "glb": "res://assets/avatar/props/prop_sabre_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.8,
+   "off": [
+    -0.0216,
+    -0.0555,
+    -0.0246
+   ],
+   "colors": [
+    "#7BD6FF",
+    "#7BD6FF",
+    "#7BD6FF"
+   ],
+   "src": "Tripo",
+   "basis": [
+    0.2333,
+    -0.3604,
+    0.9032,
+    0.3263,
+    0.9039,
+    0.2765,
+    -0.916,
+    0.2302,
+    0.3285
+   ]
+  },
+  {
+   "id": "t_parts_case",
+   "name": "配件箱",
+   "glb": "res://assets/avatar/props/prop_parts_case_01.glb",
+   "socket": "SOCKET_hand_R",
+   "size": 0.3,
+   "off": [
+    -0.2562,
+    -0.039,
+    0.0153
+   ],
+   "colors": [
+    "#C9A45C",
+    "#C9A45C",
+    "#C9A45C"
+   ],
+   "src": "Tripo",
+   "basis": [
+    -0.0955,
+    0.8284,
+    0.552,
+    0.9819,
+    0.1693,
+    -0.0843,
+    -0.1633,
+    0.534,
+    -0.8296
+   ]
+  },
+  {
+   "id": "t_drumstick",
+   "name": "大鼓槌",
+   "file": "res://assets/avatar/placeholder/av_prop_drumstick",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#C8925A",
+    "#FF7BA9",
+    "#2A2730"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序拼（打怪武器）"
+  },
+  {
+   "id": "t_micstand",
+   "name": "麦克风架",
+   "file": "res://assets/avatar/placeholder/av_prop_micstand",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#2A2730",
+    "#C8CCD4",
+    "#FF7BA9"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序拼（打怪武器）"
+  },
+  {
+   "id": "t_fansign",
+   "name": "应援牌",
+   "file": "res://assets/avatar/placeholder/av_prop_fansign",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#FF6FA8",
+    "#FFFFFF",
+    "#FFE08A"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_balloon",
+   "name": "气球",
+   "file": "res://assets/avatar/placeholder/av_prop_balloon",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#FF5D8F",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_icecream",
+   "name": "冰淇淋",
+   "file": "res://assets/avatar/placeholder/av_prop_icecream",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#FF9EC0",
+    "#FFF1D6",
+    "#E2A75E"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_bouquet",
+   "name": "花束",
+   "file": "res://assets/avatar/placeholder/av_prop_bouquet",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#FF7BA9",
+    "#F6E7D8",
+    "#6FBF5A"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_phone",
+   "name": "手机",
+   "file": "res://assets/avatar/placeholder/av_prop_phone",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#B9B7FF",
+    "#1A1A22",
+    "#FF8FC2"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_coffee",
+   "name": "咖啡",
+   "file": "res://assets/avatar/placeholder/av_prop_coffee",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#FFFDF8",
+    "#C9965A",
+    "#3A2A24"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_bubbletea",
+   "name": "珍珠奶茶",
+   "file": "res://assets/avatar/placeholder/av_prop_bubbletea",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#E8C39A",
+    "#2A1810",
+    "#FF7BA9"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_book",
+   "name": "书",
+   "file": "res://assets/avatar/placeholder/av_prop_book",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#3F6FD8",
+    "#FFF6E4",
+    "#FFD36E"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_guitar",
+   "name": "吉他",
+   "file": "res://assets/avatar/placeholder/av_prop_guitar",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#E8973A",
+    "#7A4A2A",
+    "#3A2418"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  },
+  {
+   "id": "t_flag",
+   "name": "应援小旗",
+   "file": "res://assets/avatar/placeholder/av_prop_flag",
+   "socket": "SOCKET_hand_R",
+   "colors": [
+    "#FFD36E",
+    "#FF5D8F",
+    "#C8925A"
+   ],
+   "emit": 0.0,
+   "placeholder": true,
+   "src": "程序建模（v5 新道具）",
+   "v5": true
+  }
+ ],
+ "props_note": "带 glb 的是 Chat 用 Tripo 做的现成道具：size = 整体大小（米），rot = 在手里转多少度（x,y,z），off = 相对手心挪多少（米）。"
+}

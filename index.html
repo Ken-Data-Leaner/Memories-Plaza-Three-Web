@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+  <link rel="icon" href="data:,">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Memories 晴日广场</title>
+    <meta name="claude:search" content="可以在浏览器里直接玩的 3D 卡通社交小镇游戏：控制一个大头潮玩角色在晴日广场里走跑跳，围着中间的大黑胶唱片逛街、进店、换装、做任务和小游戏。晴天日光、蓝天白云、隔海城市天际线，类似潮玩主题的虚拟乐园手游。">
+    <script>
+      // 页面在沙盒框架里时 localStorage 可能不能用：换成只在本次打开有效的内存存储，游戏照常跑
+      (function(){ try { var k='__t'; window.localStorage.setItem(k,'1'); window.localStorage.removeItem(k); } catch (e) { var m={}; var s={ getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null;}, setItem:function(k,v){m[k]=String(v);}, removeItem:function(k){delete m[k];}, clear:function(){m={};}, key:function(i){return Object.keys(m)[i]||null;}, get length(){return Object.keys(m).length;} }; try { Object.defineProperty(window,'localStorage',{value:s,configurable:true}); } catch(e2){} } })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DyxC-weX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B2klNL5n.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud"></div>
+    <div id="joy"><div class="knob"></div></div>
+    <div id="fps"></div>
+    <div id="loading"><div class="title">MEMORIES</div><div class="bar"><div id="loading-bar"></div></div><div id="loading-text">加载中</div></div>
+    <script>
+      // 线上页面：glb 放在页面资源里（pk/blobs.json 给地址），人物/音效/换装/行走图小文件打成几个 zip 包（pk/index.json 给偏移）；本地开发没有这两个表就照常走网络
+      (function(){ var of=window.fetch.bind(window), TB=null, P={};
+        var T={glb:'model/gltf-binary',json:'application/json',webp:'image/webp',png:'image/png',mp3:'audio/mpeg',wav:'audio/wav',bin:'application/octet-stream'};
+        function j(u){ return of(u).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}); }
+        function tb(){ return TB||(TB=Promise.all([j('assets/pk/index.json'),j('assets/pk/blobs.json')])); }
+        function url(t,rel){ return (t[1]&&t[1][rel])||('assets/'+rel); }
+        function pk(t,n){ return P[n]||(P[n]=of(url(t,'pk/'+n)).then(function(r){ if(!r.ok) throw new Error('pack '+n); return r.arrayBuffer(); })); }
+        window.fetch=function(u,o){ var s=typeof u==='string'?u:(u&&u.url)||String(u), m=null;
+          try { m=/\/assets\/(.+)$/.exec(decodeURIComponent(new URL(s,location.href).pathname)); } catch(e){}
+          if(!m||m[1].indexOf('pk/')===0) return of(u,o);
+          return tb().then(function(t){ var rel=m[1], e=t[0]&&t[0][rel];
+            if(t[1]&&t[1][rel]) return of(t[1][rel]);
+            if(!e){ if(t[0]&&/^(av|audio|wear)\//.test(rel)) return new Response('',{status:404}); return of(u,o); }
+            return pk(t,e[0]).then(function(b){ var ext=rel.split('.').pop(); return new Response(b.slice(e[1],e[1]+e[2]),{status:200,headers:{'Content-Type':T[ext]||'application/octet-stream','Content-Length':String(e[2])}}); }); }); };
+      })();
+    </script>
+  </body>
+</html>

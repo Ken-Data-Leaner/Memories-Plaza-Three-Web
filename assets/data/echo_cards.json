@@ -1,0 +1,251 @@
+{
+ "_note": "回声卡和怪规则（《GAME_玩法诊断与方案_地下城_v0.1_1127》3.4）。下潜（dive_run.gd）和以后剑斗的地下城怪层共用这张表。卡：每次歇脚三选一，只在这一趟有效；一半「让你更稳」（steady），一半「让你敢冒险」（bold）。规则：每层门口写明，第 1 到 3 层各带 0 或 1 条，往下越来越多。今天所有人同一套（种子只按日期）。",
+ "cards": [
+  {
+   "id": "wide",
+   "name": "宽心",
+   "desc": "完美判定放宽三成",
+   "kind": "steady",
+   "col": "8ff0c8"
+  },
+  {
+   "id": "gold2",
+   "name": "金咚咚",
+   "desc": "鼓场的金色咚咚多一倍",
+   "kind": "bold",
+   "col": "ffd23f",
+   "game": "drums"
+  },
+  {
+   "id": "guard",
+   "name": "护拍",
+   "desc": "每层第一次失误不算",
+   "kind": "steady",
+   "col": "9fb3de"
+  },
+  {
+   "id": "half",
+   "name": "留一半",
+   "desc": "断连击时保留一半连击数",
+   "kind": "steady",
+   "col": "c9b8ff"
+  },
+  {
+   "id": "wick",
+   "name": "多一芯",
+   "desc": "灯芯马上加一格",
+   "kind": "steady",
+   "col": "ffb347"
+  },
+  {
+   "id": "fast",
+   "name": "快歌",
+   "desc": "下一层判定窄一成五，装罐多三成",
+   "kind": "bold",
+   "col": "ff7a66"
+  },
+  {
+   "id": "friend",
+   "name": "好朋友",
+   "desc": "鼓场两只同时亮的时候，有一只咚咚替你敲掉一只",
+   "kind": "steady",
+   "col": "6cc0a2",
+   "game": "drums"
+  },
+  {
+   "id": "goldlane",
+   "name": "金道",
+   "desc": "矿道多一排金声晶（一颗算三颗），落石也在这条道上",
+   "kind": "bold",
+   "col": "ffd23f",
+   "game": "cart"
+  },
+  {
+   "id": "charge",
+   "name": "蓄力",
+   "desc": "石台的大噪音提前来、来得多，劈中一半以上装罐翻倍",
+   "kind": "bold",
+   "col": "a894ff",
+   "game": "fence"
+  },
+  {
+   "id": "echo",
+   "name": "共鸣",
+   "desc": "今天金光照着的那一层，装罐再翻倍",
+   "kind": "bold",
+   "col": "ffe08a"
+  },
+    {"id": "magnet", "name": "吸晶", "desc": "往下走的路上，三米内的声晶自己飞过来", "kind": "steady", "col": "9ff6ff", "walk": true}
+ ],
+ "rules": [
+  {
+   "id": "flash",
+   "name": "一闪就灭",
+   "desc": "咚咚只亮半拍",
+   "game": "drums"
+  },
+  {
+   "id": "pair",
+   "name": "两只一起亮",
+   "desc": "每小节都有两只同时亮",
+   "game": "drums"
+  },
+  {
+   "id": "goldrain",
+   "name": "金色雨",
+   "desc": "金色咚咚很多，但判定窗口窄",
+   "game": "drums"
+  },
+  {
+   "id": "twolane",
+   "name": "两条道",
+   "desc": "中间那条道堆满落石，只剩两边",
+   "game": "cart"
+  },
+  {
+   "id": "oneway",
+   "name": "单向快攻",
+   "desc": "噪音只从一个方向来，飞得快一倍",
+   "game": "fence"
+  },
+  {
+   "id": "double",
+   "name": "双层噪音多一倍",
+   "desc": "两下的噪音多一倍",
+   "game": "fence"
+  },
+  {
+   "id": "rush",
+   "name": "末段加速",
+   "desc": "最后三小节更密",
+   "game": "any"
+  }
+ ],
+ "rule_count": [
+  0,
+  0,
+  1,
+  1,
+  0,
+  1,
+  1,
+  2,
+  0,
+  2,
+  2,
+  3,
+  0
+ ],
+ "rule_from_layer": 2,
+ "milestones": [
+  {
+   "depth": 3,
+   "id": "lamps",
+   "name": "广场多亮了一串灯",
+   "desc": "大鼓面上空挂起一圈灯笼"
+  },
+  {
+   "depth": 6,
+   "id": "neighbor",
+   "name": "一位居民搬来了",
+   "desc": "广场上多了一只会唱低音的咚咚"
+  },
+  {
+   "depth": 9,
+   "id": "drumrim",
+   "name": "大鼓面镶了金边",
+   "desc": "广场中间那面大鼓亮起一圈金"
+  },
+  {
+   "depth": 12,
+   "id": "beam",
+   "name": "井口的光变成金色光柱",
+   "desc": "全镇都看得见"
+  }
+ ],
+ "echo_chip": {
+  "from_layer": 5,
+  "chance": 0.35,
+  "sure_layer": 6
+ },
+ "loop": {
+  "period": 4,
+  "max_layer": 12
+ },
+ "_note_duel": "打怪第 4 批（《GAME_玩法方案_打怪完整版_v0.3》3.2）：剑斗波和波之间三选一，只在这个巢里有效。放在同一张表里，和下潜的 cards 分开一栏（下潜只抽 cards，剑斗只抽 duel_cards）。needs = 要先有的东西（partner = 伙伴，第 5 批才有，之前不抽）。",
+ "duel_cards": [
+  {
+   "id": "d_gold",
+   "name": "金剑",
+   "desc": "踩拍子伤害再加 1",
+   "col": "ffd23f"
+  },
+  {
+   "id": "d_shell",
+   "name": "厚壳",
+   "desc": "多一颗心",
+   "col": "ff8fb1"
+  },
+  {
+   "id": "d_quick",
+   "name": "快手",
+   "desc": "闪的间隔减半",
+   "col": "8ff0c8"
+  },
+  {
+   "id": "d_echo",
+   "name": "回响",
+   "desc": "每一下劈在半秒后自动再打一下，伤害减半",
+   "col": "c9b8ff"
+  },
+  {
+   "id": "d_chain",
+   "name": "连锁",
+   "desc": "打碎一只怪时炸一下，伤到旁边的",
+   "col": "ff7a66"
+  },
+  {
+   "id": "d_warm",
+   "name": "热场",
+   "desc": "大招一开始就有一半",
+   "col": "ffb347"
+  },
+  {
+   "id": "d_slow",
+   "name": "慢歌",
+   "desc": "所有怪慢一成，但宝箱少一格",
+   "col": "9fb3de"
+  },
+  {
+   "id": "d_fast",
+   "name": "快歌",
+   "desc": "所有怪快一成，宝箱多一格",
+   "col": "ff4f8b"
+  },
+  {
+   "id": "d_duet",
+   "name": "双人舞",
+   "desc": "伙伴的技能间隔减半",
+   "col": "6cc0a2",
+   "needs": "partner"
+  },
+  {
+   "id": "d_encore",
+   "name": "安可票",
+   "desc": "这个巢输了可以原地起来一次",
+   "col": "ffe08a"
+  },
+  {
+   "id": "d_offkey",
+   "name": "走调",
+   "desc": "所有怪的血减两成，但它们全都早半拍出招",
+   "col": "a894ff"
+  },
+  {
+   "id": "d_full",
+   "name": "满场",
+   "desc": "小听众丢的音符加倍",
+   "col": "7fe0ff"
+  }
+ ]
+}

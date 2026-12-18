@@ -1,0 +1,3067 @@
+{
+ "_说明": "嘘声来袭（《GAME_开发提示词_v0.2_1116》第 3 节 / 提示词 6）的配置。变种、能力、数值、怕哪类回应、台词全在这里。台词全部「待艺人团队审」：酸话泛泛的，不影射任何真实的人和事；回应卡全是正面的，不骂人、不人身攻击、不替艺人回应任何真实争议。游戏里玩家看得到的文字不出现那两个字（见提示词 6），这里也不写。",
+ "review_status": "待艺人团队审",
+ "rules": {
+  "omen_s": 5.0,
+  "scene_cooldown_s": 600,
+  "rewarded_per_day": 3,
+  "after_reward_cooldown_s": 1200,
+  "wait_min_s": 45,
+  "wait_max_s": 110,
+  "mischief_s": 180,
+  "approach_m": 7.0,
+  "arena_r": 5.5,
+  "scenes": [
+   "island",
+   "core",
+   "space"
+  ],
+  "never": [
+   "mirror_lake",
+   "minigame",
+   "cutscene",
+   "guided",
+   "prologue"
+  ]
+ },
+ "rewards": {
+  "debate": {
+   "shards": 2,
+   "coins": 5,
+   "convert": 1
+  },
+  "fight": {
+   "parts": 3,
+   "coins": 15
+  },
+  "after_daily": {
+   "coins": 5
+  },
+  "part_pool": {
+   "island": [
+    "part_gear",
+    "part_cell",
+    "part_plate"
+   ],
+   "core": [
+    "part_gear",
+    "part_cell",
+    "part_plate",
+    "part_chip",
+    "part_cable"
+   ],
+   "space": [
+    "part_chip",
+    "part_cable",
+    "part_plate"
+   ]
+  }
+ },
+ "story": {
+  "act2_core": {
+   "anger": 1.3,
+   "wave_add": 1,
+   "cooldown": 0.8,
+   "note": "第二幕：声核越裂，地心来的越多、越凶"
+  },
+  "act3_core": {
+   "anger": 0.8,
+   "wave_add": -1,
+   "cooldown": 1.5,
+   "note": "第三幕领悟以后：地心的变少、变弱"
+  },
+  "act4_space": {
+   "anger": 1.0,
+   "wave_add": 0,
+   "cooldown": 1.0,
+   "note": "第四幕（首飞以后）：转到太空干扰广播"
+  }
+ },
+ "variants": {
+  "xiaoxu": {
+   "name": "小嘘嘘",
+   "scene": "island",
+   "act": "第一幕",
+   "look": "拳头大的黑毛球，一张大嘴，头上冒「嘘」字",
+   "ability": "跳来跳去、往墙上涂「嘘」、吐小黑泡泡",
+   "weak": "笑",
+   "size": 0.55,
+   "anger": 100,
+   "fight": {
+    "hp": 1,
+    "wave": [
+     3,
+     5
+    ],
+    "speed": 2.4,
+    "attacks": [
+     "bubble",
+     "hop"
+    ],
+    "tip": "一下就碎"
+   },
+   "mischief": "graffiti",
+   "codex": "黑胶砸下来那天，跟着一起碎出来的小嘘声。还没长大，喊得最响的是「嘘」字。其实它只是想有人听它说话。"
+  },
+  "huiyin": {
+   "name": "回音嘘",
+   "scene": "core",
+   "act": "第二幕",
+   "look": "半透明灰紫色，身上一圈圈回声波纹",
+   "ability": "被打中分成两只小的；把你上一句回应歪着重复一遍",
+   "weak": "理",
+   "size": 0.8,
+   "anger": 100,
+   "fight": {
+    "hp": 3,
+    "wave": [
+     1,
+     2
+    ],
+    "speed": 2.0,
+    "attacks": [
+     "bubble",
+     "echo"
+    ],
+    "split": true,
+    "tip": "在拍子上打中就不分裂"
+   },
+   "mischief": "lantern",
+   "codex": "在深渊里听自己的回声听久了，只会把别人的话歪着再说一遍。讲清楚道理，它就跟不上了。"
+  },
+  "citou": {
+   "name": "刺头嘘",
+   "scene": "core",
+   "act": "第二幕",
+   "look": "浑身插着晶体刺（断章取义）",
+   "ability": "冲撞；正面打不动",
+   "weak": "理",
+   "size": 0.95,
+   "anger": 110,
+   "fight": {
+    "hp": 3,
+    "wave": [
+     1,
+     1
+    ],
+    "speed": 4.6,
+    "attacks": [
+     "charge"
+    ],
+    "armored": true,
+    "tip": "先格挡，再反击"
+   },
+   "mischief": "graffiti",
+   "codex": "把听到的话掰成一根根尖刺插在身上，只记得最扎人的那一句。把整句话讲完，刺就掉了。"
+  },
+  "shuaping": {
+   "name": "刷屏机",
+   "scene": "space",
+   "act": "第四幕",
+   "look": "一群小无人机，屏幕上滚着「???」「!!!」",
+   "ability": "编队飞、齐射文字弹幕；挡住城市的灯",
+   "weak": "乐",
+   "size": 0.5,
+   "anger": 100,
+   "fight": {
+    "hp": 1,
+    "wave": [
+     5,
+     5
+    ],
+    "speed": 3.0,
+    "attacks": [
+     "barrage"
+    ],
+    "leader": true,
+    "tip": "先打掉领头那一架，队形就散"
+   },
+   "mischief": "block_city",
+   "codex": "一群只会发「???」「!!!」的小无人机，跟着领头那一架飞。音乐一响，屏幕上就滚不动了。"
+  },
+  "ganrao": {
+   "name": "干扰塔",
+   "scene": "space",
+   "act": "第四幕",
+   "look": "一座会走的信号塔，头顶一圈杂讯",
+   "ability": "给周围的嘘声怪套护盾；让 FM 的广播变成杂音",
+   "weak": "乐",
+   "size": 1.3,
+   "anger": 120,
+   "fight": {
+    "hp": 5,
+    "wave": [
+     1,
+     1
+    ],
+    "escort": 2,
+    "speed": 1.2,
+    "attacks": [
+     "shield",
+     "pulse"
+    ],
+    "tower": true,
+    "tip": "先拆塔，再打别的"
+   },
+   "mischief": "static",
+   "codex": "一座会走的信号塔，头顶转着一圈杂讯，专挑电台播得正好的时候来。给它听一段真正的广播。"
+  },
+  "juxiang": {
+   "name": "嘘声巨像",
+   "scene": "island",
+   "act": "季终",
+   "look": "所有嘘声怪拼成的大家伙",
+   "ability": "三段：开打 → 对嘴 → 全场合唱",
+   "weak": "理乐笑",
+   "size": 2.4,
+   "anger": 150,
+   "boss": true,
+   "fight": {
+    "hp": 10,
+    "wave": [
+     1,
+     1
+    ],
+    "speed": 1.0,
+    "attacks": [
+     "slam",
+     "barrage",
+     "bubble"
+    ],
+    "tip": "第一段开打；第二段以理服人（三类都要）；第三段全场合唱"
+   },
+   "mischief": "",
+   "codex": "季终的时候，所有还没被听见的嘘声拼成了一个大家伙。打不倒它，也吵不过它——只能一起把歌唱完。"
+  },
+  "dasang": {
+   "name": "大嗓门",
+   "scene": "island",
+   "act": "节拍剑斗",
+   "look": "上小下大的喇叭形，整个身体是一张嘴，脚很短。黑灰壳加橙色",
+   "ability": "吸一大口气把你往它那边拉，然后朝前面吼一大片",
+   "weak": "",
+   "size": 0.62,
+   "anger": 100,
+   "review": "待艺人团队审",
+   "fight": {
+    "hp": 5,
+    "tip": "它吸气时别站在它前面那一片：绕到侧面或者闪开"
+   },
+   "codex": "一个只会把音量开到最大的喇叭。它不是想说什么，只是怕自己没被听见。打碎了，里面是一个吹小号的小听众。"
+  },
+  "qiangpai": {
+   "name": "抢拍嘘",
+   "scene": "island",
+   "act": "节拍剑斗",
+   "look": "细长的节拍器形，头上一根摆针来回晃。黑灰壳加柠檬黄",
+   "ability": "别的怪都落在拍子上，只有它早半拍",
+   "weak": "",
+   "size": 0.58,
+   "anger": 100,
+   "review": "待艺人团队审",
+   "fight": {
+    "hp": 4,
+    "tip": "它的黄线早半拍落下：看到黄线就提前闪"
+   },
+   "codex": "一只着急的节拍器，总比大家早半拍。不是坏，是怕跟不上。打碎了，里面是一个打响板的小听众。"
+  },
+  "wuer": {
+   "name": "捂耳嘘",
+   "scene": "island",
+   "act": "节拍剑斗",
+   "look": "圆滚滚，两只大手死死捂着耳朵，闭着眼。黑灰壳加灰蓝",
+   "ability": "捂着耳朵什么都不听：普通的劈打不动它",
+   "weak": "",
+   "size": 0.66,
+   "anger": 100,
+   "review": "待艺人团队审",
+   "fight": {
+    "hp": 6,
+    "tip": "踩着拍子劈才打得动它"
+   },
+   "codex": "把耳朵捂得紧紧的，谁的话都不听。只有踩在拍子上的那一下，它才听得见。打碎了，里面是一个戴耳机、跟着点头的小听众。"
+  },
+  "choir": {
+   "name": "嘘声合唱团",
+   "scene": "island",
+   "act": "第一幕",
+   "look": "五只小嘘嘘叠成的罗汉，最上面一只拿指挥棒",
+   "ability": "整摞跳砸、散开按指挥棒出招、叠成五张嘴轮流吼",
+   "weak": "按顺序",
+   "size": 0.55,
+   "anger": 100,
+   "fight": {
+    "hp": 1,
+    "wave": [
+     1,
+     1
+    ],
+    "speed": 1.0,
+    "attacks": [
+     "hop"
+    ],
+    "tip": "周末大巢的 Boss"
+   },
+   "mischief": "graffiti",
+   "codex": "周末大巢里的嘘声合唱团。指挥棒指到谁，谁就开嗓。"
+  },
+  "choir_big": {
+   "name": "嘘声合唱团",
+   "scene": "island",
+   "act": "第一幕",
+   "look": "叠成一只的大怪，身上长了五张嘴",
+   "ability": "整摞跳砸、散开按指挥棒出招、叠成五张嘴轮流吼",
+   "weak": "按顺序",
+   "size": 0.55,
+   "anger": 100,
+   "fight": {
+    "hp": 1,
+    "wave": [
+     1,
+     1
+    ],
+    "speed": 1.0,
+    "attacks": [
+     "hop"
+    ],
+    "tip": "周末大巢的 Boss"
+   },
+   "mischief": "graffiti",
+   "codex": "周末大巢里的嘘声合唱团。指挥棒指到谁，谁就开嗓。"
+  },
+  "menshen": {
+   "name": "闷声嘘",
+   "scene": "duel",
+   "size": 0.62,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  },
+  "gunshi": {
+   "name": "滚石嘘",
+   "scene": "duel",
+   "size": 0.55,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  },
+  "diaodeng": {
+   "name": "吊灯嘘",
+   "scene": "duel",
+   "size": 0.5,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  },
+  "yanjiang": {
+   "name": "岩浆嗝",
+   "scene": "duel",
+   "size": 0.6,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  },
+  "shizhong": {
+   "name": "失重嘘",
+   "scene": "duel",
+   "size": 0.55,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  },
+  "kadai": {
+   "name": "卡带嘘",
+   "scene": "duel",
+   "size": 0.5,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  },
+  "kou": {
+   "name": "回音巨口",
+   "scene": "duel",
+   "size": 1.0,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  },
+  "kou_hand": {
+   "name": "巨口的手",
+   "scene": "duel",
+   "size": 0.75,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  },
+  "sat": {
+   "name": "杂讯卫星",
+   "scene": "duel",
+   "size": 0.75,
+   "anger": 100,
+   "fight": {
+    "hp": 1
+   },
+   "codex": ""
+  }
+ },
+ "taunts": {
+  "_说明": "酸话：泛泛的，不点名、不影射真实事件。每句「待艺人团队审」。",
+  "common": [
+   "又是这种歌？",
+   "有什么好听的。",
+   "吵死了！",
+   "嘘——",
+   "听不懂。",
+   "就这？",
+   "我才不听呢。",
+   "下一首吧。"
+  ],
+  "xiaoxu": [
+   "嘘嘘嘘！",
+   "这首歌，嘘——",
+   "我比你大声！",
+   "跳不起来吧？略略略。"
+  ],
+  "huiyin": [
+   "……你刚才说什么？嘘——",
+   "听来听去都一个样。",
+   "回声都比你响。",
+   "我早就听腻了。"
+  ],
+  "citou": [
+   "我只听到一句，就够了。",
+   "前面后面我不管。",
+   "那句话，我记住了！",
+   "哼，扎不扎？"
+  ],
+  "shuaping": [
+   "？？？",
+   "！！！",
+   "刷屏刷屏刷屏——",
+   "听不见听不见～"
+  ],
+  "ganrao": [
+   "沙沙沙……信号没了。",
+   "广播？只剩杂音啦。",
+   "这座城听不到你。",
+   "滋——滋——"
+  ],
+  "juxiang": [
+   "所有的嘘声，都在这里。",
+   "这么多声音，你听得过来吗？",
+   "唱啊，看谁先停。",
+   "嘘——————"
+  ]
+ },
+ "responses": {
+  "_说明": "回应卡：理（讲道理）、乐（唱一段给它听）、笑（幽默化解）。全是正面的；不骂人、不人身攻击、不替艺人回应任何真实争议。每句「待艺人团队审」。",
+  "理": [
+   "先听完再说，好不好？",
+   "每首歌都有人等了很久。",
+   "不喜欢也没关系，换一首听听？",
+   "整句话听完，意思就不一样了。",
+   "你喜欢什么歌？说来听听。",
+   "说出来的话，也要有人好好听。",
+   "我们一起把这段听完。",
+   "大家的耳朵都不一样，很正常。"
+  ],
+  "乐": [
+   "♪ la do mi——你也来哼一句？",
+   "那我唱给你听：♪ 啦啦——",
+   "耳机分你一半，听这段副歌。",
+   "跟着拍子，咚、咚、嗒！",
+   "这一段鼓点，你一定喜欢。",
+   "♪ 一起唱，就不吵了。",
+   "电台为你点了一首。",
+   "调高一点音量，听——"
+  ],
+  "笑": [
+   "吵死了？那我小声唱～",
+   "你这是在给我打拍子吗？",
+   "嘘得真准，要不要来打鼓？",
+   "就这？还有下一首呢！",
+   "你的嘴好大，唱歌一定好听。",
+   "嘘——这是今天最好听的嘘。",
+   "别跳啦，跳得比我还有节奏。",
+   "听不懂？我也常常听不懂我自己。"
+  ]
+ },
+ "calm_lines": {
+  "_说明": "火气归零、安静下来时说的话（变成小听众前）。待艺人团队审。",
+  "all": [
+   "……其实，挺好听的。",
+   "那……再放一遍？",
+   "我能跟着你走一段吗？",
+   "原来你是这么唱的。",
+   "嗯……下一首也想听。"
+  ]
+ },
+ "ui": {
+  "choose_title": "嘘声来袭！",
+  "debate": "以理服人",
+  "fight": "直接开打",
+  "omen": "远处传来一声「嘘——」",
+  "ignored": "它在附近捣乱……3 分钟后会自己散掉",
+  "won_debate": "转粉了！它变成了一只小听众",
+  "won_fight": "它「啵」地碎成了音符",
+  "dazed": "被嘘懵了……这一波就算了（没有奖励，不扣东西）",
+  "global": "今天全服转粉 %d 只",
+  "weak_hint": "它好像怕「%s」",
+  "types": {
+   "理": "讲道理",
+   "乐": "唱给它听",
+   "笑": "幽默化解"
+  }
+ },
+ "listener": {
+  "colors": [
+   "ff8fb1",
+   "7fe0ff",
+   "ffd86b"
+  ],
+  "max_shown": 12,
+  "follow_s": 12.0
+ },
+ "codex_pages": [
+  "xiaoxu",
+  "dasang",
+  "qiangpai",
+  "wuer",
+  "huiyin",
+  "citou",
+  "shuaping",
+  "ganrao",
+  "juxiang",
+  "converts"
+ ],
+ "global_sim": {
+  "base": 1870,
+  "per_min": 3
+ },
+ "duel": {
+  "_说明": "节拍剑斗（第 1、2 批）。手感的数都在这里，改了重开游戏生效。时间单位秒、距离单位米。",
+  "arena_r": 5.0,
+  "cam_zoom": 13.0,
+  "mob_scale": 1.0,
+  "hearts": 5,
+  "hurt_inv": 1.0,
+  "hurt_push": 0.5,
+  "combo_window": 0.8,
+  "spread": 1.7,
+  "slash": {
+   "dmg": 1,
+   "reach": 2.3,
+   "max_targets": 2,
+   "hitstop": 0.05,
+   "push": 0.6,
+   "stagger": 0.35,
+   "cd": 0.2
+  },
+  "sweep": {
+   "dmg": 2,
+   "reach": 2.6,
+   "hitstop": 0.09,
+   "push": 2.5,
+   "stun": 0.8,
+   "shake": 0.28,
+   "cd": 0.36,
+   "fly_dmg": 1,
+   "fly_r": 0.9
+  },
+  "dodge": {
+   "dist": 4.0,
+   "move_t": 0.2,
+   "inv": 0.35,
+   "cd": 0.6
+  },
+  "mobs": {
+   "xiaoxu": {
+    "hp": 3,
+    "speed": 2.2,
+    "keep": 3.3,
+    "back_off": 1.8,
+    "attacks": [
+     "slam",
+     "bubble"
+    ],
+    "slam_r": 1.2,
+    "jump_t": 0.36,
+    "bubble_speed": 4.2,
+    "bubble_len": 6.5,
+    "name": "小嘘嘘",
+    "tele_beats": 1.0,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "triple"
+    ],
+    "triple_r": 1.1,
+    "triple_n": 2,
+    "inst": "maracas",
+    "color": "ff8fb1"
+   },
+   "daxu": {
+    "model": "xiaoxu",
+    "scale": 1.45,
+    "elite": true,
+    "name": "大嘘嘘",
+    "hp": 16,
+    "speed": 1.6,
+    "keep": 3.6,
+    "back_off": 2.2,
+    "attacks": [
+     "bigslam",
+     "fan",
+     "triple"
+    ],
+    "big_r": 3.0,
+    "triple_r": 1.4,
+    "triple_n": 3,
+    "fan_n": 5,
+    "fan_deg": 60,
+    "jump_t": 0.5,
+    "bubble_speed": 4.6,
+    "bubble_len": 7.0,
+    "tele_beats": 1.5,
+    "gap_beats": 3,
+    "rage_gap_beats": 2,
+    "rage_at": 0.5,
+    "rage_s": 1.2,
+    "rage_scale": 1.15,
+    "rage_spawn": "xiaoxu",
+    "inst": "maracas",
+    "color": "ff8fb1"
+   },
+   "dasang": {
+    "name": "大嗓门",
+    "hp": 5,
+    "speed": 1.7,
+    "keep": 3.6,
+    "back_off": 1.8,
+    "attacks": [
+     "roar"
+    ],
+    "roar_deg": 90,
+    "roar_len": 6.0,
+    "roar_push": 3.0,
+    "pull": 1.6,
+    "tele_beats": 1.5,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "roar2"
+    ],
+    "inst": "trumpet",
+    "color": "ffa040"
+   },
+   "qiangpai": {
+    "name": "抢拍嘘",
+    "hp": 4,
+    "speed": 2.4,
+    "keep": 3.4,
+    "back_off": 1.8,
+    "attacks": [
+     "thrust"
+    ],
+    "thrust_len": 5.0,
+    "thrust_w": 0.55,
+    "early_beats": 0.5,
+    "tele_beats": 1.5,
+    "dash_t": 0.16,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "thrust2"
+    ],
+    "inst": "castanets",
+    "color": "ffe14d"
+   },
+   "wuer": {
+    "name": "捂耳嘘",
+    "hp": 6,
+    "speed": 1.5,
+    "keep": 3.0,
+    "back_off": 1.6,
+    "attacks": [
+     "sit",
+     "bump"
+    ],
+    "slam_r": 1.4,
+    "jump_t": 0.42,
+    "bump_len": 3.0,
+    "bump_w": 0.6,
+    "dash_t": 0.22,
+    "tele_beats": 1.0,
+    "covered": true,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "sit",
+     "plugs"
+    ],
+    "plug_n": 3,
+    "plug_r": 0.85,
+    "inst": "headphones",
+    "color": "8fb4e0"
+   },
+   "huiyin": {
+    "name": "回音嘘",
+    "model": "huiyin",
+    "scale": 1.0,
+    "hp": 6,
+    "speed": 1.8,
+    "keep": 3.6,
+    "back_off": 1.8,
+    "attacks": [
+     "ring"
+    ],
+    "ring_r": 3.0,
+    "ring_w": 0.9,
+    "tele_beats": 1.5,
+    "split": true,
+    "split_hp": 2,
+    "split_scale": 0.62,
+    "inst": "triangle",
+    "color": "c9b8ff"
+   },
+   "citou": {
+    "name": "刺头嘘",
+    "model": "citou",
+    "scale": 1.0,
+    "hp": 8,
+    "speed": 1.5,
+    "keep": 4.0,
+    "back_off": 1.6,
+    "attacks": [
+     "charge"
+    ],
+    "charge_len": 8.0,
+    "charge_w": 0.7,
+    "dash_t": 0.36,
+    "dizzy_s": 2.0,
+    "tele_beats": 1.5,
+    "front_deg": 70,
+    "turn": 1.6,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "charge"
+    ],
+    "rage_spikes": 6,
+    "spike_len": 3.2,
+    "inst": "guitar",
+    "color": "ff5a5a"
+   },
+   "labawang": {
+    "model": "dasang",
+    "scale": 1.5,
+    "elite": true,
+    "name": "喇叭王",
+    "hp": 22,
+    "speed": 1.4,
+    "keep": 3.8,
+    "back_off": 2.2,
+    "attacks": [
+     "roar"
+    ],
+    "roar_deg": 100,
+    "roar_len": 6.5,
+    "roar_push": 3.2,
+    "pull": 2.0,
+    "tele_beats": 1.5,
+    "gap_beats": 3,
+    "rage_gap_beats": 3,
+    "rage_at": 0.5,
+    "rage_s": 1.2,
+    "rage_scale": 1.15,
+    "rage_attacks": [
+     "spin"
+    ],
+    "spin_n": 6,
+    "spin_deg": 70,
+    "spin_len": 6.0,
+    "spin_step_beats": 0.5,
+    "inst": "trumpet",
+    "color": "ffa040"
+   },
+   "jiepaizhang": {
+    "model": "qiangpai",
+    "scale": 1.5,
+    "elite": true,
+    "name": "节拍长",
+    "hp": 20,
+    "speed": 1.8,
+    "keep": 3.8,
+    "back_off": 2.2,
+    "attacks": [
+     "thrust"
+    ],
+    "thrust_len": 6.0,
+    "thrust_w": 0.7,
+    "early_beats": 0.5,
+    "late_beats": 0.5,
+    "dash_t": 0.18,
+    "tele_beats": 1.5,
+    "gap_beats": 3,
+    "rage_gap_beats": 2,
+    "rage_at": 0.5,
+    "rage_s": 1.2,
+    "rage_scale": 1.15,
+    "rage_attacks": [
+     "thrust_mix"
+    ],
+    "inst": "castanets",
+    "color": "ffe14d"
+   },
+   "tieerduo": {
+    "model": "wuer",
+    "scale": 1.5,
+    "elite": true,
+    "name": "铁耳朵",
+    "hp": 24,
+    "speed": 1.3,
+    "keep": 3.4,
+    "back_off": 2.0,
+    "attacks": [
+     "sit",
+     "bump"
+    ],
+    "slam_r": 1.8,
+    "jump_t": 0.5,
+    "bump_len": 3.6,
+    "bump_w": 0.8,
+    "dash_t": 0.24,
+    "tele_beats": 1.5,
+    "covered": true,
+    "gap_beats": 3,
+    "rage_gap_beats": 3,
+    "rage_at": 0.5,
+    "rage_s": 1.2,
+    "rage_scale": 1.15,
+    "rage_attacks": [
+     "sit",
+     "plugs_all"
+    ],
+    "plug_all_n": 9,
+    "plug_r": 0.85,
+    "slick_s": 7.0,
+    "slick_r": 0.75,
+    "slip_len": 1.8,
+    "inst": "headphones",
+    "color": "8fb4e0"
+   },
+   "choir1": {
+    "model": "choir",
+    "name": "嘘声合唱团",
+    "boss": true,
+    "hp": 14,
+    "speed": 1.0,
+    "keep": 3.4,
+    "back_off": 0.0,
+    "attacks": [
+     "bigslam"
+    ],
+    "big_r": 3.2,
+    "jump_t": 0.6,
+    "tele_beats": 2.0,
+    "inst": "maracas",
+    "color": "ff8fb1"
+   },
+   "choir2": {
+    "model": "xiaoxu",
+    "name": "合唱团员",
+    "boss": true,
+    "hp": 2,
+    "speed": 1.8,
+    "keep": 3.0,
+    "back_off": 1.6,
+    "attacks": [
+     "slam",
+     "bubble"
+    ],
+    "slam_r": 1.3,
+    "jump_t": 0.4,
+    "bubble_speed": 4.2,
+    "bubble_len": 6.5,
+    "tele_beats": 1.0,
+    "inst": "maracas",
+    "color": "ff8fb1"
+   },
+   "choir3": {
+    "model": "choir_big",
+    "name": "嘘声合唱团",
+    "boss": true,
+    "hp": 5,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "turn": 0.0,
+    "attacks": [],
+    "tele_beats": 2.5,
+    "roar_deg": 80,
+    "roar_len": 6.5,
+    "roar_push": 3.0,
+    "inst": "maracas",
+    "color": "ff8fb1",
+    "scale": 2.2
+   },
+   "menshen": {
+    "name": "闷声嘘",
+    "model": "menshen",
+    "zone": "core",
+    "hp": 7,
+    "speed": 1.2,
+    "keep": 3.2,
+    "back_off": 1.6,
+    "attacks": [
+     "bell"
+    ],
+    "ring_r": 2.6,
+    "ring_w": 0.9,
+    "tele_beats": 1.5,
+    "muffle_r": 3.0,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "bell"
+    ],
+    "rage_muffle_r": 6.0,
+    "inst": "bell",
+    "color": "5fa58a"
+   },
+   "gunshi": {
+    "name": "滚石嘘",
+    "model": "gunshi",
+    "zone": "core",
+    "hp": 8,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "attacks": [],
+    "roll": true,
+    "roll_speed": 3.0,
+    "roll_hit_r": 0.55,
+    "roll_cd": 1.0,
+    "bowl_s": 1.2,
+    "bowl_dmg": 2,
+    "rage_at": 0.5,
+    "split3": true,
+    "split_hp": 2,
+    "split_scale": 0.6,
+    "inst": "drum",
+    "color": "6fd0c8",
+    "rage_attacks": []
+   },
+   "diaodeng": {
+    "name": "吊灯嘘",
+    "model": "diaodeng",
+    "zone": "core",
+    "hp": 5,
+    "speed": 1.0,
+    "keep": 2.4,
+    "back_off": 0.0,
+    "attacks": [
+     "drip"
+    ],
+    "hang": true,
+    "hang_h": 2.4,
+    "low_h": 0.6,
+    "swing_beats": 4,
+    "drip_r": 1.0,
+    "puddle_s": 6.0,
+    "puddle_r": 0.9,
+    "slow_mul": 0.5,
+    "tele_beats": 1.5,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "slam"
+    ],
+    "slam_r": 1.3,
+    "jump_t": 0.4,
+    "rage_speed": 2.6,
+    "inst": "lantern",
+    "color": "f0913a"
+   },
+   "yanjiang": {
+    "name": "岩浆嗝",
+    "model": "yanjiang",
+    "zone": "core",
+    "hp": 6,
+    "speed": 1.3,
+    "keep": 3.6,
+    "back_off": 1.8,
+    "attacks": [
+     "burp"
+    ],
+    "burp_beats": 3.0,
+    "burp_r": 1.3,
+    "tele_beats": 1.0,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "burp3"
+    ],
+    "burp3_spread": 1.8,
+    "inst": "harmonica",
+    "color": "ff6a3a"
+   },
+   "shuaping": {
+    "name": "刷屏机",
+    "model": "shuaping",
+    "zone": "space",
+    "hp": 1,
+    "speed": 2.6,
+    "keep": 3.8,
+    "back_off": 0.0,
+    "attacks": [
+     "volley"
+    ],
+    "lead_hp": 4,
+    "volley_n": 3,
+    "volley_gap": 1.1,
+    "volley_len": 6.0,
+    "volley_w": 0.45,
+    "tele_beats": 1.5,
+    "scatter_speed": 4.2,
+    "inst": "lightsign",
+    "color": "ffd23f",
+    "rage_attacks": [
+     "volley"
+    ]
+   },
+   "ganrao": {
+    "name": "干扰塔",
+    "model": "ganrao",
+    "zone": "space",
+    "hp": 10,
+    "speed": 0.7,
+    "keep": 4.2,
+    "back_off": 0.0,
+    "attacks": [
+     "pulse"
+    ],
+    "ring_r": 3.4,
+    "ring_w": 1.0,
+    "shield_r": 4.0,
+    "tele_beats": 2.0,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "pulse3"
+    ],
+    "pulse3_gap_beats": 1.0,
+    "inst": "radio",
+    "color": "7fe0ff"
+   },
+   "shizhong": {
+    "name": "失重嘘",
+    "model": "shizhong",
+    "zone": "space",
+    "hp": 4,
+    "speed": 1.4,
+    "keep": 3.4,
+    "back_off": 1.8,
+    "attacks": [
+     "lowgrav"
+    ],
+    "float_h": 0.7,
+    "zone_r": 2.2,
+    "zone_s": 6.0,
+    "dodge_mul": 2.0,
+    "knock_mul": 3.0,
+    "tele_beats": 1.5,
+    "rage_at": 0.5,
+    "split4": true,
+    "split_hp": 1,
+    "split_scale": 0.55,
+    "inst": "flute",
+    "color": "4b5bd6",
+    "rage_attacks": [
+     "lowgrav"
+    ]
+   },
+   "kadai": {
+    "name": "卡带嘘",
+    "model": "kadai",
+    "zone": "space",
+    "hp": 5,
+    "speed": 1.6,
+    "keep": 3.0,
+    "back_off": 1.6,
+    "attacks": [
+     "tape"
+    ],
+    "tape_deg": 110,
+    "tape_len": 4.6,
+    "tele_beats": 1.5,
+    "rewind_s": 3.0,
+    "rage_at": 0.5,
+    "rage_attacks": [
+     "tape",
+     "wrap"
+    ],
+    "wrap_len": 5.0,
+    "wrap_w": 0.7,
+    "wrap_s": 1.6,
+    "wrap_mash": 4,
+    "inst": "walkman",
+    "color": "c89a62"
+   },
+   "kou": {
+    "name": "回音巨口",
+    "model": "kou",
+    "boss": true,
+    "zone": "core",
+    "hp": 8,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "turn": 0.0,
+    "attacks": [],
+    "tele_beats": 2.0,
+    "inst": "bell",
+    "color": "c9b8ff",
+    "scale": 1.0
+   },
+   "kou_hand": {
+    "name": "巨口的手",
+    "model": "kou_hand",
+    "boss": true,
+    "zone": "core",
+    "hp": 6,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "turn": 0.0,
+    "attacks": [],
+    "tele_beats": 2.0,
+    "color": "c9b8ff"
+   },
+   "sat": {
+    "name": "杂讯卫星",
+    "model": "sat",
+    "boss": true,
+    "zone": "space",
+    "hp": 10,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "turn": 0.0,
+    "attacks": [],
+    "tele_beats": 2.0,
+    "inst": "radio",
+    "color": "7fe0ff"
+   },
+   "sat_tower": {
+    "name": "卫星拖的塔",
+    "model": "ganrao",
+    "boss": true,
+    "zone": "space",
+    "hp": 6,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "turn": 0.0,
+    "attacks": [
+     "pulse"
+    ],
+    "ring_r": 3.0,
+    "ring_w": 0.9,
+    "tele_beats": 2.0,
+    "color": "7fe0ff",
+    "scale": 0.85
+   },
+   "juxiang": {
+    "model": "juxiang",
+    "name": "嘘声巨像",
+    "boss": true,
+    "hp": 18,
+    "scale": 0.5,
+    "speed": 0.9,
+    "keep": 3.6,
+    "back_off": 0.0,
+    "attacks": [
+     "bigslam",
+     "roar"
+    ],
+    "big_r": 3.2,
+    "jump_t": 0.7,
+    "roar_deg": 80,
+    "roar_len": 6.0,
+    "roar_push": 2.4,
+    "pull": 0.0,
+    "tele_beats": 2.0,
+    "inst": "maracas",
+    "color": "b58cff"
+   },
+   "jx_dasang": {
+    "model": "dasang",
+    "name": "巨像的头 · 大嗓门",
+    "boss": true,
+    "hp": 4,
+    "scale": 0.85,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "attacks": [
+     "roar"
+    ],
+    "roar_deg": 70,
+    "roar_len": 5.5,
+    "roar_push": 2.0,
+    "pull": 0.0,
+    "tele_beats": 1.5,
+    "inst": "trumpet",
+    "color": "ffa040"
+   },
+   "jx_citou": {
+    "model": "citou",
+    "name": "巨像的肩 · 刺头嘘",
+    "boss": true,
+    "hp": 4,
+    "scale": 0.85,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "attacks": [],
+    "front_deg": 70,
+    "inst": "guitar",
+    "color": "ff5a5a"
+   },
+   "jx_wuer": {
+    "model": "wuer",
+    "name": "巨像的肚子 · 捂耳嘘",
+    "boss": true,
+    "hp": 4,
+    "scale": 0.85,
+    "speed": 0.0,
+    "keep": 0.0,
+    "back_off": 0.0,
+    "attacks": [],
+    "inst": "headphones",
+    "color": "8fb4e0"
+   }
+  },
+  "attack": {
+   "max_at_once": 2,
+   "gap": [
+    1.2,
+    1.6
+   ],
+   "first_delay": 1.6,
+   "tele_beats": 1.0,
+   "tut_mul": 1.6
+  },
+  "nest": {
+   "name": "嘘声巢",
+   "pos": [
+    0.0,
+    24.0
+   ],
+   "radius": 3.0,
+   "waves": [
+    [
+     {
+      "vid": "xiaoxu",
+      "n": 4
+     }
+    ],
+    [
+     {
+      "vid": "xiaoxu",
+      "n": 5
+     }
+    ],
+    [
+     {
+      "vid": "daxu",
+      "n": 1
+     },
+     {
+      "vid": "xiaoxu",
+      "n": 2
+     }
+    ]
+   ],
+   "tut_waves": [
+    [
+     {
+      "vid": "xiaoxu",
+      "n": 2
+     }
+    ],
+    [
+     {
+      "vid": "xiaoxu",
+      "n": 3
+     }
+    ],
+    [
+     {
+      "vid": "daxu",
+      "n": 1
+     }
+    ]
+   ],
+   "chest": {
+    "B": {
+     "parts": 3,
+     "coins": 10
+    },
+    "A": {
+     "parts": 3,
+     "coins": 15,
+     "shards": 2
+    },
+    "S": {
+     "parts": 3,
+     "coins": 25,
+     "shards": 2,
+     "rare": 1
+    }
+   },
+   "rare_pool": [
+    "part_chip",
+    "part_cable"
+   ]
+  },
+  "ui": {
+   "title": "嘘声巢",
+   "prompt": "拔剑",
+   "slash": "劈",
+   "dodge": "闪",
+   "hint_keys": "J 劈（连按三下 = 横扫）　·　K 闪",
+   "hint_touch": "连按「劈」三下 = 横扫　·　红圈要落下了就「闪」",
+   "won": "巢里安静了！",
+   "dazed": "被嘘懵了……走开歇一下，随时可以再来",
+   "left": "还剩 %d 只",
+   "wave": "第 %d / %d 波",
+   "wave_banner": "第 %d 波",
+   "elite_banner": "精英来了",
+   "stage": "大招",
+   "stage_on": "舞台时间！",
+   "curtain": "谢幕！",
+   "chain": "连击",
+   "rage": "它生气了！",
+   "lose_title": "被嘘懵了",
+   "lose_sub": "不扣任何东西。再来这一波：心回满，怪的血留着你打掉的一半（这个巢最高 A）。",
+   "retry": "再来这一波",
+   "leave": "先走",
+   "retry_tip": "再来！评级最高 A",
+   "tut_title": "第一次：跟着做",
+   "tut_steps": [
+    "连按三下「劈」：第三下是横扫",
+    "地上红了就按「闪」",
+    "对着拍子按「劈」（脚下金圈缩到最小、亮一下那时）",
+    "能量满了，按「大招」"
+   ],
+   "r_chain": "最高连击 %d",
+   "r_beat": "踩拍子 %d%%",
+   "r_hurt": "掉了 %d 颗心",
+   "r_retry": "（重来过，最高 A）",
+   "r_best": "这个巢最好：%s · %d 连击",
+   "r_chest": "宝箱：",
+   "r_nochest": "今天这个巢的宝箱已经开过了，这一局只刷评级",
+   "r_ok": "好",
+   "blocked": "捂着耳朵：踩着拍子劈！",
+   "armored": "正面打不动：等它冲完晕了，或者绕到背后",
+   "early": "黄线早半拍！",
+   "split": "没踩拍子：分成两只了",
+   "nest_left": "今天还剩 %d 个巢",
+   "omen": "附近有一个嘘声巢，周围的颜色都被吸走了……",
+   "spin": "它转着圈吼！跟着绕，或者闪过去",
+   "mix_late": "这下是晚半拍（蓝线）！",
+   "mix_early": "这下是早半拍（黄线）！",
+   "slip": "踩到耳塞，滑了一下",
+   "rage_glow": "它变身了！",
+   "muffle": "进了钟罩，听不清拍子！看地上的光圈",
+   "roll": "它停不下来！横扫能把它打回去撞别的怪",
+   "hang": "够不着！等它荡到最低再劈",
+   "burp": "嗝出来的泡飘到哪儿炸哪儿",
+   "shield7": "它被干扰塔罩着，先拆塔",
+   "lowgrav": "低重力！闪得更远，落地更慢",
+   "rewind": "它在倒带！最后一下要踩在拍子上",
+   "wrap": "被带子缠住了！连按劈挣开",
+   "scatter": "领头机碎了，剩下的乱飞乱撞",
+   "hang_low": "荡下来了，劈！",
+   "jx_roar": "它在吼！等它吼完再打",
+   "jx_spin": "刺头冲着你！等它转过去，打它背后",
+   "jx_beat": "捂着耳朵！踩在拍子上那一下才打得到",
+   "boss_guard": "先打掉它身上的怪"
+  },
+  "intro_s": 1.0,
+  "chain_break_s": 3.0,
+  "between_s": 1.8,
+  "win_s": 2.0,
+  "retry_keep": 0.5,
+  "listeners_max": 6,
+  "on_beat": {
+   "reach_mul": 1.2,
+   "dmg_add": 1
+  },
+  "finisher": {
+   "r": 3.2,
+   "dmg": 2,
+   "hitstop": 0.14
+  },
+  "perfect_dodge": {
+   "window": 0.2,
+   "slow": 0.4,
+   "slow_t": 0.6,
+   "next_mul": 3
+  },
+  "energy": {
+   "hit": 4,
+   "beat_hit": 8,
+   "perfect": 15
+  },
+  "stage": {
+   "intro_s": 1.2,
+   "intro_zoom": 8.5,
+   "time_s": 8,
+   "dmg_add": 1,
+   "note_dmg": 1,
+   "curtain_dmg": 3,
+   "curtain_stun": 2
+  },
+  "rating": {
+   "s_hurt": 1,
+   "s_beat": 0.6,
+   "a_hurt": 2,
+   "a_beat": 0.5
+  },
+  "win_clips": [
+   "cheer",
+   "heart_pose",
+   "flip"
+  ],
+  "unlock_days": {
+   "xiaoxu": 1,
+   "daxu": 1,
+   "dasang": 2,
+   "huiyin": 2,
+   "qiangpai": 3,
+   "citou": 3,
+   "wuer": 4,
+   "labawang": 5,
+   "jiepaizhang": 5,
+   "tieerduo": 6,
+   "choir1": 4,
+   "choir2": 4,
+   "choir3": 4,
+   "menshen": 3,
+   "gunshi": 3,
+   "diaodeng": 3,
+   "yanjiang": 3,
+   "kou": 7,
+   "kou_hand": 7,
+   "shuaping": 6,
+   "ganrao": 6,
+   "shizhong": 6,
+   "kadai": 6,
+   "sat": 6,
+   "sat_tower": 6,
+   "juxiang": 7,
+   "jx_dasang": 7,
+   "jx_citou": 7,
+   "jx_wuer": 7
+  },
+  "nests": {
+   "_说明": "每天 3 个巢：从 spots 里按日期抽 3 个；每个巢从 combos 里按日期抽一套（只抽已经解锁的怪）。第一次（还没教过）固定在第 1 个点、用 nest.tut_waves。",
+   "spots": [
+    [
+     0,
+     24
+    ],
+    [
+     13.5,
+     -21
+    ],
+    [
+     -13.5,
+     -21
+    ],
+    [
+     13.5,
+     24
+    ],
+    [
+     1.5,
+     -3
+    ],
+    [
+     0,
+     -21
+    ],
+    [
+     -15,
+     24
+    ],
+    [
+     -19.5,
+     6
+    ]
+   ],
+   "per_day": 3,
+   "grey_r": 9.0,
+   "omen_r": 12.0,
+   "restore_s": 1.6,
+   "clap_r": 16.0,
+   "f2_tut_spot": 2,
+   "f2_spots": [
+    [
+     -10.0,
+     -31.0
+    ],
+    [
+     10.0,
+     -30.0
+    ]
+   ],
+   "min_spawn": 25.0,
+   "spawn_pts": [
+    [
+     1.7,
+     13.7
+    ],
+    [
+     0.0,
+     23.6
+    ]
+   ]
+  },
+  "combos": [
+   {
+    "id": "c01",
+    "name": "一窝小嘘嘘",
+    "day": 1,
+    "waves": [
+     [
+      {
+       "vid": "xiaoxu",
+       "n": 4
+      }
+     ],
+     [
+      {
+       "vid": "xiaoxu",
+       "n": 5
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c02",
+    "name": "嘘嘘大合唱",
+    "day": 1,
+    "waves": [
+     [
+      {
+       "vid": "xiaoxu",
+       "n": 3
+      }
+     ],
+     [
+      {
+       "vid": "xiaoxu",
+       "n": 6
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 3
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c03",
+    "name": "大嗓门加一圈小嘘嘘",
+    "day": 2,
+    "waves": [
+     [
+      {
+       "vid": "xiaoxu",
+       "n": 3
+      }
+     ],
+     [
+      {
+       "vid": "dasang",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 3
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "dasang",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c04",
+    "name": "回声屋",
+    "day": 2,
+    "waves": [
+     [
+      {
+       "vid": "huiyin",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "huiyin",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "huiyin",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c05",
+    "name": "两个喇叭",
+    "day": 2,
+    "waves": [
+     [
+      {
+       "vid": "dasang",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "dasang",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c06",
+    "name": "全是抢拍的",
+    "day": 3,
+    "waves": [
+     [
+      {
+       "vid": "qiangpai",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "qiangpai",
+       "n": 3
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "qiangpai",
+       "n": 2
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c07",
+    "name": "刺头开路",
+    "day": 3,
+    "waves": [
+     [
+      {
+       "vid": "citou",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "citou",
+       "n": 1
+      },
+      {
+       "vid": "qiangpai",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "citou",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c08",
+    "name": "吵吵闹闹",
+    "day": 3,
+    "waves": [
+     [
+      {
+       "vid": "dasang",
+       "n": 1
+      },
+      {
+       "vid": "qiangpai",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "huiyin",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 3
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "qiangpai",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c09",
+    "name": "两只捂耳嘘夹着你",
+    "day": 4,
+    "waves": [
+     [
+      {
+       "vid": "wuer",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "wuer",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "wuer",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c10",
+    "name": "不听不听",
+    "day": 4,
+    "waves": [
+     [
+      {
+       "vid": "wuer",
+       "n": 1
+      },
+      {
+       "vid": "huiyin",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "wuer",
+       "n": 1
+      },
+      {
+       "vid": "dasang",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "wuer",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c11",
+    "name": "六种都来",
+    "day": 4,
+    "waves": [
+     [
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      },
+      {
+       "vid": "qiangpai",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "dasang",
+       "n": 1
+      },
+      {
+       "vid": "huiyin",
+       "n": 1
+      },
+      {
+       "vid": "wuer",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "citou",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c12",
+    "name": "抢拍加刺头",
+    "day": 4,
+    "waves": [
+     [
+      {
+       "vid": "qiangpai",
+       "n": 2
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "citou",
+       "n": 1
+      },
+      {
+       "vid": "qiangpai",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "citou",
+       "n": 1
+      },
+      {
+       "vid": "qiangpai",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   {
+    "id": "c13",
+    "name": "夜里的捂耳嘘",
+    "day": 4,
+    "night": true,
+    "waves": [
+     [
+      {
+       "vid": "wuer",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "wuer",
+       "n": 2
+      }
+     ],
+     [
+      {
+       "vid": "daxu",
+       "n": 1
+      },
+      {
+       "vid": "wuer",
+       "n": 2
+      }
+     ]
+    ]
+   }
+  ],
+  "kinds": {
+   "_说明": "打怪第 4 批（v0.3 3.1）：六种巢。day = 第几天起出现（7 天表关着 = 全开）；weight = 抽到的分量；weekend = 只在周末（周六、周日）出。每天 3 个巢里至少 1 个普通。",
+   "normal": {
+    "name": "普通",
+    "day": 1,
+    "weight": 4,
+    "desc": "三波，第三波精英"
+   },
+   "hard": {
+    "name": "难",
+    "day": 3,
+    "weight": 2,
+    "hp_mul": 1.3,
+    "speed_mul": 1.2,
+    "chest_add": 1,
+    "desc": "怪血多三成、出招快两成，宝箱多一格"
+   },
+   "carnival": {
+    "name": "狂欢",
+    "day": 3,
+    "weight": 2,
+    "time_s": 60,
+    "alive": 4,
+    "daze_s": 2.0,
+    "coins_per_kill": 2,
+    "grade_s": 24,
+    "grade_a": 14,
+    "desc": "60 秒里怪不停地来，不会输，按打碎的数量给金币"
+   },
+   "guard": {
+    "name": "守音箱",
+    "day": 4,
+    "weight": 2,
+    "time_s": 90,
+    "alive": 4,
+    "speaker_hp": 10,
+    "peck_s": 1.4,
+    "spk_share": 0.5,
+    "desc": "护住中间的音箱 90 秒，满血给稀有配件"
+   },
+   "notouch": {
+    "name": "不许碰",
+    "day": 5,
+    "weight": 1,
+    "hearts": 1,
+    "n_mul": 0.5,
+    "desc": "只有 1 颗心，怪少一半，通关直接算 S"
+   },
+   "big": {
+    "name": "大巢",
+    "day": 4,
+    "weight": 3,
+    "weekend": true,
+    "extra_elite": "daxu",
+    "desc": "周末。Boss 在第 6 批，现在先是普通加一只精英"
+   }
+  },
+  "diff": {
+   "_说明": "打怪第 4 批（v0.3 第 5 节）：难度三档，设置里换，默认标准。头两个巢连输两次问一次要不要换成轻松。",
+   "easy": {
+    "name": "轻松",
+    "hearts": 7,
+    "tele_add_beats": 1.0,
+    "auto_dodge": 1,
+    "grade_max": "A"
+   },
+   "std": {
+    "name": "标准"
+   },
+   "hot": {
+    "name": "热血",
+    "hp_mul": 1.3,
+    "max_at_once": 3,
+    "grade_ss": true,
+    "chest_add": 1
+   }
+  },
+  "card_cfg": {
+   "_说明": "回声卡（表在 data/echo_cards.json 的 duel_cards）：第几天起有（7 天表关着 = 全开）、慢歌快歌的倍数、回响和连锁的数",
+   "day": 2,
+   "slow_mul": 0.9,
+   "fast_mul": 1.1,
+   "echo_delay": 0.5,
+   "chain_r": 2.2,
+   "chain_dmg": 1,
+   "warm": 50,
+   "offkey_hp": 0.8,
+   "offkey_early_beats": 0.5
+  },
+  "weather": {
+   "_说明": "v0.3 3.3：下雨地上有水洼（回声环落在水洼上多弹一次）；夜里怪身上发光、红圈更亮，第 3 个巢换成夜里才有的搭配；起风泡泡走弯路（游戏里没有风，按日子定：晴天每 3 天有 1 天起风）。",
+   "puddles": 3,
+   "puddle_r": 0.9,
+   "night_glow": 1.6,
+   "night_tele": 1.35,
+   "wind_turn": 0.9,
+   "wind_every": 3
+  },
+  "gear": {
+   "_说明": "打怪第 5 批（v0.3 第 2.2、2.3、2.5、4 节）：武器、招式、伙伴、图鉴三星、段位五档、广场里程碑。数都在这里，改了重开就生效",
+   "weapons": {
+    "sword": {
+     "name": "回声剑",
+     "day": 1,
+     "props": [
+      "t_sabre"
+     ],
+     "skins": [
+      [
+       "光剑",
+       "f2f5fa",
+       "ffd23f"
+      ],
+      [
+       "黑胶剑",
+       "2b2a33",
+       "ff4f8b"
+      ],
+      [
+       "霓虹剑",
+       "7fe0ff",
+       "ff5ad8"
+      ]
+     ],
+     "steps": [
+      [
+       {
+        "dmg": 1,
+        "reach": 2.3,
+        "front": 0.25,
+        "max": 2,
+        "cd": 0.2
+       }
+      ],
+      [
+       {
+        "dmg": 1,
+        "reach": 2.3,
+        "front": 0.25,
+        "max": 2,
+        "cd": 0.2
+       }
+      ],
+      [
+       {
+        "dmg": 2,
+        "reach": 2.6,
+        "front": -0.05,
+        "max": 99,
+        "cd": 0.36,
+        "sweep": true
+       }
+      ]
+     ],
+     "lv2_add": {
+      "dmg": 1,
+      "reach": 2.3,
+      "front": 0.25,
+      "max": 2,
+      "cd": 0.2
+     },
+     "beat": {
+      "kind": "gold",
+      "reach_mul": 1.2
+     },
+     "lv3": {
+      "beat_stun": 0.6
+     },
+     "desc": "均衡。劈、劈、横扫；三下都踩准送出终结波",
+     "lv_desc": [
+      "二级：多劈一下（四连）",
+      "三级：踩准的劈让怪晕 0.6 秒"
+     ]
+    },
+    "sticks": {
+     "name": "应援棒（双持）",
+     "day": 2,
+     "props": [
+      "t_lightstick"
+     ],
+     "skins": [
+      [
+       "粉色棒",
+       "ff7ba9",
+       "ffffff"
+      ],
+      [
+       "星星棒",
+       "ffd86b",
+       "ff8fb1"
+      ],
+      [
+       "彩虹棒",
+       "8ff0c8",
+       "c9b8ff"
+      ]
+     ],
+     "steps": [
+      [
+       {
+        "dmg": 1,
+        "reach": 1.9,
+        "front": 0.3,
+        "max": 1,
+        "cd": 0.12,
+        "push": 0.12
+       }
+      ],
+      [
+       {
+        "dmg": 1,
+        "reach": 1.9,
+        "front": 0.3,
+        "max": 1,
+        "cd": 0.12,
+        "push": 0.12
+       }
+      ],
+      [
+       {
+        "dmg": 1,
+        "reach": 1.9,
+        "front": 0.3,
+        "max": 1,
+        "cd": 0.12,
+        "push": 0.12
+       }
+      ],
+      [
+       {
+        "dmg": 1,
+        "reach": 1.9,
+        "front": 0.3,
+        "max": 1,
+        "cd": 0.12,
+        "push": 0.12
+       }
+      ],
+      [
+       {
+        "dmg": 1,
+        "reach": 2.1,
+        "front": 0.0,
+        "max": 3,
+        "cd": 0.22,
+        "sweep": true
+       }
+      ]
+     ],
+     "lv2_add": {
+      "dmg": 1,
+      "reach": 1.9,
+      "front": 0.3,
+      "max": 1,
+      "cd": 0.12,
+      "push": 0.12
+     },
+     "beat": {
+      "kind": "glow",
+      "boom_r": 2.2,
+      "boom_dmg": 1
+     },
+     "lv3": {
+      "boom_r": 2.8,
+      "boom_stun": 0.8
+     },
+     "energy_mul": 1.6,
+     "chain_add": 1,
+     "desc": "快，范围小。五连：左右左右加一个交叉；踩准越挥越亮，第五下踩准炸开",
+     "lv_desc": [
+      "二级：六连",
+      "三级：炸开的圈更大，还让怪晕 0.8 秒"
+     ]
+    },
+    "drum": {
+     "name": "大鼓槌",
+     "day": 3,
+     "props": [
+      "t_drumstick"
+     ],
+     "skins": [
+      [
+       "木槌",
+       "c98a4b",
+       "f2e6d0"
+      ],
+      [
+       "金槌",
+       "ffd23f",
+       "fff2a8"
+      ],
+      [
+       "霓虹槌",
+       "ff5ad8",
+       "7fe0ff"
+      ]
+     ],
+     "steps": [
+      [
+       {
+        "dmg": 3,
+        "reach": 2.2,
+        "front": 0.3,
+        "max": 2,
+        "cd": 0.55,
+        "push": 0.9
+       }
+      ],
+      [
+       {
+        "dmg": 2,
+        "reach": 2.7,
+        "front": -1.1,
+        "max": 99,
+        "cd": 0.6,
+        "sweep": true,
+        "full": true
+       }
+      ]
+     ],
+     "lv2_add": {
+      "dmg": 3,
+      "reach": 2.2,
+      "front": 0.3,
+      "max": 2,
+      "cd": 0.55,
+      "push": 0.9
+     },
+     "beat": {
+      "kind": "quake",
+      "r": 2.7,
+      "stun": 1.0,
+      "dmg": 0
+     },
+     "lv3": {
+      "quake_dmg": 1
+     },
+     "break_guard": true,
+     "desc": "慢，一下很重。两连：砸、抡一整圈；踩准砸地出一圈震波，把怪震晕 1 秒；能破捂耳嘘和刺头嘘的防",
+     "lv_desc": [
+      "二级：砸、砸、抡（三连）",
+      "三级：震波还打 1 下"
+     ]
+    },
+    "mic": {
+     "name": "麦克风架",
+     "day": 4,
+     "props": [
+      "t_micstand",
+      "t_microphone",
+      "mic"
+     ],
+     "skins": [
+      [
+       "银架",
+       "c8ccd4",
+       "2a2730"
+      ],
+      [
+       "复古架",
+       "c9a45c",
+       "3a3442"
+      ],
+      [
+       "霓虹架",
+       "7fe0ff",
+       "ff7ba9"
+      ]
+     ],
+     "steps": [
+      [
+       {
+        "dmg": 1,
+        "reach": 3.4,
+        "front": 0.8,
+        "max": 1,
+        "cd": 0.24,
+        "push": 0.35
+       }
+      ],
+      [
+       {
+        "dmg": 1,
+        "reach": 3.2,
+        "front": 0.1,
+        "max": 3,
+        "cd": 0.26,
+        "push": 0.35
+       }
+      ],
+      [
+       {
+        "dmg": 2,
+        "reach": 3.0,
+        "front": -1.1,
+        "max": 99,
+        "cd": 0.4,
+        "sweep": true,
+        "full": true
+       }
+      ]
+     ],
+     "lv2_add": {
+      "dmg": 1,
+      "reach": 3.4,
+      "front": 0.8,
+      "max": 1,
+      "cd": 0.24,
+      "push": 0.35
+     },
+     "beat": {
+      "kind": "wave",
+      "len": 6.0,
+      "w": 1.0,
+      "dmg": 1
+     },
+     "lv3": {
+      "wave_stun": 0.6
+     },
+     "hits_air": true,
+     "desc": "长，够得远。三连：戳、扫、转；踩准朝前喊出一道声波，直线 6 米穿透",
+     "lv_desc": [
+      "二级：戳、戳、扫、转（四连）",
+      "三级：声波让怪晕 0.6 秒"
+     ]
+    }
+   },
+   "level_cost": [
+    0,
+    10,
+    25
+   ],
+   "frags": {
+    "B": 2,
+    "A": 3,
+    "S": 5,
+    "SS": 6,
+    "_说明": "音叉碎片：每个巢每天第一次打赢给（和宝箱一起），升武器用；不动第 1 章的碎片"
+   },
+   "skin_rule": {
+    "s2": "第一次用这把武器拿 S",
+    "s3": "小听众累计 60 只"
+   },
+   "moves": {
+    "whirl": {
+     "name": "旋风斩",
+     "day": 2,
+     "r": 2.8,
+     "dmg": 2,
+     "desc": "原地转一圈，2.8 米内各 2 点"
+    },
+    "wave": {
+     "name": "音波",
+     "day": 3,
+     "len": 8.0,
+     "w": 1.2,
+     "dmg": 2,
+     "desc": "直线波，穿透，能打掉泡泡"
+    },
+    "dash": {
+     "name": "冲刺斩",
+     "day": 4,
+     "len": 5.0,
+     "w": 1.1,
+     "dmg": 2,
+     "t": 0.22,
+     "desc": "冲 5 米穿过去，路上各 2 点，冲时打不到你"
+    },
+    "high": {
+     "name": "高音",
+     "day": 5,
+     "t": 3.0,
+     "late_beats": 0.5,
+     "desc": "朝上喊一声，3 秒内所有怪出招慢半拍"
+    },
+    "encore": {
+     "name": "安可",
+     "day": 6,
+     "mul": 2,
+     "desc": "重复你上一个连招的最后一下，伤害翻倍"
+    },
+    "lock": {
+     "name": "定拍",
+     "day": 7,
+     "beats": 4,
+     "desc": "4 拍内所有的劈都算踩在拍子上"
+    },
+    "stomp": {
+     "name": "跺脚",
+     "need": "first_s",
+     "r": 3.0,
+     "t": 1.0,
+     "desc": "周围的怪弹到空中 1 秒"
+    },
+    "harmony": {
+     "name": "合音",
+     "need": "partners5",
+     "desc": "伙伴放一次它的技能，不算冷却"
+    },
+    "comeback": {
+     "name": "返场",
+     "need": "boss_win",
+     "hearts": 2,
+     "desc": "心掉完时自动回 2 颗心，一个巢一次（打赢第一个 Boss 才开，Boss 在第 6 批）"
+    }
+   },
+   "move_cd": 6.0,
+   "partners": {
+    "maracas": {
+     "name": "沙锤",
+     "from": "xiaoxu",
+     "every_beats": 8,
+     "desc": "每 8 拍帮你打掉一颗泡泡"
+    },
+    "trumpet": {
+     "name": "小号",
+     "from": "dasang",
+     "r": 2.6,
+     "push": 2.2,
+     "desc": "你被打中时吹一声，把周围的怪推开"
+    },
+    "castanets": {
+     "name": "响板",
+     "from": "qiangpai",
+     "desc": "每拍打一下响板，拍子听得更清楚；早半拍的招它会提前喊"
+    },
+    "headphones": {
+     "name": "耳机",
+     "from": "wuer",
+     "desc": "开场替你挡一次"
+    },
+    "triangle": {
+     "name": "三角铁",
+     "from": "huiyin",
+     "desc": "你踩准的重击多打一只"
+    },
+    "guitar": {
+     "name": "电吉他",
+     "from": "citou",
+     "reach_mul": 1.25,
+     "desc": "你横扫时它扫一个和弦，范围加大"
+    },
+    "bell": {
+     "name": "铃",
+     "from": "menshen",
+     "zone": "core",
+     "desc": "闷声嘘的罩里也听得清拍子"
+    },
+    "drum": {
+     "name": "鼓",
+     "from": "gunshi",
+     "zone": "core",
+     "desc": "被打中时连击不断（一场一次）"
+    },
+    "lantern": {
+     "name": "灯笼",
+     "from": "diaodeng",
+     "zone": "core",
+     "lead_add": 0.5,
+     "desc": "照得远：怪的红圈早半拍出现"
+    },
+    "harmonica": {
+     "name": "口琴",
+     "from": "yanjiang",
+     "zone": "core",
+     "desc": "每打完两波回 1 颗心（每波半颗）"
+    },
+    "lightsign": {
+     "name": "灯牌",
+     "from": "shuaping",
+     "zone": "space",
+     "energy_mul": 1.3,
+     "desc": "大招攒得快三成"
+    },
+    "radio": {
+     "name": "收音机",
+     "from": "ganrao",
+     "zone": "space",
+     "desc": "干扰塔的护盾挡不住你"
+    },
+    "flute": {
+     "name": "笛子",
+     "from": "shizhong",
+     "zone": "space",
+     "dodge_mul": 1.4,
+     "desc": "闪得更远"
+    },
+    "walkman": {
+     "name": "随身听",
+     "from": "kadai",
+     "zone": "space",
+     "desc": "输了自动重来一次，不降评级"
+    }
+   },
+   "partner_need": 5,
+   "partner_day": 2,
+   "codex_stars": [
+    1,
+    10,
+    30
+   ],
+   "ranks": [
+    [
+     "练习生",
+     0
+    ],
+    [
+     "热场",
+     12
+    ],
+    [
+     "主唱",
+     36
+    ],
+    [
+     "压轴",
+     80
+    ],
+    [
+     "传奇",
+     150
+    ]
+   ],
+   "rank_pts": {
+    "B": 1,
+    "A": 2,
+    "S": 4,
+    "SS": 5
+   },
+   "stage_cols": [
+    [
+     "粉",
+     [
+      "ff8fb1",
+      "fff2a8",
+      "fff0f6"
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "蓝",
+     [
+      "7fb8ff",
+      "d6f0ff",
+      "e8f4ff"
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     "金",
+     [
+      "ffc23f",
+      "fff2a8",
+      "fff6d6"
+     ],
+     [
+      4
+     ]
+    ]
+   ],
+   "milestones": [
+    [
+     10,
+     "音符灯串",
+     "note_lamps",
+     [
+      -10.0,
+      8.5
+     ]
+    ],
+    [
+     30,
+     "小听众合唱台",
+     "choir",
+     [
+      12.5,
+      5.5
+     ]
+    ],
+    [
+     60,
+     "大音符雕塑",
+     "big_note",
+     [
+      -10.0,
+      1.0
+     ]
+    ],
+    [
+     100,
+     "彩虹拱门",
+     "arch",
+     [
+      0.5,
+      10.0
+     ]
+    ]
+   ],
+   "codex": {
+    "_说明": "图鉴三段介绍（一星、二星、三星各解一段）。全部「待艺人团队审」，原文也在《GAME_嘘声怪台词表》",
+    "xiaoxu": [
+     "一团毛球，嘴里只会「嘘」。其实是第一次来演出现场，太紧张了。",
+     "跳起来砸地的时候会闭眼，所以总是砸歪一点。",
+     "变成小听众以后最爱摇沙锤，摇得比谁都起劲。"
+    ],
+    "daxu": [
+     "小嘘嘘们挤在一起就成了它。王冠是自己用纸折的。",
+     "半血时会鼓起来，其实是在给自己打气。",
+     "碎掉以后是一群小听众，排着队一起摇沙锤。"
+    ],
+    "dasang": [
+     "嗓门大到能把人吼退两步。它说自己只是想让后排也听见。",
+     "吼之前会深吸一口气，看到肚子鼓起来就该闪了。",
+     "变成小听众以后拿起小号，终于有地方放它的大嗓门。"
+    ],
+    "huiyin": [
+     "你说什么它都学一遍，连劈它的动作也学。",
+     "没踩拍子打碎它，会分成两只小的接着学。",
+     "变成小听众以后敲三角铁，叮的一声总是比别人晚半拍，但很好听。"
+    ],
+    "qiangpai": [
+     "永远比拍子早半拍，自己却觉得是别人慢了。",
+     "它的招早落半拍，看红圈填满别等拍子。",
+     "变成小听众以后打响板，帮你把拍子数得清清楚楚。"
+    ],
+    "citou": [
+     "前面一圈硬刺，正面劈不动。",
+     "绕到它身后，或者等它冲过头发晕的时候再打。",
+     "变成小听众以后弹电吉他，刺都变成了拨片。"
+    ],
+    "wuer": [
+     "两只手捂着耳朵，不踩拍子的劈它听不见。",
+     "只有踩准的那一下才能让它把手放下来。",
+     "变成小听众以后戴上耳机，说现在终于想好好听了。"
+    ],
+    "labawang": [
+     "大嗓门里嗓门最大的那只，王冠是用喇叭口改的。",
+     "半血以后会原地转着圈吼一整圈，跟着它绕，别站在吼的方向。",
+     "变成小听众以后吹大号，整支乐队都要等它换气。"
+    ],
+    "jiepaizhang": [
+     "抢拍嘘们的头儿，自称全岛最准的节拍器。",
+     "变身以后一会儿早半拍一会儿晚半拍，黄线是早，蓝线是晚。",
+     "变成小听众以后当了鼓手，这回终于踩在拍子上。"
+    ],
+    "tieerduo": [
+     "捂耳嘘里捂得最紧的那只，耳朵上塞了两层耳塞。",
+     "变身以后把耳塞撒一地，踩上去会滑一下，绕着走。",
+     "变成小听众以后把耳塞都送给了你，说留着听安静的歌。"
+    ],
+    "choir1": [
+     "五只小嘘嘘叠成的合唱团，最上面那只拿着指挥棒。",
+     "散开以后只认指挥棒：它指谁，你就先打谁，打错了大家一起不高兴。",
+     "最后叠成一只五张嘴的大怪，嘴张开的时候打它，就能把嘴堵上。"
+    ],
+    "menshen": [
+     "一口倒扣的小钟，下面长了两只脚。它把自己罩起来，罩里的声音都闷闷的。",
+     "进了它的罩就听不清拍子，看地上一亮一亮的光圈来踩。",
+     "变成小听众以后敲铃，叮的一声，整个地下城都听得见。"
+    ],
+    "gunshi": [
+     "一块长了脸的圆石头，头顶一撮小晶体，一直在滚，停不下来。",
+     "横扫打中它会被打回去，顺路撞翻别的怪。",
+     "变成小听众以后打鼓，终于找到一件可以一直滚着敲的事。"
+    ],
+    "diaodeng": [
+     "倒挂的小灯笼，一根线吊着晃来晃去，往下滴黑水。",
+     "等它荡到最低的时候再劈，平时够不着；音波能打到它。",
+     "变成小听众以后提着灯笼，给下潜的人照路。"
+    ],
+    "yanjiang": [
+     "一团冒泡的熔岩，每隔几拍打一个嗝，嗝出一个慢慢飘的泡。",
+     "泡飘到哪儿炸哪儿，看地上的红圈躲开。",
+     "变成小听众以后吹口琴，吹出来的音都是暖的。"
+    ],
+    "shuaping": [
+     "一群只会发「???」「!!!」的小无人机，跟着金色的领头机飞。",
+     "先打掉领头那一架，剩下的就乱了。",
+     "变成小听众以后举着应援灯牌，字终于是好好的一句话。"
+    ],
+    "ganrao": [
+     "会走的信号塔，头顶转着一圈杂讯，给旁边的怪套护盾。",
+     "它在的时候别的怪打不动，先拆它。",
+     "变成小听众以后背着收音机，调到一个刚好的频道。"
+    ],
+    "shizhong": [
+     "一只肚子里装着星星的圆气球，飘着走路。",
+     "打它一下它会弹出去老远；它画的圈里你闪得更远、落得更慢。",
+     "变成小听众以后吹笛子，飘着吹。"
+    ],
+    "kadai": [
+     "一盒磁带，带子吐出来像触手，打碎了还会倒带回来。",
+     "最后一下踩在拍子上，它就倒不回来了。",
+     "变成小听众以后抱着随身听，循环一首喜欢的歌。"
+    ],
+    "kou": [
+     "地下城井壁上的一张大嘴，只有嘴和两只从岩缝里伸出来的手。",
+     "它会把你刚才的招原样打回来：你打得越猛，它回得越猛。",
+     "最后它张嘴吸，井台一圈圈塌下去，在站的地方没了之前打完。"
+    ],
+    "sat": [
+     "一颗绕着月台转的小卫星，拖着三座干扰塔。",
+     "先拆塔，它才会降下来扫激光。",
+     "最后满屏雪花，只看得见拍子的光圈，凭拍子打。"
+    ],
+    "juxiang": [
+     "季终的时候，所有还没被听见的嘘声拼成了一个大家伙。",
+     "打到它缩一圈，身上会长出三只怪：大嗓门吼完再打，刺头嘘等它转过去，捂耳嘘踩拍子。",
+     "打不倒它，只能大家一起把歌唱完。唱完它散成一圈小听众，一起跟着唱。"
+    ]
+   }
+  },
+  "f1": {
+   "_说明": "最终建议 F1：打怪时的镜头和面板位置（评审面板 f1fight 开关）",
+   "cam_dist": 19.0,
+   "cam_pitch": 48.0,
+   "top_y": 28,
+   "cam_fov": 50.0,
+   "edge": 0.9,
+   "cam_max": 30.0,
+   "bake_top": true
+  },
+  "boss": {
+   "_说明": "打怪第 6 批（v0.3 1.6）：Boss「嘘声合唱团」。第 day 天起每个周末的大巢最后一波换成它。一段 choir1（五只叠罗汉，整摞跳砸）、二段 choir2（散成五只，指挥棒指谁谁出招，要按顺序打，打错的那只把你弹开、指着的那只回满血马上出招）、三段 choir3（叠回去变成五张嘴的大怪，嘴轮流吼；嘴张着的时候打它一下就把这张嘴堵上，五张都堵上就倒下）",
+   "day": 4,
+   "p1_gap_beats": 3.0,
+   "p2_ring_r": 2.6,
+   "p2_gap_beats": 2.5,
+   "wrong_push": 3.0,
+   "p3_gap_beats": 3.0,
+   "p3_spin": 0.22,
+   "mouths": 5,
+   "scale1": 1.0,
+   "scale3": 2.0,
+   "band_spots": [
+    [
+     19.0,
+     -2.0
+    ],
+    [
+     17.0,
+     10.0
+    ],
+    [
+     -20.0,
+     -5.0
+    ]
+   ],
+   "chest_add": 2,
+   "banner_p2": "散开了！跟着指挥棒，按顺序打",
+   "banner_p3": "叠回去了！嘴张开的时候打它，把嘴堵上",
+   "banner_wrong": "顺序错了！看指挥棒指着谁",
+   "banner_down": "嘘声合唱团倒下了！",
+   "band_note": "广场多了一支乐队的台子"
+  },
+  "elite_of": {
+   "_说明": "打怪第 6 批：第三波的精英按这个巢的主角换（主角 = 第三波里除了大嘘嘘以外最多的那种）；没解锁就还是大嘘嘘",
+   "dasang": "labawang",
+   "qiangpai": "jiepaizhang",
+   "wuer": "tieerduo"
+  },
+  "zone7": {
+   "_说明": "打怪第 7 批（v0.3 1.3、1.4、1.6、2.5）：地下 4 种只在下潜的怪层出（第 3、6、9 层小游戏打完多一个 40 秒怪层，第 9 层是 Boss 回音巨口）；太空 4 种在小月台的巢（首飞以后），首飞后第 3 天起太空巢的第三波是 Boss 杂讯卫星",
+   "dive_layers": [
+    3,
+    6,
+    9
+   ],
+   "dive_boss_layer": 9,
+   "dive_s": 40.0,
+   "dive_r": 4.0,
+   "dive_waves": {
+    "3": [
+     [
+      {
+       "vid": "menshen",
+       "n": 1
+      },
+      {
+       "vid": "yanjiang",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ]
+    ],
+    "6": [
+     [
+      {
+       "vid": "gunshi",
+       "n": 1
+      },
+      {
+       "vid": "diaodeng",
+       "n": 1
+      },
+      {
+       "vid": "yanjiang",
+       "n": 1
+      },
+      {
+       "vid": "menshen",
+       "n": 1
+      }
+     ]
+    ],
+    "9": [
+     [
+      {
+       "vid": "kou",
+       "n": 1
+      }
+     ]
+    ]
+   },
+   "dive_tip": "怪层 · %d 秒内打完多装一罐；被打中灭一格灯芯",
+   "space_r": 3.6,
+   "space_spots": [
+    [
+     -3.4,
+     -2.2
+    ]
+   ],
+   "space_boss_after": 2,
+   "space_waves": [
+    [
+     [
+      {
+       "vid": "shuaping",
+       "n": 5
+      }
+     ],
+     [
+      {
+       "vid": "shizhong",
+       "n": 2
+      },
+      {
+       "vid": "kadai",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "ganrao",
+       "n": 1
+      },
+      {
+       "vid": "kadai",
+       "n": 1
+      },
+      {
+       "vid": "xiaoxu",
+       "n": 2
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "vid": "kadai",
+       "n": 2
+      },
+      {
+       "vid": "shizhong",
+       "n": 1
+      }
+     ],
+     [
+      {
+       "vid": "shuaping",
+       "n": 5
+      }
+     ],
+     [
+      {
+       "vid": "ganrao",
+       "n": 1
+      },
+      {
+       "vid": "shizhong",
+       "n": 2
+      },
+      {
+       "vid": "kadai",
+       "n": 1
+      }
+     ]
+    ]
+   ],
+   "kou": {
+    "hands_gap_beats": 3.0,
+    "hand_r": 2.4,
+    "echo_beats": 8,
+    "echo_r": 1.4,
+    "p2_hp": 8,
+    "p3_hp": 6,
+    "collapse_s": 22.0,
+    "collapse_min_r": 1.8,
+    "inhale_pull": 1.3,
+    "p3_gap_beats": 3.0,
+    "banner_p2": "它在学你！你刚才怎么打，它就怎么打回来",
+    "banner_p3": "它在吸！圈边在塌，快打它的嘴",
+    "banner_down": "回音巨口闭上了嘴！"
+   },
+   "sat": {
+    "tower_r": 2.6,
+    "p1_gap_beats": 3.0,
+    "laser_len": 6.5,
+    "laser_w": 0.55,
+    "laser_turn": 0.9,
+    "p2_hp": 10,
+    "p3_hp": 6,
+    "p3_gap_beats": 2.5,
+    "snow": 0.82,
+    "banner_p2": "它降下来了！躲开转着的激光",
+    "banner_p3": "满屏雪花！跟着拍子的光圈打",
+    "banner_down": "杂讯卫星掉下来了！"
+   },
+   "lowgrav_tip": "低重力！闪得更远，落地更慢",
+   "dive_boss_mul": 3,
+   "dive_spot": [
+    7.0,
+    -21.1
+   ]
+  },
+  "boss8": {
+   "_说明": "打怪第 8 批：季终 Boss 嘘声巨像三段（v0.3 1.6）。第 7 天周末大巢的最后一波；评审面板「嘘声巨像」在人附近开一场",
+   "arena_r": 5.0,
+   "p1_gap_beats": 3.0,
+   "p2_gap_beats": 3.0,
+   "shrink": 0.8,
+   "citou_spin_beats": 6.0,
+   "part_offsets": [
+    [
+     0.0,
+     1.9,
+     0.9
+    ],
+    [
+     -1.35,
+     1.0,
+     0.6
+    ],
+    [
+     1.35,
+     0.5,
+     0.9
+    ]
+   ],
+   "chorus_delay": 1.4,
+   "banner_p1": "嘘声巨像来了！所有嘘声拼成的大家伙",
+   "banner_p2": "它缩了一圈，身上长出三只怪！各用各的窍门打掉",
+   "banner_p3": "打不倒它——大家一起唱完这段！",
+   "banner_down": "嘘声巨像安静下来了，它也在跟着唱",
+   "part_glow": 0.22
+  }
+ }
+}

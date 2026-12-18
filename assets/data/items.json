@@ -1,0 +1,562 @@
+{
+	"_note": "背包道具目录（v0.6）。kind: fish 鱼 / junk 杂物 / collect 收藏 / prop 道具。rarity: common 普通 / rare 稀有 / epic 史诗 / legend 传说。icon 是界面上程序画的图标类型。鱼的 size 是体长范围（厘米），weight 是钓鱼时的出现权重，diff 是收线难度 0..1。只用通用名字，不涉及艺人和品牌。",
+	"items": [
+		{
+			"id": "fish_silver",
+			"name": "银光沙丁",
+			"kind": "fish",
+			"rarity": "common",
+			"price": 2,
+			"icon": "fish",
+			"shape": "slim",
+			"c1": "#d9dee8",
+			"c2": "#8f9bb3",
+			"size": [
+				12,
+				22
+			],
+			"weight": 22,
+			"diff": 0.15,
+			"desc": "成群结队在天桥下面游，阳光一照就闪一下。"
+		},
+		{
+			"id": "fish_mint",
+			"name": "薄荷河豚",
+			"kind": "fish",
+			"rarity": "common",
+			"price": 3,
+			"icon": "fish",
+			"shape": "round",
+			"c1": "#7fe8c9",
+			"c2": "#2fd6a6",
+			"size": [
+				10,
+				18
+			],
+			"weight": 18,
+			"diff": 0.2,
+			"desc": "一紧张就鼓成一个薄荷色的球。"
+		},
+		{
+			"id": "fish_beat",
+			"name": "节拍鲭鱼",
+			"kind": "fish",
+			"rarity": "common",
+			"price": 3,
+			"icon": "fish",
+			"shape": "slim",
+			"c1": "#5b8cff",
+			"c2": "#1f1e26",
+			"pattern": "stripes",
+			"size": [
+				20,
+				34
+			],
+			"weight": 16,
+			"diff": 0.25,
+			"desc": "背上的条纹像节拍器，游起来一顿一顿的。"
+		},
+		{
+			"id": "fish_note",
+			"name": "音符小丑鱼",
+			"kind": "fish",
+			"rarity": "rare",
+			"price": 8,
+			"icon": "fish",
+			"shape": "round",
+			"c1": "#ff8a3d",
+			"c2": "#ffffff",
+			"pattern": "stripes",
+			"size": [
+				8,
+				14
+			],
+			"weight": 9,
+			"diff": 0.4,
+			"desc": "据说听到音乐会跟着摇尾巴。"
+		},
+		{
+			"id": "fish_neon",
+			"name": "霓虹灯鱼",
+			"kind": "fish",
+			"rarity": "rare",
+			"price": 9,
+			"icon": "fish",
+			"shape": "slim",
+			"c1": "#29d3ea",
+			"c2": "#af5fff",
+			"pattern": "line",
+			"size": [
+				6,
+				11
+			],
+			"weight": 8,
+			"diff": 0.45,
+			"desc": "身上一条会发光的霓虹线，晚上特别好认。"
+		},
+		{
+			"id": "fish_bass",
+			"name": "低音石斑",
+			"kind": "fish",
+			"rarity": "rare",
+			"price": 10,
+			"icon": "fish",
+			"shape": "fat",
+			"c1": "#4a4957",
+			"c2": "#8f7cf6",
+			"pattern": "dots",
+			"size": [
+				40,
+				68
+			],
+			"weight": 7,
+			"diff": 0.5,
+			"desc": "个头大、力气也大，咬钩的时候水面会『咚』一声。"
+		},
+		{
+			"id": "fish_vinyl",
+			"name": "黑胶蝠鲼",
+			"kind": "fish",
+			"rarity": "epic",
+			"price": 22,
+			"icon": "ray",
+			"c1": "#26252d",
+			"c2": "#af5fff",
+			"size": [
+				60,
+				110
+			],
+			"weight": 4,
+			"diff": 0.65,
+			"desc": "背上一圈圈纹路像唱片的音轨，游过去像在转。"
+		},
+		{
+			"id": "fish_mirror",
+			"name": "镜面旗鱼",
+			"kind": "fish",
+			"rarity": "epic",
+			"price": 25,
+			"icon": "fish",
+			"shape": "long",
+			"c1": "#eef1f6",
+			"c2": "#9d8cff",
+			"pattern": "chrome",
+			"size": [
+				90,
+				150
+			],
+			"weight": 3,
+			"diff": 0.72,
+			"desc": "全身像镜子一样亮，速度很快，很难钓。"
+		},
+		{
+			"id": "fish_koi",
+			"name": "晴日锦鲤",
+			"kind": "fish",
+			"rarity": "epic",
+			"price": 20,
+			"icon": "fish",
+			"shape": "fat",
+			"c1": "#ffffff",
+			"c2": "#af5fff",
+			"pattern": "patches",
+			"size": [
+				35,
+				60
+			],
+			"weight": 4,
+			"diff": 0.6,
+			"desc": "粉白相间，钓到的人今天会有好运气。"
+		},
+		{
+			"id": "fish_gold",
+			"name": "金唱片鱼",
+			"kind": "fish",
+			"rarity": "legend",
+			"price": 66,
+			"icon": "disc",
+			"c1": "#ffd23f",
+			"c2": "#b07d1a",
+			"size": [
+				30,
+				42
+			],
+			"weight": 1.6,
+			"diff": 0.85,
+			"desc": "传说只有在唱片机响起来以后才会出现。圆圆的，像一张金唱片。"
+		},
+		{
+			"id": "fish_core_bass",
+			"name": "低音鳗",
+			"kind": "fish",
+			"where": "core",
+			"rarity": "common",
+			"price": 3,
+			"icon": "fish",
+			"shape": "long",
+			"c1": "#7b5ce0",
+			"c2": "#80e6ff",
+			"pattern": "line",
+			"size": [
+				40,
+				80
+			],
+			"weight": 22,
+			"diff": 0.3,
+			"desc": "在声湖最深的地方游，一张嘴就是一声低音。"
+		},
+		{
+			"id": "fish_core_beat",
+			"name": "节拍鲶",
+			"kind": "fish",
+			"where": "core",
+			"rarity": "common",
+			"price": 3,
+			"icon": "fish",
+			"shape": "fat",
+			"c1": "#ffb86b",
+			"c2": "#8a5a3c",
+			"pattern": "stripes",
+			"size": [
+				25,
+				45
+			],
+			"weight": 22,
+			"diff": 0.25,
+			"desc": "胡子一翘一翘，跟着声核的心跳打拍子。"
+		},
+		{
+			"id": "fish_core_string",
+			"name": "琴弦鱼",
+			"kind": "fish",
+			"where": "core",
+			"rarity": "common",
+			"price": 3,
+			"icon": "fish",
+			"shape": "slim",
+			"c1": "#80e6ff",
+			"c2": "#ffd23f",
+			"pattern": "line",
+			"size": [
+				18,
+				30
+			],
+			"weight": 18,
+			"diff": 0.3,
+			"desc": "身上有一根发光的线，游过去会「叮」一声。"
+		},
+		{
+			"id": "fish_core_drum",
+			"name": "鼓皮鲀",
+			"kind": "fish",
+			"where": "core",
+			"rarity": "common",
+			"price": 3,
+			"icon": "fish",
+			"shape": "round",
+			"c1": "#f4d9c0",
+			"c2": "#c48a5a",
+			"pattern": "dots",
+			"size": [
+				12,
+				22
+			],
+			"weight": 16,
+			"diff": 0.2,
+			"desc": "一害怕就鼓成一面小鼓，拍一下「咚」。"
+		},
+		{
+			"id": "fish_core_lantern",
+			"name": "晶灯鱼",
+			"kind": "fish",
+			"where": "core",
+			"rarity": "rare",
+			"price": 8,
+			"icon": "fish",
+			"shape": "slim",
+			"c1": "#52e6f7",
+			"c2": "#a894ff",
+			"pattern": "chrome",
+			"size": [
+				15,
+				25
+			],
+			"weight": 8,
+			"diff": 0.45,
+			"desc": "头顶挂着一颗小晶体，咚咚族拿它当灯笼。"
+		},
+		{
+			"id": "fish_core_chord",
+			"name": "和弦鳐",
+			"kind": "fish",
+			"where": "core",
+			"rarity": "rare",
+			"price": 10,
+			"icon": "ray",
+			"c1": "#a894ff",
+			"c2": "#52e6f7",
+			"size": [
+				40,
+				70
+			],
+			"weight": 7,
+			"diff": 0.5,
+			"desc": "扇一下翅膀，三个音一起响。"
+		},
+		{
+			"id": "fish_core_echo",
+			"name": "回声鲈",
+			"kind": "fish",
+			"where": "core",
+			"rarity": "epic",
+			"price": 20,
+			"icon": "fish",
+			"shape": "fat",
+			"c1": "#3a2a55",
+			"c2": "#80e6ff",
+			"pattern": "patches",
+			"size": [
+				35,
+				55
+			],
+			"weight": 3,
+			"diff": 0.65,
+			"desc": "你在岸上喊一声，它过一会儿在水里回你一声。"
+		},
+		{
+			"id": "fish_core_heart",
+			"name": "心跳鱼",
+			"kind": "fish",
+			"where": "core",
+			"rarity": "legend",
+			"price": 50,
+			"icon": "fish",
+			"shape": "round",
+			"c1": "#a74fff",
+			"c2": "#ffd23f",
+			"pattern": "dots",
+			"size": [
+				30,
+				40
+			],
+			"weight": 0,
+			"diff": 0.85,
+			"desc": "声核的第一道裂缝修好以后，声湖里才会出现。跳得和声核一模一样。（下个版本）"
+		},
+		{
+			"id": "junk_tape",
+			"name": "旧磁带",
+			"kind": "junk",
+			"rarity": "common",
+			"price": 1,
+			"icon": "tape",
+			"c1": "#26252d",
+			"c2": "#ff7a2f",
+			"weight": 4,
+			"desc": "标签已经看不清了，不知道录的是哪首歌。"
+		},
+		{
+			"id": "junk_bottle",
+			"name": "漂流瓶",
+			"kind": "junk",
+			"rarity": "rare",
+			"price": 2,
+			"icon": "bottle",
+			"c1": "#b8f2ff",
+			"c2": "#2fd6a6",
+			"weight": 3,
+			"usable": true,
+			"desc": "瓶子里有一张小纸条。打开看看？"
+		},
+		{
+			"id": "junk_sneaker",
+			"name": "一只球鞋",
+			"kind": "junk",
+			"rarity": "common",
+			"price": 1,
+			"icon": "sneaker",
+			"c1": "#f3f4f7",
+			"c2": "#af5fff",
+			"weight": 3,
+			"desc": "另一只去哪儿了？"
+		},
+		{
+			"id": "frag",
+			"name": "声音碎片",
+			"kind": "collect",
+			"rarity": "rare",
+			"price": 0,
+			"icon": "frag",
+			"c1": "#b9a6ff",
+			"c2": "#bc7aff",
+			"desc": "被风吹散的一段旋律。集齐 5 枚放回唱片机。"
+		},
+		{
+			"id": "sticker",
+			"name": "唱片贴纸",
+			"kind": "collect",
+			"rarity": "common",
+			"price": 0,
+			"icon": "sticker",
+			"c1": "#b9afff",
+			"c2": "#ffffff",
+			"desc": "可以贴到共创墙上。"
+		},
+		{
+			"id": "drink",
+			"name": "夏日冰沙",
+			"kind": "prop",
+			"rarity": "common",
+			"price": 1,
+			"icon": "drink",
+			"c1": "#7fe0c2",
+			"c2": "#bc7aff",
+			"usable": true,
+			"desc": "喝一口，跳一下。"
+		},
+		{
+			"id": "snack",
+			"name": "能量饭团",
+			"kind": "prop",
+			"rarity": "common",
+			"price": 1,
+			"icon": "snack",
+			"c1": "#ffffff",
+			"c2": "#26252d",
+			"usable": true,
+			"desc": "向导小唱送的。吃完浑身是劲。"
+		},
+		{
+			"id": "part_gear",
+			"name": "鼓点齿轮",
+			"kind": "part",
+			"rarity": "common",
+			"price": 0,
+			"icon": "gear",
+			"c1": "#ffb86b",
+			"c2": "#b5652e",
+			"desc": "咚咚族用鼓皮边角料和铜片敲出来的齿轮，转起来会「咚哒咚哒」地响。造回声号的骨架要用。来源：咚咚打鼓。"
+		},
+		{
+			"id": "part_cell",
+			"name": "声晶电池",
+			"kind": "part",
+			"rarity": "common",
+			"price": 0,
+			"icon": "cell",
+			"c1": "#52e6f7",
+			"c2": "#2a8fb8",
+			"desc": "矿车从声脉里刨出来的发光晶体，装进罐子就是电池。摇一摇，里面有低音在晃。来源：矿车节拍。"
+		},
+		{
+			"id": "part_plate",
+			"name": "共鸣合金板",
+			"kind": "part",
+			"rarity": "common",
+			"price": 0,
+			"icon": "plate",
+			"c1": "#c9b6ff",
+			"c2": "#7b62d9",
+			"desc": "把噪音格挡成音符以后，剩下的那一点点回声压成的薄板。敲一下嗡很久。来源：回声佩剑。"
+		},
+		{
+			"id": "part_cable",
+			"name": "弦线电缆",
+			"kind": "part",
+			"rarity": "common",
+			"price": 0,
+			"icon": "cable",
+			"c1": "#80e6ff",
+			"c2": "#8140c2",
+			"desc": "熔岩声湖里钓上来的琴弦，绕成一卷就能导电。拨一下是 A 音。来源：熔岩声湖钓鱼。"
+		},
+		{
+			"id": "part_chip",
+			"name": "调音晶片",
+			"kind": "part",
+			"rarity": "rare",
+			"price": 0,
+			"icon": "chip",
+			"c1": "#a894ff",
+			"c2": "#4b3b9e",
+			"desc": "光按顺序打过的晶体会记住那段旋律，切成薄片就是晶片。来源：晶体调音。"
+		},
+		{
+			"id": "part_echo",
+			"name": "回声芯片",
+			"kind": "part",
+			"rarity": "epic",
+			"price": 0,
+			"icon": "chip",
+			"c1": "#80e6ff",
+			"c2": "#2b1d3a",
+			"desc": "回音迷宫最深处的宝箱里才有。芯片上刻着一圈一圈的波纹，贴在耳边能听到很远的声音。来源：回音迷宫（下个版本）。"
+		},
+		{
+			"id": "story_heart",
+			"name": "声核之心",
+			"kind": "part",
+			"rarity": "legend",
+			"price": 0,
+			"icon": "frag",
+			"c1": "#ffd23f",
+			"c2": "#80e6ff",
+			"desc": "镜之回声以后，声核的第一道裂缝合上时留下的光。装进回声号的能源核心，就能首飞。来源：剧情「镜之回声」（下个版本）。"
+		},
+		{
+			"id": "postcard_sunrise",
+			"name": "星际明信片 · 回声星日出",
+			"kind": "collect",
+			"rarity": "common",
+			"price": 3,
+			"icon": "postcard",
+			"c1": "#ffb86b",
+			"c2": "#a894ff",
+			"desc": "从小月台看回声星的日出：一半粉色一半金色。背面写着「替我看看你那边的天空」。"
+		},
+		{
+			"id": "postcard_lantern",
+			"name": "星际明信片 · 码头灯笼",
+			"kind": "collect",
+			"rarity": "common",
+			"price": 3,
+			"icon": "postcard",
+			"c1": "#ffcf6b",
+			"c2": "#2b1d40",
+			"desc": "码头栈道上的灯笼跟着海浪一明一暗。邮戳是一个小鼓的形状。"
+		},
+		{
+			"id": "postcard_plaza",
+			"name": "星际明信片 · 晴日广场夜景",
+			"kind": "collect",
+			"rarity": "rare",
+			"price": 6,
+			"icon": "postcard",
+			"c1": "#52e6f7",
+			"c2": "#80e6ff",
+			"desc": "从天上往下看的晴日广场：唱片机、码头的彩灯串，还有顶层船坞的灯。"
+		},
+		{
+			"id": "satpart_wing",
+			"name": "卫星零件 · 太阳翼碎片",
+			"kind": "collect",
+			"rarity": "common",
+			"price": 4,
+			"icon": "satpart",
+			"c1": "#3d7bff",
+			"c2": "#c3c8cf",
+			"desc": "一小块太阳能板，还在微微发电。可以当小屋的装饰。"
+		},
+		{
+			"id": "satpart_dish",
+			"name": "卫星零件 · 小碟形天线",
+			"kind": "collect",
+			"rarity": "rare",
+			"price": 6,
+			"icon": "satpart",
+			"c1": "#eef0f2",
+			"c2": "#e2483f",
+			"desc": "旧卫星上掉下来的小天线，对着它说话，好像有回声。"
+		}
+	]
+}

@@ -1,0 +1,982 @@
+[
+	{
+		"action": "ship_install",
+		"enabled": true,
+		"path": "World/Factory/Interact_ship_install",
+		"pos": [
+			2.40000009536743,
+			4.0,
+			-23.2000007629395
+		],
+		"priority": 1,
+		"prompt": "回声号 · 建造进度",
+		"radius": 1.6,
+		"vis": true
+	},
+	{
+		"action": "record",
+		"enabled": true,
+		"path": "World/RecordInteract",
+		"pos": [
+			0.0,
+			0.0,
+			0.800000011920929
+		],
+		"priority": 1,
+		"prompt": "放上声音碎片",
+		"radius": 2.6,
+		"vis": true
+	},
+	{
+		"action": "record_rhythm",
+		"enabled": false,
+		"path": "World/RhythmInteract",
+		"pos": [
+			6.0,
+			0.0,
+			-4.19999980926514
+		],
+		"priority": 1,
+		"prompt": "唱臂 · 节奏挑战",
+		"radius": 1.7,
+		"vis": true
+	},
+	{
+		"action": "media_hall",
+		"enabled": true,
+		"path": "World/media_hall/Interact_media_hall",
+		"pos": [
+			0.0,
+			0.0,
+			-9.94999980926514
+		],
+		"priority": 1,
+		"prompt": "进入影像馆",
+		"radius": 2.4,
+		"vis": true
+	},
+	{
+		"action": "mission_board",
+		"enabled": true,
+		"path": "World/mission/Interact_mission_board",
+		"pos": [
+			-10.75,
+			0.0,
+			-3.80000019073486
+		],
+		"priority": 1,
+		"prompt": "查看任务",
+		"radius": 2.3,
+		"vis": true
+	},
+	{
+		"action": "shop",
+		"enabled": true,
+		"path": "World/shop/Interact_shop",
+		"pos": [
+			10.1999998092651,
+			0.0,
+			-3.79999995231628
+		],
+		"priority": 1,
+		"prompt": "逛逛小卖部",
+		"radius": 2.3,
+		"vis": true
+	},
+	{
+		"action": "cocreate",
+		"enabled": true,
+		"path": "World/cocreate/Interact_cocreate",
+		"pos": [
+			-12.3000001907349,
+			0.0,
+			8.0
+		],
+		"priority": 1,
+		"prompt": "贴一张贴纸",
+		"radius": 2.6,
+		"vis": true
+	},
+	{
+		"action": "home_enter",
+		"enabled": true,
+		"path": "World/house_c/Interact_home_enter",
+		"pos": [
+			-22.8999996185303,
+			0.0,
+			2.20000004768372
+		],
+		"priority": 1,
+		"prompt": "进屋（我的小屋）",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "mic",
+		"enabled": true,
+		"path": "World/GiantMic/Interact_mic",
+		"pos": [
+			10.6000003814697,
+			0.0,
+			11.6999998092651
+		],
+		"priority": 1,
+		"prompt": "对着大麦克风唱一句",
+		"radius": 2.4,
+		"vis": true
+	},
+	{
+		"action": "jukebox",
+		"enabled": true,
+		"path": "World/Interact_jukebox",
+		"pos": [
+			6.0,
+			0.0,
+			-4.30000019073486
+		],
+		"priority": 1,
+		"prompt": "点歌",
+		"radius": 2.2,
+		"vis": true
+	},
+	{
+		"action": "mission_board",
+		"enabled": true,
+		"path": "World/FanBig/Interact_mission_board",
+		"pos": [
+			-4.81763458251953,
+			0.0,
+			11.9322080612183
+		],
+		"priority": 1,
+		"prompt": "应援任务板",
+		"radius": 2.4,
+		"vis": true
+	},
+	{
+		"action": "bench",
+		"enabled": true,
+		"path": "World/Deco/@Node3D@977/Interact_bench",
+		"pos": [
+			6.118248462677,
+			0.0,
+			6.118248462677
+		],
+		"priority": 1,
+		"prompt": "坐一会儿",
+		"radius": 1.5,
+		"vis": true
+	},
+	{
+		"action": "bench",
+		"enabled": true,
+		"path": "World/Deco/@Node3D@980/Interact_bench",
+		"pos": [
+			-6.118248462677,
+			0.0,
+			6.118248462677
+		],
+		"priority": 1,
+		"prompt": "坐一会儿",
+		"radius": 1.5,
+		"vis": true
+	},
+	{
+		"action": "bench",
+		"enabled": true,
+		"path": "World/Deco/@Node3D@983/Interact_bench",
+		"pos": [
+			-6.118248462677,
+			0.0,
+			-6.118248462677
+		],
+		"priority": 1,
+		"prompt": "坐一会儿",
+		"radius": 1.5,
+		"vis": true
+	},
+	{
+		"action": "bench",
+		"enabled": true,
+		"path": "World/Deco/@Node3D@986/Interact_bench",
+		"pos": [
+			6.118248462677,
+			0.0,
+			-6.118248462677
+		],
+		"priority": 1,
+		"prompt": "坐一会儿",
+		"radius": 1.5,
+		"vis": true
+	},
+	{
+		"action": "skate_mount",
+		"enabled": true,
+		"path": "World/Interact_skate_mount",
+		"pos": [
+			-17.7999992370605,
+			-3.0,
+			20.7000007629395
+		],
+		"priority": 1,
+		"prompt": "踩上滑板",
+		"radius": 1.6,
+		"vis": true
+	},
+	{
+		"action": "core_dive",
+		"enabled": false,
+		"path": "World/EchoLift_surface/Interact_core_dive",
+		"pos": [
+			0.0,
+			0.400000005960464,
+			0.5
+		],
+		"priority": 2,
+		"prompt": "回声电梯 · 下潜地心",
+		"radius": 2.75,
+		"vis": true
+	},
+	{
+		"action": "space_launch",
+		"enabled": true,
+		"path": "World/Interact_space_launch",
+		"pos": [
+			-3.40000009536743,
+			4.0,
+			-23.1000003814697
+		],
+		"priority": 1,
+		"prompt": "试乘回声号 · 升空电台",
+		"radius": 1.7,
+		"vis": true
+	},
+	{
+		"action": "joy_flip",
+		"enabled": true,
+		"path": "World/Joystick_joy_flip/Interact_joy_flip",
+		"pos": [
+			1.99000000953674,
+			0.0,
+			9.94999980926514
+		],
+		"priority": 2,
+		"prompt": "拉动摇杆 · 翻转世界",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "guide",
+		"enabled": true,
+		"path": "Population/Guide/@Node3D@2634",
+		"pos": [
+			-9.39999961853027,
+			0.0,
+			-0.600000023841858
+		],
+		"priority": 2,
+		"prompt": "和小唱聊天",
+		"radius": 3.0,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2635/@Node3D@2675",
+		"pos": [
+			-10.496470451355,
+			0.0,
+			4.15375900268555
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2678/@Node3D@2715",
+		"pos": [
+			10.3999996185303,
+			0.0,
+			-7.19999980926514
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2718/@Node3D@2760",
+		"pos": [
+			2.29999995231628,
+			0.0,
+			-8.89999961853027
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2763/@Node3D@2800",
+		"pos": [
+			-0.848117053508759,
+			0.0,
+			11.7619638442993
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2803/@Node3D@2843",
+		"pos": [
+			-19.6000003814697,
+			0.0,
+			-9.60000038146973
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2846/@Node3D@2883",
+		"pos": [
+			23.6000003814697,
+			-3.0,
+			21.3999996185303
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2886/@Node3D@2926",
+		"pos": [
+			19.0,
+			-3.0,
+			18.2000007629395
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2929/@Node3D@2971",
+		"pos": [
+			-12.8000001907349,
+			-3.0,
+			22.0
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "villager",
+		"enabled": true,
+		"path": "Population/@Node3D@2974/@Node3D@3014",
+		"pos": [
+			-19.7999992370605,
+			-3.0,
+			27.3999996185303
+		],
+		"priority": 0,
+		"prompt": "聊一句",
+		"radius": 1.9,
+		"vis": true
+	},
+	{
+		"action": "fishing",
+		"enabled": true,
+		"path": "Fishing/Interact_fishing",
+		"pos": [
+			0.0,
+			-3.0,
+			39.9500007629395
+		],
+		"priority": 1,
+		"prompt": "钓鱼",
+		"radius": 1.8,
+		"vis": true
+	},
+	{
+		"action": "home_closet",
+		"enabled": true,
+		"path": "Home/Room/Closet/Interact_home_closet",
+		"pos": [
+			297.480010986328,
+			0.0,
+			298.75
+		],
+		"priority": 2,
+		"prompt": "打开衣橱换装",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "home_record",
+		"enabled": true,
+		"path": "Home/Room/RecordPlayer/Interact_home_record",
+		"pos": [
+			302.519989013672,
+			0.0,
+			301.450012207031
+		],
+		"priority": 1,
+		"prompt": "放一张唱片",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "home_exit",
+		"enabled": true,
+		"path": "Home/Room/Interact_home_exit",
+		"pos": [
+			300.0,
+			0.0,
+			302.850006103516
+		],
+		"priority": 2,
+		"prompt": "出门回到广场",
+		"radius": 1.35,
+		"vis": false
+	},
+	{
+		"action": "home_decor",
+		"enabled": true,
+		"path": "Home/Room/Easel/Interact_home_decor",
+		"pos": [
+			301.576385498047,
+			0.0,
+			303.301727294922
+		],
+		"priority": 1,
+		"prompt": "装修我的小屋",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "bench",
+		"enabled": true,
+		"path": "Home/Room/Slot_sofa/Interact_bench",
+		"pos": [
+			298.850006103516,
+			0.0,
+			298.649993896484
+		],
+		"priority": 0,
+		"prompt": "坐一会儿",
+		"radius": 1.3,
+		"vis": false
+	},
+	{
+		"action": "core_door",
+		"enabled": true,
+		"path": "CoreTown/CoreV3/Gate4/Interact_core_door",
+		"pos": [
+			-574.0,
+			6.0,
+			-20.6000003814697
+		],
+		"priority": 1,
+		"prompt": "晶体调音",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "core_door",
+		"enabled": true,
+		"path": "CoreTown/CoreV3/Gate5/Interact_core_door",
+		"pos": [
+			-625.0,
+			6.0,
+			-20.6000003814697
+		],
+		"priority": 1,
+		"prompt": "回音迷宫",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "core_door",
+		"enabled": true,
+		"path": "CoreTown/CoreV3/Gate0/Interact_core_door",
+		"pos": [
+			-579.799987792969,
+			3.0,
+			-1.0
+		],
+		"priority": 1,
+		"prompt": "矿车节拍",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "core_door",
+		"enabled": true,
+		"path": "CoreTown/CoreV3/Gate1/Interact_core_door",
+		"pos": [
+			-615.200012207031,
+			3.0,
+			2.29999995231628
+		],
+		"priority": 1,
+		"prompt": "敲亮咚咚",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "core_door",
+		"enabled": true,
+		"path": "CoreTown/CoreV3/Gate3/Interact_core_door",
+		"pos": [
+			-601.721984863281,
+			0.0,
+			6.45699977874756
+		],
+		"priority": 1,
+		"prompt": "回声佩剑",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "core_door",
+		"enabled": true,
+		"path": "CoreTown/CoreV3/Gate2/Interact_core_door",
+		"pos": [
+			-610.0,
+			0.0,
+			24.6000003814697
+		],
+		"priority": 1,
+		"prompt": "熔岩声湖钓鱼",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "core_shop",
+		"enabled": true,
+		"path": "CoreTown/Interact_core_shop",
+		"pos": [
+			-584.799987792969,
+			6.0,
+			-22.3999996185303
+		],
+		"priority": 1,
+		"prompt": "老鼓工坊 · 交配件",
+		"radius": 1.7,
+		"vis": false
+	},
+	{
+		"action": "core_arena",
+		"enabled": false,
+		"path": "CoreTown/Interact_core_arena",
+		"pos": [
+			-619.400024414062,
+			3.0,
+			-5.5
+		],
+		"priority": 1,
+		"prompt": "小镲擂台 · 每日挑战",
+		"radius": 1.8,
+		"vis": false
+	},
+	{
+		"action": "core_return",
+		"enabled": true,
+		"path": "CoreTown/EchoLift_core/Interact_core_return",
+		"pos": [
+			-600.0,
+			0.0,
+			-140.449996948242
+		],
+		"priority": 1,
+		"prompt": "回声电梯 · 回地表",
+		"radius": 1.75,
+		"vis": false
+	},
+	{
+		"action": "deep_beam",
+		"enabled": false,
+		"path": "CoreTown/Deep/Interact_deep_beam",
+		"pos": [
+			-600.0,
+			-37.9500007629395,
+			4.0
+		],
+		"priority": 1,
+		"prompt": "升回站台",
+		"radius": 2.0,
+		"vis": false
+	},
+	{
+		"action": "core_deep",
+		"enabled": true,
+		"path": "CoreTown/Deep/Interact_core_deep",
+		"pos": [
+			-590.452209472656,
+			0.0,
+			11.5946788787842
+		],
+		"priority": 1,
+		"prompt": "看看",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "deep_echo",
+		"enabled": false,
+		"path": "CoreTown/Deep/Echo/Interact_deep_echo",
+		"pos": [
+			-600.0,
+			-37.9500007629395,
+			6.90000009536743
+		],
+		"priority": 1,
+		"prompt": "合唱",
+		"radius": 1.0,
+		"vis": false
+	},
+	{
+		"action": "core_well",
+		"enabled": true,
+		"path": "CoreTown/CoreWell/Interact_core_well",
+		"pos": [
+			-600.0,
+			0.0,
+			-154.299987792969
+		],
+		"priority": 1,
+		"prompt": "下潜井 · 下潜",
+		"radius": 2.6,
+		"vis": false
+	},
+	{
+		"action": "core_pond",
+		"enabled": true,
+		"path": "CoreTown/CoreWell/Interact_core_pond",
+		"pos": [
+			-605.25,
+			0.0,
+			-144.300003051758
+		],
+		"priority": 1,
+		"prompt": "熔岩小池 · 钓鱼",
+		"radius": 1.9,
+		"vis": false
+	},
+	{
+		"action": "core_shop",
+		"enabled": true,
+		"path": "CoreTown/CoreWell/@Node3D@4234",
+		"pos": [
+			-592.100036621094,
+			0.0,
+			-150.0
+		],
+		"priority": 1,
+		"prompt": "老鼓工坊 · 交配件",
+		"radius": 1.7,
+		"vis": false
+	},
+	{
+		"action": "space_fm",
+		"enabled": true,
+		"path": "SpaceMoon/Interact_space_fm",
+		"pos": [
+			599.599975585938,
+			0.358620703220367,
+			-311.869995117188
+		],
+		"priority": 1,
+		"prompt": "电台主控 · 每日广播",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "space_star",
+		"enabled": true,
+		"path": "SpaceMoon/Interact_space_star",
+		"pos": [
+			604.349975585938,
+			0.358620703220367,
+			-312.649993896484
+		],
+		"priority": 1,
+		"prompt": "观星台 · 点亮城市",
+		"radius": 1.4,
+		"vis": false
+	},
+	{
+		"action": "space_return",
+		"enabled": true,
+		"path": "SpaceMoon/Interact_space_return",
+		"pos": [
+			612.251647949219,
+			-3.12793111801147,
+			-315.681427001953
+		],
+		"priority": 1,
+		"prompt": "坐回声号回到地表",
+		"radius": 1.6,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/Interact_space_lot",
+		"pos": [
+			614.628784179688,
+			-2.56518340110779,
+			-309.14111328125
+		],
+		"priority": 1,
+		"prompt": "空地基 02",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4352",
+		"pos": [
+			614.185913085938,
+			-2.01801681518555,
+			-305.731475830078
+		],
+		"priority": 1,
+		"prompt": "空地基 03",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4355",
+		"pos": [
+			617.082092285156,
+			-2.56518411636353,
+			-297.599273681641
+		],
+		"priority": 1,
+		"prompt": "空地基 04",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4358",
+		"pos": [
+			613.751525878906,
+			-2.01801347732544,
+			-293.292907714844
+		],
+		"priority": 1,
+		"prompt": "空地基 05",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4361",
+		"pos": [
+			611.54248046875,
+			-2.56518864631653,
+			-287.180755615234
+		],
+		"priority": 1,
+		"prompt": "空地基 06",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4364",
+		"pos": [
+			592.168640136719,
+			-2.56519985198975,
+			-284.630126953125
+		],
+		"priority": 1,
+		"prompt": "空地基 07",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4367",
+		"pos": [
+			588.45751953125,
+			-2.56518864631653,
+			-287.180755615234
+		],
+		"priority": 1,
+		"prompt": "空地基 08",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4370",
+		"pos": [
+			586.248474121094,
+			-2.01801347732544,
+			-293.292907714844
+		],
+		"priority": 1,
+		"prompt": "空地基 09",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4373",
+		"pos": [
+			582.917907714844,
+			-2.56518411636353,
+			-297.599273681641
+		],
+		"priority": 1,
+		"prompt": "空地基 10",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4376",
+		"pos": [
+			585.814086914062,
+			-2.01801681518555,
+			-305.731475830078
+		],
+		"priority": 1,
+		"prompt": "空地基 11",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_lot",
+		"enabled": false,
+		"path": "SpaceMoon/@Node3D@4379",
+		"pos": [
+			585.371215820312,
+			-2.56518340110779,
+			-309.14111328125
+		],
+		"priority": 1,
+		"prompt": "空地基 12",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_salvage",
+		"enabled": false,
+		"path": "SpaceMoon/Interact_space_salvage",
+		"pos": [
+			600.0,
+			-3.46758627891541,
+			-275.0
+		],
+		"priority": 1,
+		"prompt": "打捞平台 · 牵引光束",
+		"radius": 1.8,
+		"vis": false
+	},
+	{
+		"action": "space_cable",
+		"enabled": true,
+		"path": "SpaceMoon/Interact_space_cable",
+		"pos": [
+			602.754821777344,
+			-1.51346981525421,
+			-287.03955078125
+		],
+		"priority": 1,
+		"prompt": "坐缆车绕一圈看星球",
+		"radius": 1.5,
+		"vis": false
+	},
+	{
+		"action": "space_checkin",
+		"enabled": true,
+		"path": "SpaceMoon/Stargaze/Interact_space_checkin",
+		"pos": [
+			600.0,
+			-3.46758627891541,
+			-273.800018310547
+		],
+		"priority": 1,
+		"prompt": "观景台 · 城市打卡",
+		"radius": 1.7,
+		"vis": false
+	},
+	{
+		"action": "boo_nest",
+		"enabled": true,
+		"path": "Boo/BooNest",
+		"pos": [
+			-13.5,
+			4.0,
+			-21.0
+		],
+		"priority": 2,
+		"prompt": "嘘声巢：拔剑开打",
+		"radius": 3.0,
+		"vis": true
+	},
+	{
+		"action": "boo_nest",
+		"enabled": true,
+		"path": "Boo/BooNest2",
+		"pos": [
+			10.0,
+			4.0,
+			-30.0
+		],
+		"priority": 2,
+		"prompt": "嘘声巢：拔剑开打",
+		"radius": 3.0,
+		"vis": true
+	},
+	{
+		"action": "boo_nest",
+		"enabled": true,
+		"path": "Boo/BooNest3",
+		"pos": [
+			0.0,
+			4.0,
+			-21.0
+		],
+		"priority": 2,
+		"prompt": "嘘声巢：拔剑开打",
+		"radius": 3.0,
+		"vis": true
+	}
+]

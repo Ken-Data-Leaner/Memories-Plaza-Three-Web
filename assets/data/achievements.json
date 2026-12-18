@@ -1,0 +1,288 @@
+{
+ "_note": "成就（v0.6）。stat = 统计项（Game.bump 累加 / Game.stat_max 取最大），goal = 目标值，reward = 金币奖励，cat = 分类。hidden = 解锁前只显示问号。",
+ "categories": [
+  {
+   "id": "explore",
+   "name": "探索",
+   "color": "#29d3ea"
+  },
+  {
+   "id": "collect",
+   "name": "收集",
+   "color": "#ffd23f"
+  },
+  {
+   "id": "fishing",
+   "name": "钓鱼",
+   "color": "#5b8cff"
+  },
+  {
+   "id": "sport",
+   "name": "运动",
+   "color": "#ff7a2f"
+  },
+  {
+   "id": "life",
+   "name": "生活",
+   "color": "#af5fff"
+  },
+  {
+   "id": "boo",
+   "name": "小听众",
+   "color": "#9b7bff"
+  }
+ ],
+ "list": [
+  {
+   "id": "hello",
+   "cat": "explore",
+   "name": "初来乍到",
+   "desc": "和向导小唱打个招呼",
+   "stat": "greeted",
+   "goal": 1,
+   "reward": 5,
+   "icon": "♥"
+  },
+  {
+   "id": "explorer",
+   "cat": "explore",
+   "name": "广场漫游者",
+   "desc": "走遍广场的 6 个分区",
+   "stat": "zones",
+   "goal": 6,
+   "reward": 15,
+   "icon": "◎"
+  },
+  {
+   "id": "skywalk",
+   "cat": "explore",
+   "name": "天桥看海",
+   "desc": "走到玻璃天桥的尽头",
+   "stat": "skywalk",
+   "goal": 1,
+   "reward": 5,
+   "icon": "◯"
+  },
+  {
+   "id": "record",
+   "cat": "explore",
+   "name": "让音乐回来",
+   "desc": "让唱片机重新响起来",
+   "stat": "record",
+   "goal": 1,
+   "reward": 20,
+   "icon": "♪"
+  },
+  {
+   "id": "coins",
+   "cat": "collect",
+   "name": "小有积蓄",
+   "desc": "累计捡到 20 枚金币",
+   "stat": "coins_picked",
+   "goal": 20,
+   "reward": 10,
+   "icon": "●"
+  },
+  {
+   "id": "fragments",
+   "cat": "collect",
+   "name": "声音收藏家",
+   "desc": "找回全部 5 枚声音碎片",
+   "stat": "fragments",
+   "goal": 5,
+   "reward": 15,
+   "icon": "✦"
+  },
+  {
+   "id": "bag",
+   "cat": "collect",
+   "name": "满满一包",
+   "desc": "背包里同时装着 10 件东西",
+   "stat": "bag_peak",
+   "goal": 10,
+   "reward": 10,
+   "icon": "▣"
+  },
+  {
+   "id": "rich",
+   "cat": "collect",
+   "name": "海边小富翁",
+   "desc": "卖鱼累计赚到 50 金币",
+   "stat": "sold_coins",
+   "goal": 50,
+   "reward": 15,
+   "icon": "◆"
+  },
+  {
+   "id": "first_fish",
+   "cat": "fishing",
+   "name": "第一条鱼",
+   "desc": "钓上第一条鱼",
+   "stat": "fish_caught",
+   "goal": 1,
+   "reward": 5,
+   "icon": "≈"
+  },
+  {
+   "id": "fish_10",
+   "cat": "fishing",
+   "name": "海边常客",
+   "desc": "累计钓到 10 条鱼",
+   "stat": "fish_caught",
+   "goal": 10,
+   "reward": 15,
+   "icon": "≈"
+  },
+  {
+   "id": "fish_rare",
+   "cat": "fishing",
+   "name": "稀有收获",
+   "desc": "钓到一条稀有或更稀有的鱼",
+   "stat": "fish_rare",
+   "goal": 1,
+   "reward": 10,
+   "icon": "★"
+  },
+  {
+   "id": "fish_dex",
+   "cat": "fishing",
+   "name": "图鉴达人",
+   "desc": "钓到 6 种不同的鱼",
+   "stat": "fish_species",
+   "goal": 6,
+   "reward": 20,
+   "icon": "▤"
+  },
+  {
+   "id": "fish_gold",
+   "cat": "fishing",
+   "name": "传说中的金唱片",
+   "desc": "钓到金唱片鱼",
+   "stat": "fish_gold",
+   "goal": 1,
+   "reward": 30,
+   "icon": "◉",
+   "hidden": true
+  },
+  {
+   "id": "hoops",
+   "cat": "sport",
+   "name": "篮下高手",
+   "desc": "在球场累计投进 10 个球",
+   "stat": "hoops_made",
+   "goal": 10,
+   "reward": 10,
+   "icon": "◍"
+  },
+  {
+   "id": "three",
+   "cat": "sport",
+   "name": "三分手感",
+   "desc": "投进一个三分球",
+   "stat": "hoops_three",
+   "goal": 1,
+   "reward": 10,
+   "icon": "3"
+  },
+  {
+   "id": "kickflip",
+   "cat": "sport",
+   "name": "第一次翻板",
+   "desc": "在滑板区做出一个 Kickflip",
+   "stat": "kickflip",
+   "goal": 1,
+   "reward": 10,
+   "icon": "⟳"
+  },
+  {
+   "id": "rhythm",
+   "cat": "sport",
+   "name": "节奏达人",
+   "desc": "完成一次唱片节奏挑战",
+   "stat": "rhythm",
+   "goal": 1,
+   "reward": 10,
+   "icon": "♫"
+  },
+  {
+   "id": "chat",
+   "cat": "life",
+   "name": "社交达人",
+   "desc": "和广场上的居民聊 5 次天",
+   "stat": "chats",
+   "goal": 5,
+   "reward": 10,
+   "icon": "…"
+  },
+  {
+   "id": "style",
+   "cat": "life",
+   "name": "百变造型",
+   "desc": "在衣橱换 5 次装扮",
+   "stat": "outfits",
+   "goal": 5,
+   "reward": 10,
+   "icon": "✧"
+  },
+  {
+   "id": "photo",
+   "cat": "life",
+   "name": "记录此刻",
+   "desc": "在广场拍 3 张照片",
+   "stat": "photos",
+   "goal": 3,
+   "reward": 5,
+   "icon": "◘"
+  },
+  {
+   "id": "home",
+   "cat": "life",
+   "name": "我的小窝",
+   "desc": "装修 3 次我的小屋",
+   "stat": "home_placed",
+   "goal": 3,
+   "reward": 10,
+   "icon": "⌂"
+  },
+  {
+   "id": "boo_first",
+   "cat": "boo",
+   "name": "第一个小听众",
+   "desc": "用「以理服人」让一只嘘声怪安静下来",
+   "stat": "boo_convert",
+   "goal": 1,
+   "reward": 10,
+   "icon": "♪"
+  },
+  {
+   "id": "boo_ten",
+   "cat": "boo",
+   "name": "小听众 ×10",
+   "desc": "一共让 10 只嘘声怪变成小听众",
+   "stat": "boo_convert",
+   "goal": 10,
+   "reward": 40,
+   "icon": "♫"
+  },
+  {
+   "id": "boo_both",
+   "cat": "boo",
+   "name": "两种都会",
+   "desc": "「以理服人」和「直接开打」都赢过",
+   "stat": "boo_both",
+   "goal": 1,
+   "reward": 15,
+   "icon": "⚔"
+  },
+  {
+   "id": "boo_dex",
+   "cat": "boo",
+   "name": "嘘声图鉴",
+   "desc": "见过 5 种嘘声怪",
+   "stat": "boo_kinds",
+   "goal": 5,
+   "reward": 30,
+   "icon": "◐"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+  "_说明": "v4.7 L4 动效时间表：所有动效从这里取数，调手感只改这张表（秒 / 倍数 / 米 / 像素）。",
+  "button": {
+    "down_scale": 0.94,
+    "down_t": 0.08,
+    "over_scale": 1.04,
+    "up_t": 0.14,
+    "sound": "ui_down",
+    "sound_db": -12.0
+  },
+  "panel": {
+    "from_scale": 0.9,
+    "open_t": 0.18,
+    "close_t": 0.12
+  },
+  "pickup": {
+    "hop": 0.4,
+    "hop_t": 0.12,
+    "fly_t": 0.35,
+    "icon_pop": 1.25,
+    "count_t": 0.3
+  },
+  "land": {
+    "squash": 0.9,
+    "squash_t": 0.06
+  },
+  "move": {
+    "ease_t": 0.15
+  },
+  "hit": {
+    "stop_t": 0.04,
+    "drum_t": 0.12,
+    "ring_t": 0.25,
+    "perfect_shake_px": 3
+  },
+  "interact": {
+    "near": 1.5,
+    "tip_delay": 0.15,
+    "pop_scale": 1.06,
+    "pop_t": 0.18
+  },
+  "move_tiers": {
+    "_说明": "v4.11 E6 移动三档（米 / 秒、秒）。游戏里只有两种速度：摇杆推满 = 走，推出圈 / 点远处 = 冲刺；表里的「跑」现在没有对应的一档，留着以后加。A = v4.10。",
+    "default": "B",
+    "A": {
+      "walk": 3.6,
+      "run": 6.8,
+      "sprint": 6.8,
+      "start_t": 0.0,
+      "stop_t": 0.0,
+      "accel": 14.0
+    },
+    "B": {
+      "walk": 2.9,
+      "run": 5.0,
+      "sprint": 6.0,
+      "start_t": 0.15,
+      "stop_t": 0.15
+    },
+    "C": {
+      "walk": 2.5,
+      "run": 4.4,
+      "sprint": 5.4,
+      "start_t": 0.2,
+      "stop_t": 0.2
+    }
+  },
+  "jump_zones": [
+    [
+      19.0,
+      22.6,
+      9.0,
+      "篮球场"
+    ],
+    [
+      -17.0,
+      22.6,
+      9.0,
+      "滑板场"
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+{
+	"_说明": "v4.2 广场大黑胶「点歌」的曲库表。现在 6 个槽位全是占位：音频借工程里已有的合成曲目（换个速度区分开），歌名、专辑名都是占位，没有任何真实歌名。正式音频到位：把 ogg 放到 audio/jukebox/<id>.ogg（立体声、44.1 或 48 kHz、响度统一到 -14 LUFS 左右），把 title / album / bpm / 颜色填上，license 改成「已到位」就生效，不用改代码；cover 填 res:// 下的封套图路径（留空 = 按专辑色画的占位封套）。unlock：free = 开局就有；shards = 拼回的声音碎片到 n 枚；fan = 「一起应援」里回馈是这首歌的目标达成。envelope 留给以后离线算好的音量包络（现在灯带按 bpm 和播放位置算节拍，不做频谱分析）。rhythm 留给节奏挑战选曲（这一版不用）。",
+	"tracks": [
+		{"id": "track_1", "title": "曲目 1（占位）", "album": "专辑 A（占位）", "cover": "", "audio": "res://audio/bgm_full.ogg", "pitch": 1.0, "bpm": 96, "color": "#d0202c", "accent": "#f4ead8", "unlock": {"type": "free"}, "license": "占位", "envelope": "", "rhythm": ""},
+		{"id": "track_2", "title": "曲目 2（占位）", "album": "专辑 A（占位）", "cover": "", "audio": "res://audio/bgm_calm.ogg", "pitch": 1.0, "bpm": 96, "color": "#d0202c", "accent": "#ffd84a", "unlock": {"type": "free"}, "license": "占位", "envelope": "", "rhythm": ""},
+		{"id": "track_3", "title": "曲目 3（占位）", "album": "专辑 B（占位）", "cover": "", "audio": "res://audio/bgm_full.ogg", "pitch": 1.12, "bpm": 108, "color": "#2fd6a6", "accent": "#221d48", "unlock": {"type": "shards", "n": 3}, "license": "占位", "envelope": "", "rhythm": ""},
+		{"id": "track_4", "title": "曲目 4（占位）", "album": "专辑 B（占位）", "cover": "", "audio": "res://audio/bgm_drum.ogg", "pitch": 1.0, "bpm": 100, "color": "#2fd6a6", "accent": "#a74fff", "unlock": {"type": "shards", "n": 6}, "license": "占位", "envelope": "", "rhythm": ""},
+		{"id": "track_5", "title": "曲目 5（占位）", "album": "专辑 C（占位）", "cover": "", "audio": "res://audio/bgm_cart.ogg", "pitch": 1.0, "bpm": 120, "color": "#8a4dff", "accent": "#59d4ff", "unlock": {"type": "fan"}, "license": "占位", "envelope": "", "rhythm": ""},
+		{"id": "track_6", "title": "曲目 6（占位）", "album": "专辑 C（占位）", "cover": "", "audio": "res://audio/bgm_fence.ogg", "pitch": 1.0, "bpm": 110, "color": "#8a4dff", "accent": "#ffd84a", "unlock": {"type": "fan"}, "license": "占位", "envelope": "", "rhythm": ""}
+	]
+}

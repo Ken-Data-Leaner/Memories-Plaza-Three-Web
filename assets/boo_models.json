@@ -1,0 +1,152 @@
+{
+	"choir": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.55,
+		"tag_y": 4.65673398971558
+	},
+	"choir_big": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.55,
+		"tag_y": 2.1131796836853
+	},
+	"citou": {
+		"parts": [
+			"Pivot__Crystals",
+			"Pivot__Body"
+		],
+		"size": 0.95,
+		"tag_y": 2.34016680717468
+	},
+	"dasang": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.62,
+		"tag_y": 1.67231917381287
+	},
+	"diaodeng": {
+		"parts": [
+			"Pivot__Body",
+			"Pivot__Rope"
+		],
+		"size": 0.5,
+		"tag_y": 1.33739101886749
+	},
+	"ganrao": {
+		"parts": [
+			"Pivot__Tower",
+			"Pivot___Node3D_4749__NoiseRing"
+		],
+		"size": 1.3,
+		"tag_y": 4.14264011383057
+	},
+	"gunshi": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.55,
+		"tag_y": 1.50478279590607
+	},
+	"huiyin": {
+		"parts": [
+			"Pivot__Body",
+			"_MeshInstance3D_4741",
+			"_MeshInstance3D_4742"
+		],
+		"size": 0.8,
+		"tag_y": 2.02436327934265
+	},
+	"juxiang": {
+		"parts": [
+			"Pivot__Crystals",
+			"Pivot__Body"
+		],
+		"size": 2.4,
+		"tag_y": 5.51743030548096
+	},
+	"kadai": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.5,
+		"tag_y": 1.29040491580963
+	},
+	"kou": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 1.0,
+		"tag_y": 2.49886012077332
+	},
+	"kou_hand": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.75,
+		"tag_y": 1.86960339546204
+	},
+	"menshen": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.62,
+		"tag_y": 1.64549243450165
+	},
+	"qiangpai": {
+		"parts": [
+			"Pivot__Body",
+			"Pivot___Node3D_4756__Needle"
+		],
+		"size": 0.58,
+		"tag_y": 1.54223084449768
+	},
+	"sat": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.75,
+		"tag_y": 1.88117444515228
+	},
+	"shizhong": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.55,
+		"tag_y": 1.5136501789093
+	},
+	"shuaping": {
+		"parts": [
+			"Pivot__Shell__Body",
+			"Pivot__Shell__Rotor__Blades"
+		],
+		"size": 0.5,
+		"tag_y": -0.0199999995529652
+	},
+	"wuer": {
+		"parts": [
+			"Pivot__Body",
+			"Pivot___Node3D_4760__Hand",
+			"Pivot___Node3D_4761__Hand"
+		],
+		"size": 0.66,
+		"tag_y": 1.70406007766724
+	},
+	"xiaoxu": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.55,
+		"tag_y": 1.40046167373657
+	},
+	"yanjiang": {
+		"parts": [
+			"Pivot__Body"
+		],
+		"size": 0.6,
+		"tag_y": 1.62751770019531
+	}
+}

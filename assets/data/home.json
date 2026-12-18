@@ -1,0 +1,42 @@
+{
+ "slots": [
+  {"id": "theme", "name": "墙面", "en": "WALLS"},
+  {"id": "rug", "name": "地毯", "en": "RUG"},
+  {"id": "sofa", "name": "沙发", "en": "SEAT"},
+  {"id": "table", "name": "茶几", "en": "TABLE"},
+  {"id": "lamp", "name": "灯", "en": "LIGHT"},
+  {"id": "plant", "name": "绿植", "en": "PLANT"},
+  {"id": "poster", "name": "墙饰", "en": "WALL ART"},
+  {"id": "shelf", "name": "柜子", "en": "SHELF"}
+ ],
+ "default": {"theme": "theme_cream", "rug": "rug_round", "sofa": "sofa_beanbag", "table": "table_round", "lamp": "lamp_orb", "plant": "plant_monstera", "poster": "poster_memories", "shelf": "shelf_white"},
+ "items": [
+  {"id": "theme_cream", "slot": "theme", "kind": "theme", "name": "奶白木地板", "price": 0, "owned": true, "wall": "#f3efe8", "floor": "#d9b48c", "trim": "#2b2a33", "desc": "最基础的一套：奶白墙、浅木地板，什么家具都配。"},
+  {"id": "theme_mint", "slot": "theme", "kind": "theme", "name": "薄荷白", "price": 40, "wall": "#c8f0e2", "floor": "#eef0f4", "trim": "#26252d", "desc": "广场同款薄荷色，屋里也清清爽爽。"},
+  {"id": "theme_night", "slot": "theme", "kind": "theme", "name": "夜空紫", "price": 80, "wall": "#3d3560", "floor": "#24232b", "trim": "#8f7cf6", "desc": "深紫墙面配霓虹边线，开灯以后最好看。"},
+  {"id": "theme_mono", "slot": "theme", "kind": "theme", "name": "黑白潮流", "price": 60, "wall": "#ffffff", "floor": "#2b2a33", "trim": "#2fd6a6", "desc": "白墙黑地板，一条薄荷色踢脚线。"},
+  {"id": "rug_round", "slot": "rug", "kind": "rug_round", "name": "圆形灰毯", "price": 0, "owned": true, "c1": "#c9ccd6", "c2": "#eef0f4", "desc": "软软的圆地毯。"},
+  {"id": "rug_dots", "slot": "rug", "kind": "rug_dots", "name": "薄荷波点毯", "price": 25, "c1": "#2fd6a6", "c2": "#ffffff", "desc": "白底薄荷色圆点，踩上去心情好。"},
+  {"id": "rug_vinyl", "slot": "rug", "kind": "rug_vinyl", "name": "黑胶唱片毯", "price": 60, "c1": "#24232b", "c2": "#8f7cf6", "desc": "一张巨大的黑胶唱片，中间是紫色标签。"},
+  {"id": "rug_stripe", "slot": "rug", "kind": "rug_stripe", "name": "条纹长毯", "price": 35, "c1": "#8f7cf6", "c2": "#f3f4f7", "desc": "紫白条纹，从门口一直铺到屋里。"},
+  {"id": "sofa_beanbag", "slot": "sofa", "kind": "beanbag", "name": "白色懒人沙发", "price": 0, "owned": true, "c1": "#f3f4f7", "c2": "#c9ccd6", "desc": "一坐就陷进去的懒人沙发。"},
+  {"id": "sofa_black", "slot": "sofa", "kind": "sofa", "name": "黑色皮沙发", "price": 90, "c1": "#2b2a33", "c2": "#8f7cf6", "desc": "两人座，靠垫是淡紫色的。"},
+  {"id": "sofa_mint", "slot": "sofa", "kind": "armchair", "name": "薄荷软椅", "price": 55, "c1": "#2fd6a6", "c2": "#f3f4f7", "desc": "圆圆的单人椅，适合坐着听歌。"},
+  {"id": "sofa_cloud", "slot": "sofa", "kind": "cloud", "name": "云朵沙发", "price": 120, "c1": "#ffffff", "c2": "#d9d4ff", "desc": "像一朵云落在屋里。"},
+  {"id": "table_round", "slot": "table", "kind": "table_round", "name": "小圆茶几", "price": 0, "owned": true, "c1": "#f3f4f7", "c2": "#2b2a33", "desc": "白色圆桌面，黑色细腿。"},
+  {"id": "table_square", "slot": "table", "kind": "table_square", "name": "黑色方桌", "price": 40, "c1": "#2b2a33", "c2": "#2fd6a6", "desc": "方方正正，桌上放了一杯薄荷苏打。"},
+  {"id": "table_crate", "slot": "table", "kind": "table_crate", "name": "唱片箱茶几", "price": 65, "c1": "#d9b48c", "c2": "#24232b", "desc": "两个木箱叠起来，里面塞满了唱片。"},
+  {"id": "lamp_orb", "slot": "lamp", "kind": "lamp_orb", "name": "落地球灯", "price": 0, "owned": true, "c1": "#2b2a33", "c2": "#ffffff", "desc": "和广场路灯同款的网格球灯。"},
+  {"id": "lamp_neon", "slot": "lamp", "kind": "lamp_neon", "name": "霓虹灯管", "price": 70, "c1": "#8f7cf6", "c2": "#2fd6a6", "desc": "两根竖着的霓虹灯管，紫色和薄荷色。"},
+  {"id": "lamp_moon", "slot": "lamp", "kind": "lamp_moon", "name": "月亮灯", "price": 50, "c1": "#fff4c2", "c2": "#2b2a33", "desc": "一轮小月亮，晚上特别温柔。"},
+  {"id": "plant_monstera", "slot": "plant", "kind": "monstera", "name": "龟背竹", "price": 0, "owned": true, "c1": "#3fa65a", "c2": "#f3f4f7", "desc": "大叶子绿植，放在门口。"},
+  {"id": "plant_cactus", "slot": "plant", "kind": "cactus", "name": "仙人掌", "price": 20, "c1": "#5fc16c", "c2": "#2b2a33", "desc": "不用怎么浇水，头上开一朵粉花。"},
+  {"id": "plant_orange", "slot": "plant", "kind": "orange_tree", "name": "小橘子树", "price": 45, "c1": "#4fb35f", "c2": "#ff9d3c", "desc": "结了几颗小橘子，屋里有了一点颜色。"},
+  {"id": "poster_memories", "slot": "poster", "kind": "poster", "name": "MEMORIES 海报", "price": 0, "owned": true, "c1": "#8f7cf6", "c2": "#ffffff", "desc": "晴日广场同款海报。"},
+  {"id": "poster_vinyl", "slot": "poster", "kind": "vinyl_wall", "name": "黑胶墙饰", "price": 50, "c1": "#24232b", "c2": "#2fd6a6", "desc": "三张黑胶唱片挂成一排。"},
+  {"id": "poster_neon", "slot": "poster", "kind": "neon_heart", "name": "霓虹 ♥ 灯牌", "price": 75, "c1": "#ff6f96", "c2": "#2b2a33", "desc": "会发光的爱心灯牌。"},
+  {"id": "shelf_white", "slot": "shelf", "kind": "shelf", "name": "白色书架", "price": 0, "owned": true, "c1": "#f3f4f7", "c2": "#8f7cf6", "desc": "放了几本书和一个小音箱。"},
+  {"id": "shelf_records", "slot": "shelf", "kind": "shelf_records", "name": "黑胶唱片架", "price": 70, "c1": "#2b2a33", "c2": "#2fd6a6", "desc": "一格一格都是唱片。"},
+  {"id": "shelf_toys", "slot": "shelf", "kind": "shelf_toys", "name": "潮玩展示柜", "price": 110, "c1": "#ffffff", "c2": "#ff93b0", "desc": "玻璃柜里摆着几个小潮玩（和 C01 是同一系列）。"}
+ ]
+}

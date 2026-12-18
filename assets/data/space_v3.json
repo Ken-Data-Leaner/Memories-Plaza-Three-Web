@@ -1,0 +1,39 @@
+{
+  "_note": "v3.3 太空「小月台」配置表（提示词 5）。坐标 = 小月台本地坐标（米），-z = 北（镜头朝北看）。方位 b：0 = 北，90 = 东，180 = 南。改城市、模块、消耗只改这里。",
+  "moon": {"walk_r": 22.0, "curve_k": 116.0, "edge_r": 22.3, "sphere_r": 30.0},
+  "dish": {"rim_r": 12.0, "shell": 0.35, "floor_r": 6.5, "floor_h": -2.6, "rim_up_north": 1.6, "mast_h": 8.6},
+  "street": {"r_in": 14.8, "r_out": 17.6, "from_b": 38.0, "to_b": 322.0},
+  "lots": [
+    {"id": 1, "b": 0.0, "side": "station", "mod": "station"},
+    {"id": 2, "b": 58.0, "side": "out"},
+    {"id": 3, "b": 68.0, "side": "in"},
+    {"id": 4, "b": 98.0, "side": "out"},
+    {"id": 5, "b": 116.0, "side": "in"},
+    {"id": 6, "b": 138.0, "side": "out"},
+    {"id": 7, "b": 207.0, "side": "out"},
+    {"id": 8, "b": 222.0, "side": "out"},
+    {"id": 9, "b": 244.0, "side": "in"},
+    {"id": 10, "b": 262.0, "side": "out"},
+    {"id": 11, "b": 292.0, "side": "in"},
+    {"id": 12, "b": 302.0, "side": "out"}
+  ],
+  "modules": {
+    "station": {"name": "电台主控", "lv": 1, "need": {}, "effect": "其他模块的等级上限 = 主控等级（首飞后自带 Lv1）", "buildable": false},
+    "tower": {"name": "信号塔", "lv": 1, "need": {"part_chip": 20, "part_cable": 20}, "effect": "Lv1：覆盖第一航段（城市 2–6 要它）", "buildable": true, "sign": "信号塔", "accent": "52e6f7"},
+    "recycler": {"name": "回收站", "lv": 1, "need": {"part_gear": 15, "part_cell": 15}, "effect": "Lv1：每天漂来 6 件（和现在一样）", "buildable": true, "sign": "回收站", "accent": "7bd88f"},
+    "whaleport": {"name": "鲸鱼港", "lv": 1, "need": {"part_plate": 20, "part_gear": 20}, "effect": "Lv1：住 1 只小星鲸；点亮城市时它来护航", "buildable": true, "sign": "鲸鱼港", "accent": "8ec9ff"},
+    "greenhouse": {"name": "星际温室", "buildable": false, "soon": true},
+    "viewpod": {"name": "观景舱", "buildable": false, "soon": true},
+    "visitor": {"name": "访客舱", "buildable": false, "soon": true}
+  },
+  "cities": [
+    {"id": "c1", "name": "城市 1", "globe": 0, "cost": 0, "need_mod": "", "listeners": 1280},
+    {"id": "c2", "name": "城市 2", "globe": 1, "cost": 12, "need_mod": "tower", "listeners": 960},
+    {"id": "c3", "name": "城市 3", "globe": 2, "cost": 12, "need_mod": "tower", "listeners": 1520},
+    {"id": "c4", "name": "城市 4", "globe": 3, "cost": 12, "need_mod": "tower", "listeners": 2210},
+    {"id": "c5", "name": "城市 5", "globe": 4, "cost": 12, "need_mod": "tower", "listeners": 870},
+    {"id": "c6", "name": "城市 6", "globe": 5, "cost": 12, "need_mod": "tower", "listeners": 1340}
+  ],
+  "tuning": {"secs_min": 10.0, "secs_max": 15.0},
+  "listeners_note": "Demo 里没有服务器：每座城的听众数是本地模拟的「全服人数」，点亮那一刻往上跳，之后每分钟慢慢涨一点。"
+}

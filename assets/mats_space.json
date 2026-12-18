@@ -1,0 +1,414 @@
+{
+	"sp1": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"_tex": "ground_tex",
+			"gloss_amount": 0.35,
+			"ground_tex": "tex:res://textures/moon_v3_ground.png:2048x2048",
+			"refl_high": [
+				0.980000019073486,
+				0.800000011920929,
+				0.899999976158142,
+				1.0
+			],
+			"refl_low": [
+				0.800000011920929,
+				0.779999971389771,
+				0.920000016689301,
+				1.0
+			],
+			"side_color": [
+				0.901960790157318,
+				0.886274516582489,
+				0.854901969432831,
+				1.0
+			],
+			"world_rect": [
+				576.0,
+				-324.0,
+				48.0,
+				48.0
+			]
+		},
+		"shader": "ground"
+	},
+	"sp10": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"alpha": 0.62,
+			"col_a": [
+				0.498039215803146,
+				0.890196084976196,
+				1.0,
+				1.0
+			],
+			"col_b": [
+				0.705882370471954,
+				0.61176472902298,
+				1.0,
+				1.0
+			],
+			"phase": 0.0
+		},
+		"shader": "holo_whale"
+	},
+	"sp11": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"alpha": 0.62,
+			"col_a": [
+				1.0,
+				0.603921592235565,
+				0.839215695858002,
+				1.0
+			],
+			"col_b": [
+				0.662745118141174,
+				0.61176472902298,
+				1.0,
+				1.0
+			],
+			"phase": 2.3
+		},
+		"shader": "holo_whale"
+	},
+	"sp12": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"alpha": 0.62,
+			"col_a": [
+				0.560784339904785,
+				1.0,
+				0.847058832645416,
+				1.0
+			],
+			"col_b": [
+				0.498039215803146,
+				0.721568644046783,
+				1.0,
+				1.0
+			],
+			"phase": 4.6
+		},
+		"shader": "holo_whale"
+	},
+	"sp13": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp14": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"color": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"day_level": 0.75,
+			"intensity": 0.8,
+			"night_boost": 0.35
+		},
+		"shader": "glow_sprite"
+	},
+	"sp15": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp16": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				0.964705884456635,
+				0.862745106220245,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"flat_shading": false,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.02,
+			"use_vertex_color": false,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"sp17": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp18": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp19": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp2": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"_tex": "albedo_tex",
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"albedo_tex": "tex:res://textures/moon_v3_crust.png:1024x512",
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"flat_shading": false,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.05,
+			"use_texture": true,
+			"use_vertex_color": false,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"sp20": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp21": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp22": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp23": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"boost": 1.55,
+			"flow": 0.0
+		},
+		"shader": "neon_vc"
+	},
+	"sp24": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"flat_shading": false,
+			"gloss": 0.9,
+			"kit_anim": true,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.0,
+			"toy_raw": true,
+			"use_vertex_color": true,
+			"vc_lin": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"sp25": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"core_white": 0.35,
+			"day_mul": 0.72,
+			"intensity": 1.55,
+			"kit_anim": true
+		},
+		"shader": "toy_neon"
+	},
+	"sp26": {
+		"albedo": [
+			1.0,
+			1.0,
+			1.0,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"sp27": {
+		"albedo": [
+			1.0,
+			1.0,
+			1.0,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 1,
+		"unshaded": true
+	},
+	"sp3": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"flat_shading": true,
+			"gloss": 0.35,
+			"layer_role": 1.0,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.0,
+			"use_vertex_color": true,
+			"vc_lin": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"sp4": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"flat_shading": true,
+			"gloss": 0.45,
+			"layer_role": 0.0,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.0,
+			"use_vertex_color": true,
+			"vc_lin": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"sp5": {
+		"albedo": [
+			0.550000011920929,
+			0.949999988079071,
+			1.0,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"sp6": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				0.65490198135376,
+				0.309803932905197,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"emission": [
+				0.102300010621548,
+				0.0412500016391277,
+				0.165000006556511,
+				0.165000006556511
+			],
+			"emission_pulse": 0.0,
+			"flat_shading": false,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.02,
+			"use_vertex_color": false,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"sp7": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"char_mat": true,
+			"cloud_receive": 1.0,
+			"flat_shading": false,
+			"gloss": 0.6,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.02,
+			"use_vertex_color": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"sp8": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"_tex": "noise_tex",
+			"noise_tex": "tex:res://textures/cloud_noise.png:256x256",
+			"now": 11.8644626666667,
+			"radius": 285.0,
+			"sun_w": [
+				-0.998204827308655,
+				-0.0598922893404961,
+				0.0
+			]
+		},
+		"shader": "echo_planet"
+	},
+	"sp9": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"calm": 1.0,
+			"r_in": 300.0,
+			"r_out": 372.0
+		},
+		"shader": "vinyl_ring"
+	}
+}

@@ -1,0 +1,182 @@
+{
+	"fl1": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"flat_shading": false,
+			"gloss": 0.9,
+			"kit_anim": true,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.0,
+			"toy_raw": true,
+			"use_vertex_color": true,
+			"vc_lin": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"fl10": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"char_mat": true,
+			"cloud_receive": 1.0,
+			"flat_shading": false,
+			"gloss": 0.6,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.02,
+			"use_vertex_color": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"fl11": {
+		"albedo": [
+			0.260696560144424,
+			1.0427862405777,
+			1.18498432636261,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"fl12": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"_tex": "sdf_tex",
+			"deep": [
+				0.0500000007450581,
+				0.0399999991059303,
+				0.180000007152557,
+				1.0
+			],
+			"sdf_tex": "tex:res://textures/shore_sdf.png:512x512",
+			"shallow": [
+				0.159999996423721,
+				0.140000000596046,
+				0.439999997615814,
+				1.0
+			],
+			"shore_calm": 1.0,
+			"shore_offset": 0.15,
+			"world_rect": [
+				-39.0,
+				-44.0,
+				78.0,
+				78.0
+			]
+		},
+		"shader": "water"
+	},
+	"fl2": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"core_white": 0.35,
+			"day_mul": 0.72,
+			"intensity": 1.55,
+			"kit_anim": true
+		},
+		"shader": "toy_neon"
+	},
+	"fl3": {
+		"albedo": [
+			0.527058839797974,
+			2.11764717102051,
+			2.40000009536743,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"fl4": {
+		"albedo": [
+			1.30980396270752,
+			0.619607865810394,
+			2.0,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"fl5": {
+		"albedo": [
+			0.409803926944733,
+			0.534901976585388,
+			1.10000002384186,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"fl6": {
+		"albedo": [
+			0.483137249946594,
+			1.94117653369904,
+			2.20000004768372,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"fl7": {
+		"albedo": [
+			1.44078433513641,
+			0.681568622589111,
+			2.20000004768372,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"fl8": {
+		"albedo": [
+			1.44078433513641,
+			0.681568622589111,
+			2.20000004768372,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	},
+	"fl9": {
+		"albedo": [
+			0.483137249946594,
+			1.94117653369904,
+			2.20000004768372,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	}
+}

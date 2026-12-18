@@ -1,0 +1,299 @@
+{
+	"co1": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"char_mat": true,
+			"cloud_receive": 1.0,
+			"flat_shading": false,
+			"gloss": 0.6,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.02,
+			"use_vertex_color": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"co10": {
+		"albedo": [
+			1.0,
+			0.779999971389771,
+			0.25,
+			0.157005921006203
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 1,
+		"unshaded": true
+	},
+	"co11": {
+		"albedo": [
+			1.0,
+			0.850000023841858,
+			0.449999988079071,
+			0.276469856500626
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 1,
+		"unshaded": true
+	},
+	"co12": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"char_mat": true,
+			"cloud_receive": 1.0,
+			"flat_shading": false,
+			"gloss": 0.4,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.02,
+			"use_vertex_color": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"co2": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"glow": 0.0,
+			"label_a": "tex:res://textures/album/label_a.png:1024x1024",
+			"label_b": "tex:res://textures/album/label_b.png:1024x1024",
+			"label_radius": 0.5,
+			"sheen": 0.9,
+			"tint": [
+				0.721568644046783,
+				0.0784313753247261,
+				0.113725490868092,
+				1.0
+			],
+			"vinyl_color": [
+				0.20392157137394,
+				0.18823529779911,
+				0.24705882370472,
+				1.0
+			],
+			"vinyl_dark": [
+				0.0823529437184334,
+				0.0705882385373116,
+				0.105882354080677,
+				1.0
+			]
+		},
+		"shader": "vinyl_disc"
+	},
+	"co3": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				0.811764717102051,
+				0.24705882370472,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"emission": [
+				0.150000005960464,
+				0.108000010251999,
+				0.0150000005960464,
+				0.300000011920929
+			],
+			"emission_pulse": 0.0,
+			"flat_shading": true,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.02,
+			"use_vertex_color": false,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"co4": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"base_at_top": 1.0,
+			"beat": 0.5,
+			"color": [
+				1.0,
+				0.720000028610229,
+				0.5,
+				1.0
+			],
+			"fade_pow": 1.0,
+			"intensity": 0.55
+		},
+		"shader": "beam"
+	},
+	"co5": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"flat_shading": true,
+			"gloss": 0.35,
+			"layer_role": 1.0,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.0,
+			"use_vertex_color": true,
+			"vc_lin": true,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"co6": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				0.937254905700684,
+				0.7843137383461,
+				0.376470595598221,
+				1.0
+			],
+			"beat_response": 0.0,
+			"cloud_receive": 1.0,
+			"emission": [
+				0.225000008940697,
+				0.165000006556511,
+				0.0180000010877848,
+				0.300000011920929
+			],
+			"emission_pulse": 0.0,
+			"flat_shading": true,
+			"rim_amount": 0.0,
+			"shade_threshold": 0.02,
+			"use_vertex_color": false,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"co7": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"label_a": "tex:res://textures/album/label_a.png:1024x1024",
+			"label_b": "tex:res://textures/album/label_b.png:1024x1024",
+			"label_radius": 1.0,
+			"sheen": 0.5,
+			"tint": [
+				0.721568644046783,
+				0.0784313753247261,
+				0.113725490868092,
+				1.0
+			],
+			"vinyl_color": [
+				0.82745099067688,
+				0.874509811401367,
+				0.925490200519562,
+				1.0
+			],
+			"vinyl_dark": [
+				0.556862771511078,
+				0.639215707778931,
+				0.737254917621613,
+				1.0
+			]
+		},
+		"shader": "vinyl_disc"
+	},
+	"co8": {
+		"cls": "ShaderMaterial",
+		"p": {
+			"albedo": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"beat_response": 0.0,
+			"char_mat": false,
+			"clip_lo": -38.0,
+			"clip_y": 100000.0,
+			"cloud_receive": 1.0,
+			"emission": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"emission_pulse": 0.0,
+			"flash": 0.0,
+			"flat_shading": true,
+			"foliage": 0.0,
+			"gloss": 0.35,
+			"holo_tree": 0.0,
+			"kit_anim": false,
+			"lamp_on": 0.0,
+			"layer_role": 0.0,
+			"live": 1.0,
+			"mono": 0.0,
+			"rim_amount": 0.0,
+			"rim_color": [
+				1.0,
+				0.959999978542328,
+				0.899999976158142,
+				1.0
+			],
+			"shade_soft": 0.0299999993294477,
+			"shade_threshold": 0.0,
+			"shaft": [
+				-600.0,
+				4.0,
+				11.0,
+				0.0
+			],
+			"siding": 0.0,
+			"toy_raw": false,
+			"toy_tint": [
+				0.0,
+				0.0,
+				0.0,
+				0.0
+			],
+			"trim_flat": 0.0,
+			"use_texture": false,
+			"use_vertex_color": true,
+			"uv_scale": [
+				1.0,
+				1.0
+			],
+			"vc_lin": false,
+			"wind_height": 1.0,
+			"wind_strength": 0.0
+		},
+		"shader": "toon"
+	},
+	"co9": {
+		"albedo": [
+			1.0,
+			1.0,
+			1.0,
+			1.0
+		],
+		"cls": "StandardMaterial3D",
+		"emission": null,
+		"transp": 0,
+		"unshaded": true
+	}
+}

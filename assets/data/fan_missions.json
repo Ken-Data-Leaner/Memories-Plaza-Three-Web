@@ -1,0 +1,103 @@
+{
+  "_说明": "v4.2「一起应援」的占位数据（Demo 本地模拟用）。正式版这张表由服务端下发，字段照这个来。icon：share / listen / like / post。goal = 全体目标次数；sim_start = 开局时全体进度（0–1）；sim_per_min = 本地模拟每分钟涨多少次；daily_cap = 每人每天最多算几次；deadline_days = 从第一次打开算还剩几天；reward = 达成回馈（song:曲库 id / points:任务积分）。屏上只放前 3 条，第 1 条最粗最亮。",
+  "missions": [
+    {
+      "id": "like",
+      "icon": "like",
+      "title": "给新歌点个赞",
+      "where": "音乐平台",
+      "goal": 30000,
+      "sim_start": 0.99992,
+      "sim_per_min": 0,
+      "daily_cap": 3,
+      "deadline_days": 2,
+      "reward": "song:track_5",
+      "reward_text": "解锁广场唱片上的一首歌"
+    },
+    {
+      "id": "share",
+      "icon": "share",
+      "title": "一起转发新歌",
+      "where": "微博",
+      "goal": 50000,
+      "sim_start": 0.62,
+      "sim_per_min": 6,
+      "daily_cap": 3,
+      "deadline_days": 5,
+      "reward": "song:track_6",
+      "reward_text": "解锁广场唱片上的一首歌"
+    },
+    {
+      "id": "listen",
+      "icon": "listen",
+      "title": "一起听新歌",
+      "where": "音乐平台",
+      "goal": 80000,
+      "sim_start": 0.41,
+      "sim_per_min": 9,
+      "daily_cap": 5,
+      "deadline_days": 7,
+      "reward": "points:60",
+      "reward_text": "全员 60 任务积分"
+    },
+    {
+      "id": "post",
+      "icon": "post",
+      "title": "发一条动态",
+      "where": "粉丝 App",
+      "goal": 12000,
+      "sim_start": 0.27,
+      "sim_per_min": 2,
+      "daily_cap": 1,
+      "deadline_days": 9,
+      "reward": "points:40",
+      "reward_text": "全员 40 任务积分"
+    },
+    {
+      "id": "g_dive",
+      "kind": "game",
+      "icon": "dive",
+      "title": "大家一起完成 10,000 趟下潜",
+      "where": "游戏里 · 地下城",
+      "goal": 10000,
+      "sim_start": 0.62,
+      "sim_per_min": 3,
+      "daily_cap": 5,
+      "deadline_days": 7,
+      "stat": "dive_runs",
+      "reward": "world:city_lamp",
+      "reward_text": "下一座城多亮一盏灯"
+    },
+    {
+      "id": "g_juke",
+      "kind": "game",
+      "icon": "disc",
+      "title": "大家一起点亮 5,000 次唱片",
+      "where": "游戏里 · 点歌",
+      "goal": 5000,
+      "sim_start": 0.55,
+      "sim_per_min": 2,
+      "daily_cap": 5,
+      "deadline_days": 7,
+      "stat": "juke_plays",
+      "reward": "world:record_ring",
+      "reward_text": "广场唱片换一圈新纹路"
+    },
+    {
+      "id": "g_ship",
+      "kind": "game",
+      "icon": "ship",
+      "title": "大家一起装好 3,000 艘回声号的第 1 个部件",
+      "where": "游戏里 · 船坞",
+      "goal": 3000,
+      "sim_start": 0.7,
+      "sim_per_min": 1,
+      "daily_cap": 1,
+      "deadline_days": 7,
+      "stat": "ship_first",
+      "reward": "world:yard_flag",
+      "reward_text": "船坞多一面全服旗子"
+    }
+  ],
+  "_说明_v411": "v4.11 E7：kind = game 的三条是「游戏里就能做的应援」：玩家在游戏里做这件事时自动算一次（stat 那一项每涨 1 算 1 次，每天个人最多 daily_cap 次），不用点「去完成」；达成回馈在游戏世界里看得到（world:…），不给积分。目标数字是本地模拟，记进待确认。开关 e7ingame 关掉时这三条不出现。"
+}

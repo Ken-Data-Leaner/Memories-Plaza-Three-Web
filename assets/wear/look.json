@@ -1,0 +1,689 @@
+{
+ "choose_at": "before_intro",
+ "choose_at_note": "「选择你的样子」放在哪：before_intro = 艺人页下拉之后、进场动画之前（现在的做法）；after_landing = 先进场，落地、开场对话说完以后再选。等 Ken 定，改这一个词就行。",
+ "note": "人物系统的外形数据：女生 / 男生两个换装身体、发型、发色、肤色、瞳色、预设搭配。",
+ "bodies": [
+  {
+   "id": "f",
+   "name": "女生",
+   "file": "res://assets/avatar/modular/av_body_f.glb",
+   "tex": "res://assets/avatar/modular/av_body_f",
+   "generated": true,
+   "modular": true,
+   "default_hair": "hair_f01s",
+   "default_wear": {
+    "top_in": "top_in_teeheart",
+    "bottom": "bottom_cargoblack",
+    "shoes": "shoes_sneakerpink",
+    "acc": "acc_backpackmint"
+   },
+   "no_skin_tint": true,
+   "skin_ref": "#F6CFB3"
+  },
+  {
+   "id": "m",
+   "name": "男生",
+   "file": "res://assets/avatar/modular/av_body_m.glb",
+   "tex": "res://assets/avatar/modular/av_body_m",
+   "generated": true,
+   "modular": true,
+   "default_hair": "hair_m02",
+   "default_wear": {
+    "hat": "hat_caporange",
+    "top_in": "top_in_varsity",
+    "bottom": "bottom_cargogrey",
+    "shoes": "shoes_sneakerwhite"
+   },
+   "no_skin_tint": true,
+   "arm_out": 0.14,
+   "skin_ref": "#F2C2A0"
+  }
+ ],
+ "hairs": [
+  {
+   "id": "hair_g03",
+   "name": "薄荷绿短发",
+   "generated": true,
+   "note": "从一体角色上拆下来的：颜色用原色",
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "files": {
+    "f": "res://assets/avatar/modular/av_hair_g03_f.glb",
+    "m": "res://assets/avatar/modular/av_hair_g03_m.glb"
+   },
+   "file": "res://assets/avatar/modular/av_hair_g03_f.glb",
+   "cap_file": "res://assets/avatar/modular/av_hair_g03_f.glb",
+   "cap_files": {
+    "f": "res://assets/avatar/modular/av_hair_g03_f_cap.glb",
+    "m": "res://assets/avatar/modular/av_hair_g03_m_cap.glb"
+   },
+   "ears_in": true
+  },
+  {
+   "id": "hair_b04",
+   "name": "金色卷发",
+   "generated": true,
+   "note": "从一体角色上拆下来的：颜色用原色",
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "files": {
+    "f": "res://assets/avatar/modular/av_hair_b04_f.glb",
+    "m": "res://assets/avatar/modular/av_hair_b04_m.glb"
+   },
+   "file": "res://assets/avatar/modular/av_hair_b04_f.glb",
+   "cap_file": "res://assets/avatar/modular/av_hair_b04_f.glb",
+   "cap_files": {
+    "f": "res://assets/avatar/modular/av_hair_b04_f_cap.glb",
+    "m": "res://assets/avatar/modular/av_hair_b04_m_cap.glb"
+   },
+   "ears_in": true
+  },
+  {
+   "id": "hair_n05",
+   "name": "棕色偏分短发",
+   "generated": true,
+   "note": "从一体角色上拆下来的：颜色用原色",
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "files": {
+    "f": "res://assets/avatar/modular/av_hair_n05_f.glb",
+    "m": "res://assets/avatar/modular/av_hair_n05_m.glb"
+   },
+   "file": "res://assets/avatar/modular/av_hair_n05_f.glb",
+   "cap_file": "res://assets/avatar/modular/av_hair_n05_f.glb",
+   "cap_files": {
+    "f": "res://assets/avatar/modular/av_hair_n05_f_cap.glb",
+    "m": "res://assets/avatar/modular/av_hair_n05_m_cap.glb"
+   }
+  },
+  {
+   "id": "hair_k06",
+   "name": "棕色碎发",
+   "generated": true,
+   "note": "从一体角色上拆下来的：颜色用原色",
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "files": {
+    "f": "res://assets/avatar/modular/av_hair_k06_f.glb",
+    "m": "res://assets/avatar/modular/av_hair_k06_m.glb"
+   },
+   "file": "res://assets/avatar/modular/av_hair_k06_f.glb",
+   "cap_file": "res://assets/avatar/modular/av_hair_k06_f.glb",
+   "cap_files": {
+    "f": "res://assets/avatar/modular/av_hair_k06_f_cap.glb",
+    "m": "res://assets/avatar/modular/av_hair_k06_m_cap.glb"
+   }
+  },
+  {
+   "id": "hair_f01s",
+   "name": "粉色过肩发",
+   "generated": true,
+   "note": "从一体角色上拆下来的：颜色画在贴图上",
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "files": {
+    "f": "res://assets/avatar/modular/av_hair_f01s_f.glb",
+    "m": "res://assets/avatar/modular/av_hair_f01s_m.glb"
+   },
+   "cap_files": {
+    "f": "res://assets/avatar/modular/av_hair_f01s_f_cap.glb",
+    "m": "res://assets/avatar/modular/av_hair_f01s_m_cap.glb"
+   },
+   "file": "res://assets/avatar/modular/av_hair_f01s_f.glb",
+   "cap_file": "res://assets/avatar/modular/av_hair_f01s_f.glb",
+   "ears_in": true
+  },
+  {
+   "id": "hair_m02",
+   "name": "黑色碎发",
+   "generated": true,
+   "note": "从一体角色上拆下来的：颜色画在贴图上",
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "files": {
+    "f": "res://assets/avatar/modular/av_hair_m02_f.glb",
+    "m": "res://assets/avatar/modular/av_hair_m02_m.glb"
+   },
+   "cap_files": {
+    "f": "res://assets/avatar/modular/av_hair_m02_f_cap.glb",
+    "m": "res://assets/avatar/modular/av_hair_m02_m_cap.glb"
+   },
+   "file": "res://assets/avatar/modular/av_hair_m02_f.glb",
+   "cap_file": "res://assets/avatar/modular/av_hair_m02_f.glb"
+  },
+  {
+   "id": "hair_f01",
+   "name": "粉色长直发",
+   "file": "res://assets/avatar/modular/av_hair_f01.glb",
+   "cap_file": "res://assets/avatar/modular/av_hair_f01.glb",
+   "generated": true,
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "note": "从一体角色上拆下来的：颜色用原色",
+   "files": {
+    "f": "res://assets/avatar/modular/av_hair_f01.glb",
+    "m": "res://assets/avatar/modular/av_hair_f01_m.glb"
+   },
+   "cap_files": {
+    "f": "res://assets/avatar/modular/av_hair_f01_cap.glb",
+    "m": "res://assets/avatar/modular/av_hair_f01_m_cap.glb"
+   },
+   "ears_in": true
+  },
+  {
+   "id": "hair_m01",
+   "name": "黑色碎发（旧）",
+   "file": "res://assets/avatar/modular/av_hair_m01.glb",
+   "cap_file": "res://assets/avatar/modular/av_hair_m01.glb",
+   "generated": true,
+   "bodies": [
+    "m",
+    "f"
+   ],
+   "note": "戴着帽子生成的，不戴帽子时头顶有一圈帽檐印；新的是 hair_m02",
+   "files": {
+    "f": "res://assets/avatar/modular/av_hair_m01_f.glb",
+    "m": "res://assets/avatar/modular/av_hair_m01.glb"
+   },
+   "cap_files": {
+    "f": "res://assets/avatar/modular/av_hair_m01_f_cap.glb",
+    "m": "res://assets/avatar/modular/av_hair_m01_cap.glb"
+   }
+  }
+ ],
+ "hair_colors": [
+  {
+   "id": "hc_pink",
+   "name": "樱花粉",
+   "colors": [
+    "#FF8FB8",
+    "#FFC3D9",
+    "#F0679C"
+   ]
+  },
+  {
+   "id": "hc_black",
+   "name": "墨黑",
+   "colors": [
+    "#2B2730",
+    "#4A4456",
+    "#1E1B22"
+   ]
+  },
+  {
+   "id": "hc_brown",
+   "name": "栗棕",
+   "colors": [
+    "#7A4B35",
+    "#A8744F",
+    "#5C3524"
+   ]
+  },
+  {
+   "id": "hc_blonde",
+   "name": "奶金",
+   "colors": [
+    "#E9C98A",
+    "#F7E3B4",
+    "#CFA662"
+   ]
+  },
+  {
+   "id": "hc_mint",
+   "name": "薄荷",
+   "colors": [
+    "#7FDCC4",
+    "#B8F0E2",
+    "#52B8A2"
+   ]
+  },
+  {
+   "id": "hc_lilac",
+   "name": "雾紫",
+   "colors": [
+    "#A592E0",
+    "#CFC3F2",
+    "#7E69C4"
+   ]
+  },
+  {
+   "id": "hc_silver",
+   "name": "冷银白",
+   "colors": [
+    "#E3E7EF",
+    "#F6F8FB",
+    "#BFC6D4"
+   ]
+  },
+  {
+   "id": "hc_orange",
+   "name": "落日橙",
+   "colors": [
+    "#FF9A4D",
+    "#FFC08A",
+    "#E87428"
+   ]
+  },
+  {
+   "id": "hc_ash",
+   "name": "雾灰棕",
+   "colors": [
+    "#8C7F7A",
+    "#B3A8A2",
+    "#6B605C"
+   ]
+  },
+  {
+   "id": "hc_wine",
+   "name": "酒红",
+   "colors": [
+    "#8E2F45",
+    "#B8566B",
+    "#6A1E31"
+   ]
+  },
+  {
+   "id": "hc_sky",
+   "name": "天空蓝",
+   "colors": [
+    "#7FB8F0",
+    "#B8DAFA",
+    "#5A92D0"
+   ]
+  },
+  {
+   "id": "hc_navy",
+   "name": "深海蓝",
+   "colors": [
+    "#2E3F6E",
+    "#4F6599",
+    "#1E2A4C"
+   ]
+  },
+  {
+   "id": "hc_peach",
+   "name": "蜜桃橘",
+   "colors": [
+    "#FFB59A",
+    "#FFD6C4",
+    "#F2906F"
+   ]
+  },
+  {
+   "id": "hc_lemon",
+   "name": "柠檬黄",
+   "colors": [
+    "#F5DD6A",
+    "#FAEDA6",
+    "#DDBE3E"
+   ]
+  },
+  {
+   "id": "hc_cherry",
+   "name": "樱桃红",
+   "colors": [
+    "#E2414F",
+    "#F2808A",
+    "#B82A38"
+   ]
+  },
+  {
+   "id": "hc_twilight",
+   "name": "暮光渐变",
+   "colors": [
+    "#8E7CE0",
+    "#FFB2D0",
+    "#5E4FB8"
+   ]
+  }
+ ],
+ "skins": [
+  {
+   "id": "skin_1",
+   "name": "瓷白",
+   "color": "#FFE4D6",
+   "blush": "#FF8E96",
+   "lip": "#E8747E"
+  },
+  {
+   "id": "skin_2",
+   "name": "暖杏",
+   "color": "#F6CFB3",
+   "blush": "#FF8A84",
+   "lip": "#DE6C6E"
+  },
+  {
+   "id": "skin_3",
+   "name": "蜜糖",
+   "color": "#E2AC86",
+   "blush": "#F57E6E",
+   "lip": "#CC5E5C"
+  },
+  {
+   "id": "skin_4",
+   "name": "焦糖",
+   "color": "#B97C56",
+   "blush": "#E0624E",
+   "lip": "#A84844"
+  },
+  {
+   "id": "skin_5",
+   "name": "可可",
+   "color": "#80523A",
+   "blush": "#C24E40",
+   "lip": "#8A3A3A"
+  },
+  {
+   "id": "skin_6",
+   "name": "雪瓷",
+   "color": "#FDE3D6",
+   "blush": "#FF9AA8",
+   "lip": "#EE8090"
+  },
+  {
+   "id": "skin_7",
+   "name": "奶桃",
+   "color": "#FAD9C4",
+   "blush": "#FF8C8C",
+   "lip": "#E2727A"
+  },
+  {
+   "id": "skin_8",
+   "name": "小麦",
+   "color": "#D9A27A",
+   "blush": "#F07A62",
+   "lip": "#C25A54"
+  },
+  {
+   "id": "skin_9",
+   "name": "肉桂",
+   "color": "#A0694A",
+   "blush": "#D45A48",
+   "lip": "#9A4440"
+  },
+  {
+   "id": "skin_10",
+   "name": "深可可",
+   "color": "#5E3A28",
+   "blush": "#B04A3E",
+   "lip": "#7A3434"
+  }
+ ],
+ "eyes": [
+  {
+   "id": "eye_brown",
+   "name": "深棕",
+   "color": "#6A4030"
+  },
+  {
+   "id": "eye_black",
+   "name": "墨黑",
+   "color": "#38323C"
+  },
+  {
+   "id": "eye_blue",
+   "name": "湖蓝",
+   "color": "#4A86C8"
+  },
+  {
+   "id": "eye_green",
+   "name": "苔绿",
+   "color": "#5C9E6E"
+  },
+  {
+   "id": "eye_amber",
+   "name": "琥珀",
+   "color": "#B8782E"
+  },
+  {
+   "id": "eye_grey",
+   "name": "雾灰",
+   "color": "#7C8494"
+  },
+  {
+   "id": "eye_violet",
+   "name": "星紫",
+   "color": "#7A5CC8"
+  },
+  {
+   "id": "eye_rose",
+   "name": "玫瑰",
+   "color": "#C45A7E"
+  },
+  {
+   "id": "eye_teal",
+   "name": "湖绿",
+   "color": "#2F9A98"
+  },
+  {
+   "id": "eye_gold",
+   "name": "金色",
+   "color": "#C9A040"
+  }
+ ],
+ "presets": [
+  {
+   "id": "outing",
+   "name": "出游款",
+   "desc": "薄荷绿短发、浅蓝 T 恤、米白阔腿裤、薄荷帆布鞋、双肩包。",
+   "hair": "hair_g03",
+   "wear": {
+    "top_in": "top_in_teeblue",
+    "bottom": "bottom_widecream",
+    "shoes": "shoes_canvasmint",
+    "acc": "acc_backpackmint"
+   },
+   "colors": {},
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "wear_by_body": {
+    "m": {
+     "top_in": "top_in_teeyellow"
+    }
+   }
+  },
+  {
+   "id": "music",
+   "name": "音乐款",
+   "desc": "金色卷发、黑色卫衣、卷边牛仔裤、绿色帆布鞋、白色耳机。",
+   "hair": "hair_b04",
+   "wear": {
+    "top_in": "top_in_hoodieblack",
+    "bottom": "bottom_jeansroll",
+    "shoes": "shoes_canvasgreen",
+    "acc": "acc_headphonewhite"
+   },
+   "colors": {},
+   "bodies": [
+    "f",
+    "m"
+   ]
+  },
+  {
+   "id": "clerk",
+   "name": "店员款",
+   "desc": "棕色偏分短发、条纹围裙配白衬衫、深蓝长裤、棕色皮鞋。",
+   "hair": "hair_n05",
+   "wear": {
+    "top_in": "top_in_apronstripe",
+    "bottom": "bottom_pantsnavy",
+    "shoes": "shoes_leatherbrown"
+   },
+   "colors": {},
+   "bodies": [
+    "f",
+    "m"
+   ]
+  },
+  {
+   "id": "skater",
+   "name": "滑板款",
+   "desc": "棕色碎发、紫色毛线帽、黄色 T 恤、灰色短裤、红色板鞋配护膝。",
+   "hair": "hair_k06",
+   "wear": {
+    "hat": "hat_beaniepurple",
+    "top_in": "top_in_teeyellow",
+    "bottom": "bottom_shortsgrey",
+    "shoes": "shoes_skatered"
+   },
+   "colors": {},
+   "bodies": [
+    "f",
+    "m"
+   ]
+  },
+  {
+   "id": "classic_girl",
+   "name": "经典款",
+   "desc": "粉色长直发、爱心白 T、黑色工装裤、粉白运动鞋。",
+   "hair": "hair_f01",
+   "wear": {
+    "top_in": "top_in_teeheart",
+    "bottom": "bottom_cargoblack",
+    "shoes": "shoes_sneakerpink"
+   },
+   "colors": {},
+   "bodies": [
+    "f",
+    "m"
+   ],
+   "wear_by_body": {
+    "m": {
+     "top_in": "top_in_hoodieblack"
+    }
+   }
+  },
+  {
+   "id": "street_boy",
+   "name": "街头款",
+   "desc": "黑色碎发、橙色棒球帽、藏蓝棒球夹克、灰色工装裤、白色运动鞋。",
+   "hair": "hair_m02",
+   "wear": {
+    "hat": "hat_caporange",
+    "top_in": "top_in_varsity",
+    "bottom": "bottom_cargogrey",
+    "shoes": "shoes_sneakerwhite"
+   },
+   "colors": {},
+   "bodies": [
+    "f",
+    "m"
+   ]
+  }
+ ],
+ "default": {
+  "body": "f",
+  "hair": "hair_f01s",
+  "hair_color": "hc_pink",
+  "skin": "skin_2",
+  "eye": "eye_brown",
+  "preset": "classic_girl"
+ },
+ "player_default": "f",
+ "player_default_note": "新玩家、没选过外形的老存档默认用哪个人物（bodies 里的 id）。f = 女生（Ken 11-27 定：先默认女生）；m = 男生。老的一体角色和占位身体 11-28 删了（K6），老存档里的会自动换成对应的换装版。",
+ "residents": [
+  {
+   "id": "res_shop",
+   "name": "店员",
+   "pos": [
+    8.8,
+    19.3
+   ],
+   "face": 0,
+   "line": "欢迎光临 POP-UP，今天也是晴天！",
+   "acts": [
+    "t_wait",
+    "t_look_around",
+    "t_fold_arms",
+    "t_agree",
+    "t_standing_relax",
+    "t_make_a_call_01",
+    "t_scratch"
+   ],
+   "greet": "t_greet_01",
+   "look": {
+    "body": "f",
+    "preset": "clerk"
+   }
+  },
+  {
+   "id": "res_skate",
+   "name": "滑板少年",
+   "pos": [
+    -16.9,
+    27.0
+   ],
+   "face": 150,
+   "line": "一起来滑一圈？",
+   "acts": [
+    "t_warm_up",
+    "t_look_around",
+    "t_laugh_01",
+    "t_play_mobile_game",
+    "t_swagger",
+    "t_greet_03"
+   ],
+   "greet": "t_greet_02",
+   "look": {
+    "body": "m",
+    "preset": "skater"
+   }
+  }
+ ],
+ "residents_note": "岛上的居民：pos = 岛上的 x、z，face = 朝向（度），look = 用哪个身体穿哪套搭配。不想要就把这个列表清空。",
+ "clip_map": {
+  "g_clap": [
+   "clap",
+   0.0,
+   3.0,
+   false
+  ],
+  "g_bow": [
+   "bow",
+   0.3,
+   5.0,
+   false
+  ],
+  "g_agree": [
+   "agree",
+   0.0,
+   -1,
+   false
+  ],
+  "g_laugh": [
+   "laugh_01",
+   0.0,
+   4.0,
+   false
+  ],
+  "g_dance": [
+   "dance_01",
+   0.0,
+   8.0,
+   false
+  ],
+  "g_greet": [
+   "greet_01",
+   0.0,
+   -1,
+   false
+  ]
+ },
+ "clip_map_note": "游戏里的动作名 → [Tripo 动作名, 开始秒, 结束秒(-1=到头), 是否循环]。g_ 开头的是手势：玩家做 clap / bow / agree / laugh / dance 时会用。"
+}

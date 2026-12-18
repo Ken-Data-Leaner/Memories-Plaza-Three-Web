@@ -1,0 +1,32 @@
+{
+  "_说明": "v4.11 E2 主路模式（《GAME_开发提示词_体验改进_v0.1_1128》E2）。三档名单：改名单不用动代码。开关 e2scope / e2bubble / e2daily 在 scripts/world/e411.gd。",
+  "main": ["找碎片", "唱片响起", "一趟下潜（敲亮咚咚、矿车、佩剑）", "装回声号", "首飞", "点亮第一座城", "打怪"],
+  "side": [
+    {"key": "hoops", "at": [19, 22.6], "r": 7, "bubble": "这里可以投篮"},
+    {"key": "skate", "action": "skate_mount", "r": 5, "bubble": "踩上滑板试试"},
+    {"key": "fishing", "action": "fishing", "r": 5, "bubble": "这里可以钓鱼"},
+    {"key": "home", "action": "home_enter", "r": 5, "bubble": "这是你的小屋"},
+    {"key": "jukebox", "action": "jukebox", "r": 5, "bubble": "这里可以点歌"},
+    {"key": "fan", "action": "mission_board", "prompt": "应援", "r": 6, "bubble": "应援大屏，一起应援"},
+    {"key": "checkin", "action": "space_checkin", "r": 5, "bubble": "这里可以打卡城市"},
+    {"key": "mic", "action": "mic", "r": 5, "bubble": "对着麦克风唱一句"},
+    {"key": "cocreate", "action": "cocreate", "r": 5, "bubble": "贴一张贴纸吧"},
+    {"key": "shop", "action": "shop", "r": 5, "bubble": "小卖部开着"},
+    {"key": "media", "action": "media_hall", "r": 5, "bubble": "影像馆，进去看看"}
+  ],
+  "fold": [
+    {"key": "lots", "name": "月台街建模块", "action": "space_lot", "until_day": 8, "why": "第二座城起要信号塔，所以第 8 天起放出来"},
+    {"key": "arena", "name": "小镲擂台的单独入口", "action": "core_arena"},
+    {"key": "rhythm", "name": "唱片节奏挑战", "action": "record_rhythm"}
+  ],
+  "fold_not_found": [
+    {"name": "星际温室", "why": "只有名字，没做出来，没有入口可收"},
+    {"name": "嘘声巨像", "why": "只能从评审面板叫出来，玩家碰不到"}
+  ],
+  "daily_main": [
+    {"id": "d_dive", "title": "下潜 1 趟", "stat": "dive_runs", "goal": 1},
+    {"id": "d_parts", "title": "给回声号交 3 件配件", "stat": "parts_given", "goal": 3},
+    {"id": "d_shards", "title": "拿到 3 枚声音碎片", "stat": "shards", "goal": 3},
+    {"id": "d_boo", "title": "劝走 1 只嘘声怪", "stat": "boo_convert", "goal": 1}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "_说明": "v4.11 E3「离他更近」：他本人的内容放在哪。素材没到时：玩家看不到任何东西（照旧），评审版显示「待授权」。素材到了：把文件放进 audio/artist/ 或 textures/artist/（重新导出），或者不重新导出、直接放进游戏文件夹旁边的 artist_content/ 文件夹，再把这一项的 license 改成「已到位」就生效。不下载、不生成任何他本人的声音、照片、肖像。",
+  "items": [
+    {"id": "song_juke", "kind": "歌片段", "where": "点歌第 1 槽", "license": "待授权", "file": "song_juke.ogg", "fallback": "占位曲（曲目 1）", "len": "60 秒"},
+    {"id": "song_today", "kind": "歌片段", "where": "地下城「敲亮咚咚」的今日曲目（只留接口，谱面是地下城线的事）", "license": "待授权", "file": "song_today.ogg", "fallback": "原创曲子", "len": "60 秒"},
+    {"id": "voice_daily", "kind": "语音", "where": "每天第一次进来（每日卡片出来时）", "license": "待授权", "file": "voice_daily.ogg", "fallback": "不放声音", "line": "（例：今天也来了呀）"},
+    {"id": "voice_part1", "kind": "语音", "where": "装好第 1 个部件", "license": "待授权", "file": "voice_part1.ogg", "fallback": "不放声音", "line": "（例：船开始有样子了）"},
+    {"id": "voice_record", "kind": "语音", "where": "唱片响起", "license": "待授权", "file": "voice_record.ogg", "fallback": "不放声音", "line": "（例：听到了吗，是我们的歌）"},
+    {"id": "voice_flight", "kind": "语音", "where": "首飞", "license": "待授权", "file": "voice_flight.ogg", "fallback": "不放声音", "line": "（例：我们出发吧）"},
+    {"id": "voice_city1", "kind": "语音", "where": "点亮第一座城", "license": "待授权", "file": "voice_city1.ogg", "fallback": "不放声音", "line": "（例：那边也听到了）"},
+    {"id": "photo_day0", "kind": "照片或手写字", "where": "第 0 天每日卡片配图", "license": "待授权", "file": "photo_day0.png", "fallback": "唱片封套色块", "day": 0},
+    {"id": "photo_day1", "kind": "照片或手写字", "where": "第 1 天每日卡片配图", "license": "待授权", "file": "photo_day1.png", "fallback": "唱片封套色块", "day": 1},
+    {"id": "photo_day3", "kind": "照片或手写字", "where": "第 3 天每日卡片配图", "license": "待授权", "file": "photo_day3.png", "fallback": "唱片封套色块", "day": 3},
+    {"id": "photo_day5", "kind": "照片或手写字", "where": "第 5 天每日卡片配图", "license": "待授权", "file": "photo_day5.png", "fallback": "唱片封套色块", "day": 5},
+    {"id": "photo_day7", "kind": "照片或手写字", "where": "第 7 天每日卡片配图", "license": "待授权", "file": "photo_day7.png", "fallback": "唱片封套色块", "day": 7},
+    {"id": "photo_flight", "kind": "照片或手写字", "where": "首飞以后的回馈卡", "license": "待授权", "file": "photo_flight.png", "fallback": "不出卡（评审版出灰卡）"}
+  ]
+}
